@@ -1,0 +1,1072 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="English" />
+	</tags>
+	<strings>
+		<string id="NEM_16LehwG" text="Nemesis" />
+		<string id="NEM_J85Y0im" text="Lord taunts" />
+		<string id="NEM_nQyLR1I" text="Lord Taunts" />
+		<string id="NEM_t2kaGhc" text="Enemy lords in battle shout taunts and insults at you when you are near and they can see you. [Default: enabled]" />
+		<string id="NEM_tfgPEhm" text="Hit Reactions" />
+		<string id="NEM_MpiQkTq" text="Enemy lords shout when you hit them, block them or wound their horse, and when you or your horse are hit or you block an attack near them. [Default: enabled]" />
+		<string id="NEM_LcwkvVk" text="Tournament Reactions" />
+		<string id="NEM_cUOL9MI" text="Lords you face in your tournament matches react to hits and blocks too, half as often as in battle. [Default: enabled]" />
+		<string id="NEM_ZafpmuF" text="Speaker Name" />
+		<string id="NEM_BOImtZL" text="Shows an icon and the name of the speaking lord above his head, in the colour of his relation with you. [Default: enabled]" />
+		<string id="NEM_WC8Tox1" text="Speaker Portrait And Text" />
+		<string id="NEM_bvkm9DB" text="Shows the portrait, the name and the words of a taunting lord on the left side of the screen. [Default: enabled]" />
+		<string id="NEM_KOcPkwp" text="Relations" />
+		<string id="NEM_dZ59537" text="True Noble Opinion" />
+		<string id="NEM_Z1c813M" text="Every lord has his own relation with you. Without it, the game uses the clan leader&apos;s relation for the whole clan. [Default: enabled]" />
+		<string id="NEM_GJ5Alch" text="Prisoner Release Bonus" />
+		<string id="NEM_jgBAE9J" text="A captured lord you let go in conversation gains 5 more relation with you, on top of the game&apos;s own bonus. [Default: enabled]" />
+		<string id="NEM_N8CIdCJ" text="Hero highlight" />
+		<string id="NEM_w8Rj1H9" text="Hero Highlight" />
+		<string id="NEM_IV7t4gE" text="Outlines heroes in battle in their role colour while the highlight key is held or toggled. Ignored while All Heroes Are Visible In Battle is enabled: its highlight is used instead. [Default: enabled]" />
+		<string id="NEM_paXGfpT" text="Highlight Mode" />
+		<string id="NEM_WcisrDZ" text="Hold: highlights only while the key is held. Toggle: press once to turn on, press again to turn off. [Default: Hold]" />
+		<string id="NEM_eg2lucb" text="Hold" />
+		<string id="NEM_CeRLoN1" text="Toggle" />
+		<string id="NEM_hPrEwaj" text="Keyboard Key" />
+		<string id="NEM_eCpmUAn" text="Keyboard / mouse key that triggers the highlight. Works at the same time as the controller button. [Default: Left Alt]" />
+		<string id="NEM_vmz5oMa" text="Controller Button" />
+		<string id="NEM_5rjyHHx" text="Controller button that triggers the highlight. None avoids clashing with vanilla combat bindings. [Default: None]" />
+		<string id="NEM_apiu6Vn" text="Highlight Distance" />
+		<string id="NEM_Enu4Cbi" text="Heroes further than this from the camera are not outlined. [Default: 30]" />
+		<string id="NEM_L5RpCky" text="Show Names" />
+		<string id="NEM_mewAaNf" text="Show the hero&apos;s name above their head while highlighted, in the same colour as the outline. [Default: enabled]" />
+		<string id="NEM_YvJuS4A" text="Technical settings" />
+		<string id="NEM_EPgfBuj" text="Logging for debugging" />
+		<string id="NEM_cOm2InX" text="Logging for debugging (English only). [Default: disabled]" />
+		<string id="NEM_o4ZF9Qh" text="None" />
+		<string id="NEM_zOqyyAb" text="Left Alt" />
+		<string id="NEM_lequXA4" text="Right Alt" />
+		<string id="NEM_QdroNOb" text="Left Ctrl" />
+		<string id="NEM_IEHHt6j" text="Right Ctrl" />
+		<string id="NEM_YBuCfbG" text="Left Shift" />
+		<string id="NEM_cuYhUIO" text="Right Shift" />
+		<string id="NEM_3ujeHBv" text="Caps Lock" />
+		<string id="NEM_ei0zJoG" text="Tilde (~)" />
+		<string id="NEM_LJCidZ3" text="Space" />
+		<string id="NEM_cO2KePR" text="Middle Mouse Button" />
+		<string id="NEM_mozXjGC" text="Mouse Button 4" />
+		<string id="NEM_GAcZlri" text="Mouse Button 5" />
+		<string id="NEM_ENPZWte" text="Left Bumper (LB)" />
+		<string id="NEM_KfIp8Sx" text="Right Bumper (RB)" />
+		<string id="NEM_aHdaJR8" text="Left Trigger (LT)" />
+		<string id="NEM_9JHJ1EE" text="Right Trigger (RT)" />
+		<string id="NEM_oGPdjkW" text="Left Stick Click (L3)" />
+		<string id="NEM_QqkV6o2" text="Right Stick Click (R3)" />
+		<string id="NEM_yDPwAuG" text="View / Back" />
+		<string id="NEM_l3btXlP" text="Menu / Start" />
+		<string id="NEM_Bx4zCGO" text="D-Pad Up" />
+		<string id="NEM_kbQ04B0" text="D-Pad Down" />
+		<string id="NEM_5MZvzqF" text="D-Pad Left" />
+		<string id="NEM_viwHpzv" text="D-Pad Right" />
+		<string id="NEM_Ss0fYJO" text="Face Up (Y)" />
+		<string id="NEM_b1pzTR2" text="Face Down (A)" />
+		<string id="NEM_n9oHHHQ" text="Face Left (X)" />
+		<string id="NEM_Pd00e5H" text="Face Right (B)" />
+		<string id="NEM_PJm6SW5" text="Prepare to die!" />
+		<string id="NEM_dMFxRad" text="Prepare to be crushed!" />
+		<string id="NEM_mgGZnaU" text="Prepare to be sacrificed!" />
+		<string id="NEM_CnogFSU" text="Come back here and face me!" />
+		<string id="NEM_m6y6G8g" text="Surrender now and save yourself!" />
+		<string id="NEM_d8y2Alf" text="You call yourself a warrior?" />
+		<string id="NEM_OhZMH10" text="I&apos;ve seen newborns put up a better fight!" />
+		<string id="NEM_sSGuZ1U" text="Your efforts are in vain!" />
+		<string id="NEM_OG8GO2C" text="Is that the best you&apos;ve got?" />
+		<string id="NEM_ON3Fm6K" text="Pathetic weakling, prepare to taste defeat!" />
+		<string id="NEM_uAksxT0" text="You&apos;re a stain on the battlefield, easily wiped away!" />
+		<string id="NEM_CBq1ZGJ" text="You swing like a blindfolded child!" />
+		<string id="NEM_l3vRUc4" text="Your skills are laughable, just like your resolve!" />
+		<string id="NEM_q0D335a" text="I&apos;ll shatter your hopes and your bones!" />
+		<string id="NEM_QFdFkip" text="You&apos;re a mere annoyance, soon to be forgotten!" />
+		<string id="NEM_1AyaCvq" text="Your defeat is inevitable, accept it gracefully!" />
+		<string id="NEM_mcDJIXc" text="I&apos;ll crush you like an insect under my heel!" />
+		<string id="NEM_UXJ06rW" text="You fight with the grace of a stumbling drunkard!" />
+		<string id="NEM_UmoDoSu" text="You&apos;re a disappointment, even to your own ancestors!" />
+		<string id="NEM_g6VQjou" text="Your efforts are in vain, a waste of breath and steel!" />
+		<string id="NEM_IcL8y9p" text="You dare challenge me? Prepare for a swift and humiliating defeat, fool!" />
+		<string id="NEM_eTvvmwh" text="It seems my grandmother could strike harder than you!" />
+		<string id="NEM_6Ck4cIt" text="I&apos;ve faced farm animals with more skill than your sorry lot!" />
+		<string id="NEM_pqNWvLi" text="I&apos;ll wipe you from the battlefield like an insignificant pest!" />
+		<string id="NEM_V5botn2" text="You pathetic rabble will make a fine addition to my trophy room!" />
+		<string id="NEM_2SUwhK2" text="Your pathetic attempts at combat are an embarrassment to your lineage!" />
+		<string id="NEM_I09Tpsy" text="I&apos;ll make sure your name is forgotten, just like your pitiful skills!" />
+		<string id="NEM_VChSEMw" text="You fight like a blindfolded peasant swinging a broomstick!" />
+		<string id="NEM_A3jQQ2D" text="Your mother would be ashamed to witness your incompetence on the battlefield!" />
+		<string id="NEM_wfj7DCt" text="I can&apos;t decide whether to laugh or cry at the sight of your feeble attempts to beat me!" />
+		<string id="NEM_jrCR9yU" text="Your presence is utterly forgettable, much like your futile resistance!" />
+		<string id="NEM_0K5qwxH" text="Even the village fool would put up a better fight than you! How utterly disappointing!" />
+		<string id="NEM_XAm4Zdw" text="You&apos;re not worth the dirt on my boots, you wretched cur!" />
+		<string id="NEM_VLtrPQI" text="Your skills are so lacking, it&apos;s a wonder you even found your way onto the battlefield!" />
+		<string id="NEM_Sjpv4x8" text="You fight like a sniveling dog, begging for scraps!" />
+		<string id="NEM_R7nNm4X" text="I&apos;ll feast upon your shattered dreams and relish in your misery!" />
+		<string id="NEM_a2Tasim" text="Your strategy is as feeble as your intellect. Prepare for humiliation!" />
+		<string id="NEM_2yLEy6K" text="I&apos;ll enjoy watching you crawl and beg for mercy before delivering your final blow!" />
+		<string id="NEM_HAa3pyO" text="Your bloodline ends here, for I will wipe every trace of your existence from this realm!" />
+		<string id="NEM_JoMAaR5" text="Your defeat will be a tale told for generations, a testament to your utter incompetence!" />
+		<string id="NEM_G88Sr6w" text="I&apos;ll paint the battlefield with your blood, leaving no trace of your pitiful existence!" />
+		<string id="NEM_V9blb4S" text="Your skills are as sharp as a butter knife. Prepare to be disarmed!" />
+		<string id="NEM_9CyvHXV" text="You&apos;re so weak, even the wind could knock you over!" />
+		<string id="NEM_gvMdzQ6" text="I&apos;ll make sure your name is forever synonymous with failure and defeat!" />
+		<string id="NEM_WnYyaA1" text="You&apos;re not even worth the effort it takes to draw my sword!" />
+		<string id="NEM_nLppsyU" text="I&apos;ll enjoy watching you whimper and beg for mercy, but rest assured, I won&apos;t grant it!" />
+		<string id="NEM_LUufmEu" text="Your ancestors must be weeping in shame at the sight of your incompetence!" />
+		<string id="NEM_WxfRdY7" text="Your feeble attempts at resistance amuse me. How long will you cling to false hope?" />
+		<string id="NEM_A44xHFc" text="I&apos;ll carve a smile into your face as a lasting reminder of the humiliation you&apos;ll suffer!" />
+		<string id="NEM_dkn6Hlo" text="Your battle cries are nothing more than the wailing of a defeated soul!" />
+		<string id="NEM_yUwf7PH" text="Bow before your conqueror!" />
+		<string id="NEM_3EDoLeK" text="Tremble in the presence of true power!" />
+		<string id="NEM_vxg5ufz" text="Your defeat is inevitable!" />
+		<string id="NEM_DrNrakG" text="Prepare to meet your doom!" />
+		<string id="NEM_lwYbbhX" text="I&apos;ll make you beg for mercy!" />
+		<string id="NEM_5i4hwQy" text="Witness the might of a true warrior!" />
+		<string id="NEM_qLvYgOK" text="Your resistance is futile!" />
+		<string id="NEM_BRg1wrK" text="This battle will be your last!" />
+		<string id="NEM_cRncmTd" text="Your skills are no match for mine!" />
+		<string id="NEM_E2W1mEH" text="Face me if you dare, coward!" />
+		<string id="NEM_voAKuNH" text="I&apos;ll scatter your bones across the battlefield!" />
+		<string id="NEM_T8rR3SU" text="You&apos;re nothing but a stain on my blade!" />
+		<string id="NEM_LlzIqwf" text="Kneel before me, and I may spare your life!" />
+		<string id="NEM_LDT3QRs" text="You&apos;re about as fearsome as a butterfly with a broken wing!" />
+		<string id="NEM_LSzvpE6" text="I will catch you and I will kill you!" />
+		<string id="NEM_p4hIIJD" text="Do you feel lucky? You should not!" />
+		<string id="NEM_XSAyuHI" text="You die first, get it?" />
+		<string id="NEM_C67KMgY" text="I&apos;ll hit you so hard in the face you&apos;ll be counting your teeth!" />
+		<string id="NEM_MkXEMaP" text="I will gouge out your eyeballs and put them in my soup!" />
+		<string id="NEM_db2WVMH" text="I&apos;ll break my foot off in your lordly arse!" />
+		<string id="NEM_4qdDc42" text="I&apos;ll tear your heart out!" />
+		<string id="NEM_rQ9GxdV" text="I&apos;ll kick your ass so hard you&apos;ll have to unbutton your collar!" />
+		<string id="NEM_FOO7u6V" text="I&apos;m gonna beat you like a runaway slave!" />
+		<string id="NEM_mcGQwFR" text="I&apos;m gonna hit you so hard, it&apos;ll make your ancestors dizzy!" />
+		<string id="NEM_ziCP1pK" text="I&apos;m gonna hit you so hard that when you wake up your clothes will be out of style!" />
+		<string id="NEM_9lagQtx" text="You move those hands again, I&apos;ll slap the taste out of your mouth!" />
+		<string id="NEM_jb2ld6Y" text="Come quietly or there will be... trouble!" />
+		<string id="NEM_jz9oeq7" text="One more peep outta you, and I&apos;ll butter your necktie!" />
+		<string id="NEM_6ZOiBQe" text="I&apos;m gonna scissor-kick you in the back of the head!" />
+		<string id="NEM_tBZuNh5" text="I must break you!" />
+		<string id="NEM_YEe1zlg" text="You&apos;re funny, I like you. That&apos;s why I&apos;m going to kill you last!" />
+		<string id="NEM_hdKusZV" text="Don&apos;t get smart with me! I will end you!" />
+		<string id="NEM_Xodxd70" text="I will smash your face into a stone!" />
+		<string id="NEM_AmBoCyu" text="I know where you live and I&apos;ve seen where you sleep!" />
+		<string id="NEM_hOvIEnN" text="I swear that your mother will cry when she sees what I&apos;ve done to you!" />
+		<string id="NEM_JCteDJr" text="I&apos;ll snap off your cajones and boil them in hot butter!" />
+		<string id="NEM_R0YWwRA" text="I&apos;ll put you in the ground, I promise you!" />
+		<string id="NEM_C1XE7b3" text="Now go away or I shall taunt you a second time!" />
+		<string id="NEM_rCyh11a" text="Don&apos;t mess with the bull! You&apos;ll get the horns!" />
+		<string id="NEM_d59y09o" text="I&apos;ve got friends and they can all run faster than you!" />
+		<string id="NEM_epb3W6F" text="I will lay you out and fill your mouth with hot butter!" />
+		<string id="NEM_vDiFAcw" text="I&apos;ll squash your head like a grapefruit!" />
+		<string id="NEM_4W5p76D" text="I&apos;ll finish you quickly!" />
+		<string id="NEM_nDMegDQ" text="I promise you won&apos;t have to find out what your left foot tastes like!" />
+		<string id="NEM_1BKvvgu" text="I will run my horse over your head for the rest of the day!" />
+		<string id="NEM_m3yqwlm" text="I&apos;m gonna pull your fingernails out and leave you to think about them!" />
+		<string id="NEM_RcVfnTD" text="I&apos;m gonna smash your face with an iron!" />
+		<string id="NEM_AEMpIlv" text="I will feed you your heart with a spoon!" />
+		<string id="NEM_idjgnQ4" text="I&apos;ll snatch the life right outta you, understand?!" />
+		<string id="NEM_vNH85nb" text="I will destroy you! I will make it my mission in life!" />
+		<string id="NEM_Yi635Uf" text="Prepare to die!" />
+		<string id="NEM_ACvSAID" text="Prepare to be crushed!" />
+		<string id="NEM_yEOJMUt" text="Prepare to be sacrificed!" />
+		<string id="NEM_FFrzOlp" text="Come back here and face me!" />
+		<string id="NEM_fPGmDMZ" text="Surrender now and save yourself!" />
+		<string id="NEM_O1vwxyG" text="You call yourself a warrior?" />
+		<string id="NEM_jsHEPuY" text="I&apos;ve seen newborns put up a better fight!" />
+		<string id="NEM_rk7zGMs" text="Your efforts are in vain!" />
+		<string id="NEM_LOZsreq" text="Is that the best you&apos;ve got?" />
+		<string id="NEM_BXCyaRU" text="Pathetic weakling, prepare to taste defeat!" />
+		<string id="NEM_RipC8A7" text="You&apos;re a stain on the battlefield, easily wiped away!" />
+		<string id="NEM_WvrE2gT" text="You swing like a blindfolded child!" />
+		<string id="NEM_FRGq4RR" text="Your skills are laughable, just like your resolve!" />
+		<string id="NEM_5VzDnfo" text="I&apos;ll shatter your hopes and your bones!" />
+		<string id="NEM_bFq1uJ2" text="You&apos;re a mere annoyance, soon to be forgotten!" />
+		<string id="NEM_NyU5NaB" text="Your defeat is inevitable, accept it gracefully!" />
+		<string id="NEM_uwmR1SB" text="I&apos;ll crush you like an insect under my heel!" />
+		<string id="NEM_7j8oeyH" text="You fight with the grace of a stumbling drunkard!" />
+		<string id="NEM_6u83ykh" text="You&apos;re a disappointment, even to your own ancestors!" />
+		<string id="NEM_vKnRhGi" text="Your efforts are in vain, a waste of breath and steel!" />
+		<string id="NEM_sAhFEbg" text="You dare challenge me? Prepare for a swift and humiliating defeat, fool!" />
+		<string id="NEM_jj4eEJy" text="It seems my grandmother could strike harder than you!" />
+		<string id="NEM_PTVzjjJ" text="I&apos;ve faced farm animals with more skill than your sorry lot!" />
+		<string id="NEM_Cob8S4K" text="I&apos;ll wipe you from the battlefield like an insignificant pest!" />
+		<string id="NEM_nnFnDo3" text="You pathetic rabble will make a fine addition to my trophy room!" />
+		<string id="NEM_OrOieFI" text="Your pathetic attempts at combat are an embarrassment to your lineage!" />
+		<string id="NEM_cICVtdF" text="I&apos;ll make sure your name is forgotten, just like your pitiful skills!" />
+		<string id="NEM_CxmoHQr" text="You fight like a blindfolded peasant swinging a broomstick!" />
+		<string id="NEM_tXrTG4o" text="Your mother would be ashamed to witness your incompetence on the battlefield!" />
+		<string id="NEM_COTUkFN" text="I can&apos;t decide whether to laugh or cry at the sight of your feeble attempts to beat me!" />
+		<string id="NEM_T8WkNR1" text="Your presence is utterly forgettable, much like your futile resistance!" />
+		<string id="NEM_G5UOaRC" text="Even the village fool would put up a better fight than you! How utterly disappointing!" />
+		<string id="NEM_RDRS8qC" text="You&apos;re not worth the dirt on my boots, you wretched cur!" />
+		<string id="NEM_hBgEz2I" text="Your skills are so lacking, it&apos;s a wonder you even found your way onto the battlefield!" />
+		<string id="NEM_j0OWIEY" text="You fight like a sniveling dog, begging for scraps!" />
+		<string id="NEM_O5RrJM9" text="I&apos;ll feast upon your shattered dreams and relish in your misery!" />
+		<string id="NEM_OlerzBD" text="Your strategy is as feeble as your intellect. Prepare for humiliation!" />
+		<string id="NEM_3WmG1DS" text="I&apos;ll enjoy watching you crawl and beg for mercy before delivering your final blow!" />
+		<string id="NEM_2EnGQH4" text="Your bloodline ends here, for I will wipe every trace of your existence from this realm!" />
+		<string id="NEM_9uyscHp" text="Your defeat will be a tale told for generations, a testament to your utter incompetence!" />
+		<string id="NEM_TNUAHBQ" text="I&apos;ll paint the battlefield with your blood, leaving no trace of your pitiful existence!" />
+		<string id="NEM_L6HtFCR" text="Your skills are as sharp as a butter knife. Prepare to be disarmed!" />
+		<string id="NEM_gSsJIZM" text="You&apos;re so weak, even the wind could knock you over!" />
+		<string id="NEM_IUPyeQR" text="I&apos;ll make sure your name is forever synonymous with failure and defeat!" />
+		<string id="NEM_SucNKEg" text="You&apos;re not even worth the effort it takes to draw my sword!" />
+		<string id="NEM_qFARA76" text="I&apos;ll enjoy watching you whimper and beg for mercy, but rest assured, I won&apos;t grant it!" />
+		<string id="NEM_hxRLWur" text="Your ancestors must be weeping in shame at the sight of your incompetence!" />
+		<string id="NEM_D3mBBoS" text="Your feeble attempts at resistance amuse me. How long will you cling to false hope?" />
+		<string id="NEM_ZTpmLMf" text="I&apos;ll carve a smile into your face as a lasting reminder of the humiliation you&apos;ll suffer!" />
+		<string id="NEM_5A8G0lB" text="Your battle cries are nothing more than the wailing of a defeated soul!" />
+		<string id="NEM_H7v7P6y" text="Bow before your conqueror!" />
+		<string id="NEM_dZXqQyG" text="Tremble in the presence of true power!" />
+		<string id="NEM_9WA7A6n" text="Your defeat is inevitable!" />
+		<string id="NEM_UyOyF1v" text="Prepare to meet your doom!" />
+		<string id="NEM_dzQWCte" text="I&apos;ll make you beg for mercy!" />
+		<string id="NEM_7nUB0L6" text="Witness the might of a true warrior!" />
+		<string id="NEM_EMxfwFn" text="Your resistance is futile!" />
+		<string id="NEM_FGw3WB0" text="This battle will be your last!" />
+		<string id="NEM_73nus3D" text="Your skills are no match for mine!" />
+		<string id="NEM_HaXL9Tt" text="Face me if you dare, coward!" />
+		<string id="NEM_dOqh2jD" text="I&apos;ll scatter your bones across the battlefield!" />
+		<string id="NEM_tVZH3jb" text="You&apos;re nothing but a stain on my blade!" />
+		<string id="NEM_WHaKP64" text="Kneel before me, and I may spare your life!" />
+		<string id="NEM_IcYmOuT" text="There will be blood!" />
+		<string id="NEM_no8Iw2A" text="I’m gonna cut your throat!" />
+		<string id="NEM_ljSjDAw" text="I will carve toothpicks from your finger-bones!" />
+		<string id="NEM_F4kYv6I" text="I only tell you one time! Don&apos;t fight me! Don&apos;t you ever try to fight me!" />
+		<string id="NEM_G5T906n" text="You are more suited for pillow fights than real combat!" />
+		<string id="NEM_e4Hiqnv" text="You better drop that, or you won&apos;t believe what happens next, even while it&apos;s happening!" />
+		<string id="NEM_NitM8w7" text="I do have are a very particular set of skills!" />
+		<string id="NEM_x924OlG" text="I will drown you in butter!" />
+		<string id="NEM_QX5iLev" text="You should be beaten and often, and by someone who knows how!" />
+		<string id="NEM_EE3pNN4" text="Whatcha gonna do about that?! You gonna stop me?!" />
+		<string id="NEM_XCr2YVO" text="You will suffocate in my arms!" />
+		<string id="NEM_kaMkUOM" text="I will feed you to the pigs!" />
+		<string id="NEM_8vJCBgi" text="You&apos;re gonna look pretty funny tryin&apos; to eat with no teeth!" />
+		<string id="NEM_bLWRBJ6" text="You made a special effort to not look like a corpse!" />
+		<string id="NEM_nlzxbTU" text="I&apos;ll break my foot off in your lordly arse!" />
+		<string id="NEM_znGGg8g" text="I&apos;ll beat the hell from you!" />
+		<string id="NEM_JZfjFZ4" text="You&apos;re about as fearsome as a bunny in a field of carrots!" />
+		<string id="NEM_1bTU9CZ" text="I swear to my mother, if you touch me, you are dead!" />
+		<string id="NEM_TpdsePZ" text="Go ahead, make my day!" />
+		<string id="NEM_qCOTAuE" text="I&apos;ll gut you like a fish!" />
+		<string id="NEM_vuNd36j" text="Your battle strategy is like a dance with no partner!" />
+		<string id="NEM_O1OrqBw" text="I&apos;m giving you a choice: obey or will be punished!" />
+		<string id="NEM_zHeVDAv" text="I&apos;m going to ram my fist into your stomach and break your god-damn spine!" />
+		<string id="NEM_vb2O4A0" text="You are playing with the wrong lady!" />
+		<string id="NEM_I3qGNjA" text="I will strangle you with my scarf!" />
+		<string id="NEM_IS5MpmW" text="I&apos;m gonna cut your heart out with a spoon!" />
+		<string id="NEM_u5cAWBR" text="Come here and be ready for hot buttering!" />
+		<string id="NEM_f9VLobL" text="I&apos;m gonna rip your spine out, I swear to God!" />
+		<string id="NEM_A4RdiDg" text="I am gonna send you to a deep, dark place and I am gonna have fun doing it!" />
+		<string id="NEM_uzeIiyp" text="You&apos;re about as fearsome as a kitten with a feather toy!" />
+		<string id="NEM_B9EdM2f" text="I&apos;ll send you straight to hell!" />
+		<string id="NEM_4LZaVEq" text="You&apos;re gonna die screaming... and I&apos;m gonna watch!" />
+		<string id="NEM_FfuHf2I" text="I&apos;m just going to bash your brains in. Gonna bash &apos;em right in!" />
+		<string id="NEM_vhijn3y" text="I will put your skull on my throne of skulls!" />
+		<string id="NEM_IMA2CbJ" text="I&apos;m gonna barbecue yo&apos; ass in butter!" />
+		<string id="NEM_oM8ZgHu" text="I&apos;m gonna punch you right to the babymaker! A straight shot!" />
+		<string id="NEM_Yd8DPnD" text="I&apos;m gonna hit you so hard, your children will be born bruised!" />
+		<string id="NEM_57H18zE" text="Prepare to die!" />
+		<string id="NEM_4OlEAUx" text="Prepare to be crushed!" />
+		<string id="NEM_fKNF0L4" text="Prepare to be sacrificed!" />
+		<string id="NEM_Umglu7m" text="Come back here and face me!" />
+		<string id="NEM_FhAEqUd" text="Surrender now and save yourself!" />
+		<string id="NEM_ww4vWUI" text="You call yourself a warrior?" />
+		<string id="NEM_I8YN1fa" text="I&apos;ve seen newborns put up a better fight!" />
+		<string id="NEM_hr1pveN" text="Your efforts are in vain!" />
+		<string id="NEM_tMoYVmr" text="Is that the best you&apos;ve got?" />
+		<string id="NEM_djy7Lf1" text="Pathetic weakling, prepare to taste defeat!" />
+		<string id="NEM_RVXH4cj" text="You&apos;re a stain on the battlefield, easily wiped away!" />
+		<string id="NEM_mcYkVq0" text="You swing like a blindfolded child!" />
+		<string id="NEM_XfacyDN" text="Your skills are laughable, just like your resolve!" />
+		<string id="NEM_unnc3IB" text="I&apos;ll shatter your hopes and your bones!" />
+		<string id="NEM_27irxUf" text="You&apos;re a mere annoyance, soon to be forgotten!" />
+		<string id="NEM_g60Ldib" text="Your defeat is inevitable, accept it gracefully!" />
+		<string id="NEM_FTmM797" text="I&apos;ll crush you like an insect under my heel!" />
+		<string id="NEM_T7FQbyR" text="You fight with the grace of a stumbling drunkard!" />
+		<string id="NEM_Y4fTCOU" text="You&apos;re a disappointment, even to your own ancestors!" />
+		<string id="NEM_YiCBTXc" text="Your efforts are in vain, a waste of breath and steel!" />
+		<string id="NEM_qsEgayh" text="You dare challenge me? Prepare for a swift and humiliating defeat, fool!" />
+		<string id="NEM_OuuUUkZ" text="It seems my grandmother could strike harder than you!" />
+		<string id="NEM_IAYZHXZ" text="I&apos;ve faced farm animals with more skill than your sorry lot!" />
+		<string id="NEM_91poyRS" text="I&apos;ll wipe you from the battlefield like an insignificant pest!" />
+		<string id="NEM_BT1ZS5P" text="You pathetic rabble will make a fine addition to my trophy room!" />
+		<string id="NEM_ggE1dld" text="Your pathetic attempts at combat are an embarrassment to your lineage!" />
+		<string id="NEM_T8Eefhz" text="I&apos;ll make sure your name is forgotten, just like your pitiful skills!" />
+		<string id="NEM_x6A6H72" text="You fight like a blindfolded peasant swinging a broomstick!" />
+		<string id="NEM_rHNoSsD" text="Your mother would be ashamed to witness your incompetence on the battlefield!" />
+		<string id="NEM_71FflgH" text="I can&apos;t decide whether to laugh or cry at the sight of your feeble attempts to beat me!" />
+		<string id="NEM_2knqtuc" text="Your presence is utterly forgettable, much like your futile resistance!" />
+		<string id="NEM_Z4BerIX" text="Even the village fool would put up a better fight than you! How utterly disappointing!" />
+		<string id="NEM_dWaS7EN" text="You&apos;re not worth the dirt on my boots, you wretched cur!" />
+		<string id="NEM_ekOjNi6" text="Your skills are so lacking, it&apos;s a wonder you even found your way onto the battlefield!" />
+		<string id="NEM_FlnT5cl" text="You fight like a sniveling dog, begging for scraps!" />
+		<string id="NEM_7buGHkA" text="I&apos;ll feast upon your shattered dreams and relish in your misery!" />
+		<string id="NEM_48782Lq" text="Your strategy is as feeble as your intellect. Prepare for humiliation!" />
+		<string id="NEM_7YdUIbm" text="I&apos;ll enjoy watching you crawl and beg for mercy before delivering your final blow!" />
+		<string id="NEM_3hc6Tij" text="Your bloodline ends here, for I will wipe every trace of your existence from this realm!" />
+		<string id="NEM_sFYc8Nr" text="Your defeat will be a tale told for generations, a testament to your utter incompetence!" />
+		<string id="NEM_xoU2A9K" text="I&apos;ll paint the battlefield with your blood, leaving no trace of your pitiful existence!" />
+		<string id="NEM_nlbjstj" text="Your skills are as sharp as a butter knife. Prepare to be disarmed!" />
+		<string id="NEM_hqxPhKI" text="You&apos;re so weak, even the wind could knock you over!" />
+		<string id="NEM_tv49LRu" text="I&apos;ll make sure your name is forever synonymous with failure and defeat!" />
+		<string id="NEM_nHJ6kjf" text="You&apos;re not even worth the effort it takes to draw my sword!" />
+		<string id="NEM_2Co9c9w" text="I&apos;ll enjoy watching you whimper and beg for mercy, but rest assured, I won&apos;t grant it!" />
+		<string id="NEM_z75Wyxa" text="Your ancestors must be weeping in shame at the sight of your incompetence!" />
+		<string id="NEM_VRPtMDj" text="Your feeble attempts at resistance amuse me. How long will you cling to false hope?" />
+		<string id="NEM_t37vf7o" text="I&apos;ll carve a smile into your face as a lasting reminder of the humiliation you&apos;ll suffer!" />
+		<string id="NEM_aLsmMRl" text="Your battle cries are nothing more than the wailing of a defeated soul!" />
+		<string id="NEM_YBhGCt1" text="Bow before your conqueror!" />
+		<string id="NEM_FxpP4HK" text="Tremble in the presence of true power!" />
+		<string id="NEM_omdCqdY" text="Your defeat is inevitable!" />
+		<string id="NEM_hWzfUp8" text="Prepare to meet your doom!" />
+		<string id="NEM_FpAVLE6" text="I&apos;ll make you beg for mercy!" />
+		<string id="NEM_nAUNWfy" text="Witness the might of a true warrior!" />
+		<string id="NEM_SB41cFZ" text="Your resistance is futile!" />
+		<string id="NEM_WiExEKI" text="This battle will be your last!" />
+		<string id="NEM_q2v12Ok" text="Your skills are no match for mine!" />
+		<string id="NEM_db3jT06" text="Face me if you dare, coward!" />
+		<string id="NEM_AE5cFbn" text="I&apos;ll scatter your bones across the battlefield!" />
+		<string id="NEM_vvgOpfQ" text="You&apos;re nothing but a stain on my blade!" />
+		<string id="NEM_EbEKHBH" text="Kneel before me, and I may spare your life!" />
+		<string id="NEM_4RStGRg" text="I&apos;ll hit you so hard, I&apos;ll kill your whole family!" />
+		<string id="NEM_b6NlUCb" text="I&apos;ll cleave through your armor and feast on your cowardly heart!" />
+		<string id="NEM_R7R1Bm0" text="I live, I love, I slay, and I am content!" />
+		<string id="NEM_aonE7Hw" text="I don&apos;t start fights! I finish them!" />
+		<string id="NEM_zNzbIcF" text="This will be over quickly! You will not enjoy this!" />
+		<string id="NEM_yizW61e" text="You are the lowest form of life in this land!" />
+		<string id="NEM_pxZ4uST" text="Sometimes I do what I want to do! The rest of the time, I do what I have to!" />
+		<string id="NEM_BoMQmpm" text="You are so scared, your bones are clicking!" />
+		<string id="NEM_FafSvup" text="I can see you are anxious to die!" />
+		<string id="NEM_4bu0nNY" text="Victory belongs to those who believe in it the most and believe in it the longest!" />
+		<string id="NEM_1usSG0j" text="Before my time is over, I will look down upon your corpse and smile!" />
+		<string id="NEM_qDokuTp" text="Your mission is to kill me. My mission is to kill you first. And I&apos;m good!" />
+		<string id="NEM_fOqSYXA" text="When I give the signal, you get ready to die!" />
+		<string id="NEM_WVF1fpJ" text="I will remove your teeth one by one!" />
+		<string id="NEM_W6jNFkw" text="Learn to use your weapon!" />
+		<string id="NEM_CjhCae6" text="I am required to kill, so I kill!" />
+		<string id="NEM_LhvlTUb" text="You&apos;re not gonna hurt me, I&apos;m gonna hurt you!" />
+		<string id="NEM_P0FaFhN" text="You probably heard we ain&apos;t in the prisoner-takin&apos; business!" />
+		<string id="NEM_Mj3xc9y" text="It will end, soon. But before it does, you will have to die!" />
+		<string id="NEM_lzR8pOc" text="I will catch you and will put you in a cage!" />
+		<string id="NEM_jYwzisE" text="You&apos;re are going to die! Don&apos;t you realize? Can&apos;t you see?" />
+		<string id="NEM_lNbPGi7" text="You should be on your knees!" />
+		<string id="NEM_bZPznGX" text="I will rain down in a godly firestorm upon you!" />
+		<string id="NEM_mszKcHg" text="I will massacre you! I will mess you up!" />
+		<string id="NEM_Dxn7WKL" text="I&apos;ll bleed ya, real quiet. Leave ya here. Got that?" />
+		<string id="NEM_vdtSOk3" text="I will knock your lord-ass down!" />
+		<string id="NEM_rwnEVG2" text="I will tear your soul apart!" />
+		<string id="NEM_SgrYzq5" text="I&apos;ll bathe the stars with your blood!" />
+		<string id="NEM_zUQT1iT" text="You ever pick up your teeth with broken fingers?" />
+		<string id="NEM_7h76l8c" text="You do not know what pain is, yet! You will learn!" />
+		<string id="NEM_0EdtTSS" text="I’m going to nail your ass to the wall!" />
+		<string id="NEM_DtlIqqm" text="I will feed you your heart with a spoon!" />
+		<string id="NEM_KUjNaqy" text="I&apos;ll snatch the life right outta you, understand?!" />
+		<string id="NEM_FNvY3jp" text="I&apos;m going to ram my fist into your stomach and break your god-damn spine!" />
+		<string id="NEM_YwHndEX" text="You are playing with the wrong lady!" />
+		<string id="NEM_eORxLaM" text="I am gonna send you to a deep, dark place and I am gonna have fun doing it!" />
+		<string id="NEM_c7qF5B1" text="You&apos;re gonna die screaming... and I&apos;m gonna watch!" />
+		<string id="NEM_ajldBHw" text="Prepare to die!" />
+		<string id="NEM_VDNGxM2" text="Prepare to be crushed!" />
+		<string id="NEM_QPzvL4U" text="Prepare to be sacrificed!" />
+		<string id="NEM_I15lFzA" text="Come back here and face me!" />
+		<string id="NEM_0PyQmFY" text="Surrender now and save yourself!" />
+		<string id="NEM_rSwdYDz" text="You call yourself a warrior?" />
+		<string id="NEM_2qY5Oht" text="I&apos;ve seen newborns put up a better fight!" />
+		<string id="NEM_Ah1Zl1L" text="Your efforts are in vain!" />
+		<string id="NEM_ekdlQTi" text="Is that the best you&apos;ve got?" />
+		<string id="NEM_p7n2CEl" text="Pathetic weakling, prepare to taste defeat!" />
+		<string id="NEM_VyrZ3Zx" text="You&apos;re a stain on the battlefield, easily wiped away!" />
+		<string id="NEM_caORPhJ" text="You swing like a blindfolded child!" />
+		<string id="NEM_gWMCYzT" text="Your skills are laughable, just like your resolve!" />
+		<string id="NEM_hIgocN3" text="I&apos;ll shatter your hopes and your bones!" />
+		<string id="NEM_6v9bHc3" text="You&apos;re a mere annoyance, soon to be forgotten!" />
+		<string id="NEM_9Ml2Upm" text="Your defeat is inevitable, accept it gracefully!" />
+		<string id="NEM_u1C0ljG" text="I&apos;ve faced mightier foes in my dreams!" />
+		<string id="NEM_AEmM6QI" text="I&apos;ll crush you like an insect under my heel!" />
+		<string id="NEM_wAFrDoV" text="You&apos;ll need more than luck to match my skill!" />
+		<string id="NEM_Lx7tbWR" text="Your armor might be shiny, but it won&apos;t protect you from my wit!" />
+		<string id="NEM_fJcuNjX" text="You dare challenge me? Prepare for a swift and humiliating defeat, fool!" />
+		<string id="NEM_FPGIb2d" text="It seems my grandmother could strike harder than you!" />
+		<string id="NEM_BHKpORr" text="I&apos;ve faced farm animals with more skill than your sorry lot!" />
+		<string id="NEM_oebNuPI" text="I&apos;ll wipe you from the battlefield like an insignificant pest!" />
+		<string id="NEM_88XYFl6" text="You&apos;re a mere annoyance, soon to be forgotten!" />
+		<string id="NEM_y3gAftQ" text="Your skills are laughable, just like your resolve!" />
+		<string id="NEM_mYMLLd2" text="I&apos;ll make sure your name is forgotten, just like your pitiful skills!" />
+		<string id="NEM_xGgp8wU" text="You swing like a blindfolded child!" />
+		<string id="NEM_QCIjunc" text="You&apos;re a stain on the battlefield, easily wiped away!" />
+		<string id="NEM_Dyw0d0e" text="I can&apos;t decide whether to laugh or cry at the sight of your feeble attempts to beat me!" />
+		<string id="NEM_PNCX2Ch" text="Are you trying to fight or merely rehearsing for a comedy show?" />
+		<string id="NEM_XlzgWqt" text="It&apos;s not a battle; it&apos;s an entertainment performance with you as the jester!" />
+		<string id="NEM_zuSgvh5" text="You&apos;re not a knight; you&apos;re a walking training dummy!" />
+		<string id="NEM_0RxoNlS" text="Your attack is like a raindrop in a storm—insignificant!" />
+		<string id="NEM_g3ggCD0" text="I&apos;ll engrave your defeat on your gravestone!" />
+		<string id="NEM_bJEhJub" text="You look like a warrior, but you fight like a frightened hare!" />
+		<string id="NEM_3Sj7TAE" text="Your tactics are as old as your armor—outdated and rusty!" />
+		<string id="NEM_sWkGq8U" text="Watch closely; this is what a true warrior looks like!" />
+		<string id="NEM_Lep3t1I" text="You think you&apos;re a lion, but you&apos;re just a purring kitten!" />
+		<string id="NEM_hNc5fSQ" text="If brains were swords, you&apos;d be unarmed!" />
+		<string id="NEM_sXpDeTE" text="Your skills are so laughable; even the tavern bards won&apos;t sing about you!" />
+		<string id="NEM_XZVcz0z" text="You&apos;re an open book, and I&apos;ve read the ending—your defeat!" />
+		<string id="NEM_PKxUGhr" text="You&apos;re fighting for pride, but I&apos;m fighting for glory!" />
+		<string id="NEM_nl6CztG" text="My victory is certain; it&apos;s just a matter of how spectacular it will be!" />
+		<string id="NEM_CHGFcGR" text="Your battle strategy is like a chicken dance—awkward and ineffective!" />
+		<string id="NEM_aQdfZ2H" text="My swordsmanship will have your head spinning before your body falls!" />
+		<string id="NEM_nqztD1R" text="Did you learn to fight by watching a tavern brawl?" />
+		<string id="NEM_gK6FVjz" text="It&apos;s almost adorable how you think you stand a chance against me!" />
+		<string id="NEM_BnwzCb6" text="I&apos;m not just a warrior; I&apos;m a legend in the making!" />
+		<string id="NEM_4s0cb1D" text="You&apos;re a knight in rusted armor, facing a polished blade!" />
+		<string id="NEM_BqumCD1" text="I&apos;ll send you back to your cave with your tail between your legs!" />
+		<string id="NEM_Q0doCkV" text="You&apos;re about as threatening as a butterfly in a field of roses!" />
+		<string id="NEM_mtN8KtT" text="I&apos;ll dance around you like a nimble shadow, and you won&apos;t lay a finger on me!" />
+		<string id="NEM_NgbhKrk" text="Your arrogance is your downfall, and I&apos;ll be the one to prove it!" />
+		<string id="NEM_qIyEGP7" text="My victory is written in the stars, and you can&apos;t escape destiny!" />
+		<string id="NEM_EgwOQi4" text="Your tactics are like an old parchment—fading and ineffective!" />
+		<string id="NEM_Da9iFej" text="You&apos;re a windmill, and my weapon is a hurricane!" />
+		<string id="NEM_A4WzRpR" text="I hope you brought a pen to sign your surrender, for my weapon is the ink!" />
+		<string id="NEM_tOGyoQ1" text="My strategy is like a thunderbolt—swift and unstoppable!" />
+		<string id="NEM_GgBJAKG" text="You&apos;re a pebble in my path; I&apos;ll crush you underfoot!" />
+		<string id="NEM_oxj8rYV" text="I&apos;ll be the exclamation mark to your pitiful sentence!" />
+		<string id="NEM_jDSSTWl" text="Your courage is like a flickering candle, about to be snuffed out!" />
+		<string id="NEM_GEXG43G" text="My weapon will slice through your defenses like a hot knife through butter!" />
+		<string id="NEM_Hm56Gb1" text="Your armor is shiny, but your heart is hollow!" />
+		<string id="NEM_FuonThG" text="Your fighting style is so chaotic; it&apos;s like watching a mating squirrel!" />
+		<string id="NEM_mbuSHVv" text="Are you lost, or did you think you&apos;d find treasure in defeat?" />
+		<string id="NEM_gjH3GQF" text="I&apos;d call you a worthy adversary, but that would be an exaggeration!" />
+		<string id="NEM_gTOAR6K" text="I&apos;m a wordsmith of battle, and my taunts are sharper than my sword!" />
+		<string id="NEM_dn8zx2y" text="Is that your battle stance, or did you trip on your own feet?" />
+		<string id="NEM_zHhz5Jv" text="I&apos;ll defeat you so soundly that your ancestors will feel it in their graves!" />
+		<string id="NEM_2Aans4D" text="You&apos;re like a plague, but lucky me, I brought a remedy!" />
+		<string id="NEM_C4NKS3w" text="I&apos;m the hero of this tale, and you&apos;re just the footnote!" />
+		<string id="NEM_ZtEUgve" text="I&apos;ve defeated dragons, but you&apos;re more like a tiny lizard!" />
+		<string id="NEM_lLdGRWr" text="You fight like a squirrel trying to gather nuts in a hurricane!" />
+		<string id="NEM_gYHRfYz" text="Your tactics are about as clever as a chicken crossing the road!" />
+		<string id="NEM_19b1uBg" text="Are you sure you&apos;re a warrior and not a traveling circus performer?" />
+		<string id="NEM_cd8BiON" text="Your defeat will be so swift, you&apos;ll think you imagined it!" />
+		<string id="NEM_9nNa6Ix" text="I&apos;ll make you sing a new tune—a ballad of defeat!" />
+		<string id="NEM_ZALGE4m" text="You&apos;re like a caterpillar trying to stand tall among butterflies!" />
+		<string id="NEM_nACabPu" text="Are you sure you want to face me? I&apos;m a professional defeater of foes!" />
+		<string id="NEM_mcqUCt6" text="My swordplay is swift, but my wit is even sharper!" />
+		<string id="NEM_WoGfDIv" text="Surrender now, and I&apos;ll let you entertain my court as the court jester!" />
+		<string id="NEM_XZAGtMv" text="You fight as graceful as a three-legged goat on ice!" />
+		<string id="NEM_1diqE9W" text="I&apos;ll make your defeat so legendary, minstrels will sing songs about it for centuries!" />
+		<string id="NEM_fUfA8be" text="My sword has a preference for cutting through pompous knights like you!" />
+		<string id="NEM_1DYWr0b" text="I hope your armor is well-insured because I&apos;m about to dent it!" />
+		<string id="NEM_RH5PRUP" text="I&apos;ve seen scarecrows with better fighting stances than you!" />
+		<string id="NEM_I2X5V2c" text="You&apos;re about as intimidating as a butterfly in a storm!" />
+		<string id="NEM_66NNyiO" text="My weapon has a voracious appetite for victory—and you&apos;re on the menu!" />
+		<string id="NEM_8samFIw" text="You&apos;ll need more than courage to face me; you&apos;ll need a miracle!" />
+		<string id="NEM_4eG6mbP" text="Surrender now, and I&apos;ll even offer you a discount on your ransom!" />
+		<string id="NEM_H0lCdlo" text="You&apos;re about as intimidating as a kitten with a feather!" />
+		<string id="NEM_BfGYAyM" text="Your tactics are like a broken record—repeating the same mistakes!" />
+		<string id="NEM_ZTmpTqj" text="You fight with all the flair of a flamingo on a tightrope!" />
+		<string id="NEM_IZ8OLCX" text="Are you a knight, or just a masquerading court jester?" />
+		<string id="NEM_5JATeoN" text="Your strategy is like a ship without a rudder—lost at sea!" />
+		<string id="NEM_b8bZiNS" text="I&apos;m the hero of this story, and you&apos;re the comic relief!" />
+		<string id="NEM_HaGaols" text="Your armor is polished, but your skills are rusty!" />
+		<string id="NEM_DYRr6uH" text="My sword has a taste for victory, and it&apos;s salivating at the thought of you!" />
+		<string id="NEM_ApLg5Hg" text="I&apos;ve defeated tougher foes in my sleep—literally!" />
+		<string id="NEM_JJ4AaY8" text="You are a worm, crawling in the dirt! I will crush you!" />
+		<string id="NEM_5VrvqZ0" text="Vile rat of the battlefield! Your courage matches the stench of a rotting carcass!" />
+		<string id="NEM_H9jKcJe" text="Imbecile! Soon, you&apos;ll know the icy touch of defeat, and your name will be forgotten!" />
+		<string id="NEM_fa4tD6N" text="Behold, spineless frog! I&apos;ll carve my name into your heart, so the world remembers the day you faced a true warrior!" />
+		<string id="NEM_bjYgTf2" text="You are as sharp as a marble!" />
+		<string id="NEM_N8OrIMe" text="Back-water, hoe-headed, chicken kickin’ pile of hay seed!" />
+		<string id="NEM_zstxagO" text="I’ve seen salad that dresses better than you!" />
+		<string id="NEM_MH9MsBA" text="You started weak and then your performance only declined!" />
+		<string id="NEM_YQ97g6I" text="You&apos;re a stale end piece of white bread!" />
+		<string id="NEM_mOx6XJn" text="Can I have the name of your armorer? I need to know where not to go!" />
+		<string id="NEM_uILGatc" text="Every day is a new day for you, eh?" />
+		<string id="NEM_vbvvKf5" text="You look like an open autopsy!" />
+		<string id="NEM_dFaEa72" text="I&apos;d be grumpy too if I got a jumpscare every time I looked in a mirror!" />
+		<string id="NEM_iaVbWhk" text="Now bugger off and quit bothering me!" />
+		<string id="NEM_TPV3K3F" text="You can&apos;t write without sticking your tongue out!" />
+		<string id="NEM_Sozi3mz" text="Your face looks like a dropped pie!" />
+		<string id="NEM_JWr85sA" text="Hey! There&apos;s some crow shit on your shoulders! Oh my mistake! It&apos;s your head!" />
+		<string id="NEM_oAXAWi8" text="May the hairs on your ass form a net!" />
+		<string id="NEM_vbcdGgw" text="Why do you look like an envelope with no address on it?" />
+		<string id="NEM_pFlzNut" text="You have no friends, no allies, no supporters! You will die like a forgotten hero!" />
+		<string id="NEM_E3Ss893" text="I expected nothing, and I&apos;m still disappointed!" />
+		<string id="NEM_UD1aAcS" text="You have an amazing grasp of the obvious!" />
+		<string id="NEM_cDAcBkF" text="May your first day in hell last ten thousand years, and may it be the shortest!" />
+		<string id="NEM_M8A2nDy" text="If you were a page, you would be intentionally left blank!" />
+		<string id="NEM_GWgTetW" text="You are as useful as a glass hammer!" />
+		<string id="NEM_ONwc8oD" text="You have to be naked to count to twenty-one!" />
+		<string id="NEM_iy00Hll" text="I never forget a face, but in your case I’ll make an exception!" />
+		<string id="NEM_9aUsQ2c" text="You have invaded our sacred soil! You will pay with your life!" />
+		<string id="NEM_K4YIRJz" text="You&apos;re a loser, even in a losing contest you&apos;ll  never get the first place because you&apos;re such a loser!" />
+		<string id="NEM_Th0Jg4a" text="You look like you go to the park to punch birds!" />
+		<string id="NEM_Hxqha8z" text="You look like something I would draw with my left hand!" />
+		<string id="NEM_H3spy3w" text="You were so ugly as a baby that your mother fed you with a catapult!" />
+		<string id="NEM_8BATXrV" text="You’re as deep as a puddle in a pig pen!" />
+		<string id="NEM_P5YAjy8" text="Talking about streets, how is your mother?" />
+		<string id="NEM_9zZsmCZ" text="Your ambition outweighs your skills!" />
+		<string id="NEM_OX57B4o" text="I fight people like you on the way to fights!" />
+		<string id="NEM_4Jx9s9n" text="You&apos;re a pimple on the donkey&apos;s ass!" />
+		<string id="NEM_0zHtb4j" text="I never knew you were so good at being a frog!" />
+		<string id="NEM_kc7zQNW" text="Faint-hearted lapdog! Your destiny is to lick my boots!" />
+		<string id="NEM_VEzPnwq" text="I will fold your armor with you still in it!" />
+		<string id="NEM_C7GkFYi" text="You are a worm, a bug and a flea! You have no size, no shape, no form!" />
+		<string id="NEM_HvcDli4" text="You remind me of the northern end of a southbound horse!" />
+		<string id="NEM_5WchCTw" text="I like you! People say I have no taste, but I like you!" />
+		<string id="NEM_jI2D9kJ" text="You&apos;re the reason God created the middle finger!" />
+		<string id="NEM_vd8Qmep" text="You crawl like a caterpillar, you bite like a mosquito!" />
+		<string id="NEM_pPBnVv6" text="Just out of curiosity, are your parents siblings?!" />
+		<string id="NEM_PufLpDd" text="May all your teeth fall out except for one to give you a toothache!" />
+		<string id="NEM_FBRrdrY" text="If you could meet yourself, you’d hate it!" />
+		<string id="NEM_c4Qvoff" text="You are the oppressor, the enemy! You will end here!" />
+		<string id="NEM_kDBvq44" text="It’s impossible to underestimate you!" />
+		<string id="NEM_R1R3E8T" text="You have a kind face. The kind I like to punch!" />
+		<string id="NEM_gZhACss" text="Everyone who ever loved you was wrong!" />
+		<string id="NEM_YJ450Wm" text="You’re ugly and your mother dresses you funny!" />
+		<string id="NEM_FQl3E7o" text="It&apos;s never wise to be in my way!" />
+		<string id="NEM_saBgrNp" text="Your life is more about regret management than goal achievement, isn’t it?" />
+		<string id="NEM_x0pRS1P" text="Your mother is so poor, the ducks throw bread at her!" />
+		<string id="NEM_pX6ARQp" text="Never in my life have I seen someone’s last two brain cells fight so hard for third place!" />
+		<string id="NEM_5vDcGry" text="Wisdom has been chasing you but you have always been faster!" />
+		<string id="NEM_g51spFg" text="You couldn’t hit water if you fell out of a boat!" />
+		<string id="NEM_KSkP3QH" text="If you need a hug, go to hell and find your mother!" />
+		<string id="NEM_GCXKPpY" text="You&apos;re hard to ignore but worth the effort!" />
+		<string id="NEM_ximkjhm" text="If all the village idiots left their villages and formed a new village, you, would be their village idiot!" />
+		<string id="NEM_OETJHqu" text="I feel smart when I talk to you!" />
+		<string id="NEM_bcmfMa9" text="It pains me that I have to share the same sky with you!" />
+		<string id="NEM_AVwfSho" text="If you were a spice you would be flour!" />
+		<string id="NEM_eKGYhe7" text="You&apos;d be happier in life if your father hadn&apos;t married his sister!" />
+		<string id="NEM_Pm6BZDy" text="When God made you, he used all of the leftover parts!" />
+		<string id="NEM_irdbA5F" text="If you were the prize at the end of a race I&apos;d walk backwards!" />
+		<string id="NEM_4Cn5wue" text="May the cat eat you, and may the devil eat the cat!" />
+		<string id="NEM_mQTVpw9" text="If you had a brain, you&apos;d be dangerous!" />
+		<string id="NEM_v7VvqtU" text="You look like you were dragged through a hedge backwards!" />
+		<string id="NEM_S1bnjsZ" text="You smell and your mother dresses you funny!" />
+		<string id="NEM_KctHmqS" text="People like you are the reason God doesn&apos;t talk to us anymore!" />
+		<string id="NEM_DN4FCx6" text="How much paint did you eat as a child to become this stupid?" />
+		<string id="NEM_VnfqUxB" text="I will poop in your fruit loops!" />
+		<string id="NEM_FZwLlx6" text="You&apos;re so inbred your family tree is a wreath!" />
+		<string id="NEM_e6FISRM" text="I heard your dad was a great man, you must be what’s left!" />
+		<string id="NEM_kTwg2Dd" text="You are only a cold fart warmed up!" />
+		<string id="NEM_BY3Gmth" text="You don’t need to fear success! You have nothing to worry about!" />
+		<string id="NEM_nT4os7t" text="When they lift your skull they can look right into your shoes!" />
+		<string id="NEM_KpxJESX" text="Your garden is overgrown, and your cucumbers are soft!" />
+		<string id="NEM_SFgI7Z5" text="You would make an onion cry!" />
+		<string id="NEM_ZgClaai" text="You will die like a dog, you will rot like a worm!" />
+		<string id="NEM_6hIabAn" text="Who ties your shoes before you leave the house?" />
+		<string id="NEM_LxW2000" text="I’ll come to your house and slam your cupboards!" />
+		<string id="NEM_D7qCwqE" text="You are weak, pathetic, pitiful! You have nothing!" />
+		<string id="NEM_dqqkR2P" text="You have the face of a deep sea racing shrimp!" />
+		<string id="NEM_9oZTmyS" text="I bet you were a slippery baby!" />
+		<string id="NEM_pRdcT7h" text="Where have you been all my life? I don’t know, but I wish you were still there!" />
+		<string id="NEM_Qu4qllB" text="You will do nothing in your life!" />
+		<string id="NEM_6NN2QAP" text="Your mom should have eaten you when your bones were still soft!" />
+		<string id="NEM_b5L8tEC" text="Is your dad your uncle?!" />
+		<string id="NEM_LlKbqcI" text="You look like you&apos;ve been given 3 days to live and you&apos;re on day 5!" />
+		<string id="NEM_LI5D3Ce" text="Looks like someone put a bag over your head and smashed you in the face with a monkey!" />
+		<string id="NEM_TCOaTBq" text="You are so dumb you would get lost going around a pole!" />
+		<string id="NEM_EIVrJHo" text="You are like a brilliant jerk without the brilliance!" />
+		<string id="NEM_Xq7SHZW" text="You&apos;re uglier than 8 acres of stomped grapes!" />
+		<string id="NEM_BcxS4Gv" text="I’ll never forget the first time we met. But I’ll keep trying!" />
+		<string id="NEM_fqcbplA" text="May both sides of your pillow be warm!" />
+		<string id="NEM_jWwbocY" text="I hope a reindeer shits down your chimney!" />
+		<string id="NEM_v0CrrAp" text="Prepare to die!" />
+		<string id="NEM_vOh0rfR" text="Prepare to be crushed!" />
+		<string id="NEM_9KE49jF" text="Prepare to be sacrificed!" />
+		<string id="NEM_3NjbhzT" text="Come back here and face me!" />
+		<string id="NEM_IWy5Re4" text="Surrender now and save yourself!" />
+		<string id="NEM_sr2mBUs" text="You call yourself a warrior?" />
+		<string id="NEM_5ToqAbM" text="I&apos;ve seen newborns put up a better fight!" />
+		<string id="NEM_WIK9bFG" text="Your efforts are in vain!" />
+		<string id="NEM_h2eC2GM" text="Is that the best you&apos;ve got?" />
+		<string id="NEM_N2XwwRz" text="Pathetic weakling, prepare to taste defeat!" />
+		<string id="NEM_hfD9xOT" text="You&apos;re a stain on the battlefield, easily wiped away!" />
+		<string id="NEM_15pV9Hs" text="You swing like a blindfolded child!" />
+		<string id="NEM_UE3fZYB" text="Your skills are laughable, just like your resolve!" />
+		<string id="NEM_89N3cdl" text="I&apos;ll shatter your hopes and your bones!" />
+		<string id="NEM_SF3XoK3" text="You&apos;re a mere annoyance, soon to be forgotten!" />
+		<string id="NEM_aqPUVtA" text="Your defeat is inevitable, accept it gracefully!" />
+		<string id="NEM_F1tGozg" text="I&apos;ll crush you like an insect under my heel!" />
+		<string id="NEM_JuuGHQH" text="You fight with the grace of a stumbling drunkard!" />
+		<string id="NEM_PUe5ACc" text="You&apos;re a disappointment, even to your own ancestors!" />
+		<string id="NEM_nrcfOVG" text="Your efforts are in vain, a waste of breath and steel!" />
+		<string id="NEM_hishhUF" text="You dare challenge me? Prepare for a swift and humiliating defeat, fool!" />
+		<string id="NEM_dwu9TDM" text="It seems my grandmother could strike harder than you!" />
+		<string id="NEM_T4FF3VH" text="I&apos;ve faced farm animals with more skill than your sorry lot!" />
+		<string id="NEM_OCG3Y2X" text="I&apos;ll wipe you from the battlefield like an insignificant pest!" />
+		<string id="NEM_xFovdht" text="You pathetic rabble will make a fine addition to my trophy room!" />
+		<string id="NEM_MYvTqZN" text="Your pathetic attempts at combat are an embarrassment to your lineage!" />
+		<string id="NEM_FP5AWEs" text="I&apos;ll make sure your name is forgotten, just like your pitiful skills!" />
+		<string id="NEM_NliiDth" text="You fight like a blindfolded peasant swinging a broomstick!" />
+		<string id="NEM_RQvZkkW" text="Your mother would be ashamed to witness your incompetence on the battlefield!" />
+		<string id="NEM_tq9i5gT" text="I can&apos;t decide whether to laugh or cry at the sight of your feeble attempts to beat me!" />
+		<string id="NEM_dPSfaHa" text="Your presence is utterly forgettable, much like your futile resistance!" />
+		<string id="NEM_oYj94mS" text="Even the village fool would put up a better fight than you! How utterly disappointing!" />
+		<string id="NEM_VWVA1KH" text="You&apos;re not worth the dirt on my boots, you wretched cur!" />
+		<string id="NEM_9ZHrozb" text="Your skills are so lacking, it&apos;s a wonder you even found your way onto the battlefield!" />
+		<string id="NEM_Bhvby5a" text="You fight like a sniveling dog, begging for scraps!" />
+		<string id="NEM_6xteaDV" text="I&apos;ll feast upon your shattered dreams and relish in your misery!" />
+		<string id="NEM_74sEbNC" text="Your strategy is as feeble as your intellect. Prepare for humiliation!" />
+		<string id="NEM_GuuBjDB" text="I&apos;ll enjoy watching you crawl and beg for mercy before delivering your final blow!" />
+		<string id="NEM_JGKCjvR" text="Your bloodline ends here, for I will wipe every trace of your existence from this realm!" />
+		<string id="NEM_lrvoBHU" text="Your defeat will be a tale told for generations, a testament to your utter incompetence!" />
+		<string id="NEM_O034V0V" text="I&apos;ll paint the battlefield with your blood, leaving no trace of your pitiful existence!" />
+		<string id="NEM_7fqtX2w" text="Your skills are as sharp as a butter knife. Prepare to be disarmed!" />
+		<string id="NEM_JHVzCMx" text="You&apos;re so weak, even the wind could knock you over!" />
+		<string id="NEM_STjoGj2" text="I&apos;ll make sure your name is forever synonymous with failure and defeat!" />
+		<string id="NEM_fUqhf4g" text="You&apos;re not even worth the effort it takes to draw my sword!" />
+		<string id="NEM_NLdX7Bs" text="I&apos;ll enjoy watching you whimper and beg for mercy, but rest assured, I won&apos;t grant it!" />
+		<string id="NEM_T6BluZ7" text="Your ancestors must be weeping in shame at the sight of your incompetence!" />
+		<string id="NEM_K1JrwmU" text="Your feeble attempts at resistance amuse me. How long will you cling to false hope?" />
+		<string id="NEM_dWvze27" text="I&apos;ll carve a smile into your face as a lasting reminder of the humiliation you&apos;ll suffer!" />
+		<string id="NEM_VyNwjHZ" text="Your battle cries are nothing more than the wailing of a defeated soul!" />
+		<string id="NEM_UFgxF5I" text="Bow before your conqueror!" />
+		<string id="NEM_mlJhqkB" text="Tremble in the presence of true power!" />
+		<string id="NEM_37kChHV" text="Your defeat is inevitable!" />
+		<string id="NEM_T4oQ3rU" text="Prepare to meet your doom!" />
+		<string id="NEM_rIYObnT" text="I&apos;ll make you beg for mercy!" />
+		<string id="NEM_dN8PCme" text="Witness the might of a true warrior!" />
+		<string id="NEM_RMmwR8W" text="You fight like a chicken with its head cut off—frantic and clueless!" />
+		<string id="NEM_hJ265jZ" text="I&apos;ll leave you with a defeat so embarrassing, even the bard won&apos;t sing about it!" />
+		<string id="NEM_1ewtOsp" text="Your defeat will be the stuff of legends—told around campfires for ages!" />
+		<string id="NEM_81iKplY" text="My sword is an expert at slicing through overconfidence!" />
+		<string id="NEM_ieckzlL" text="I hope your armor is as strong as your delusions of victory!" />
+		<string id="NEM_FEmVrDF" text="I&apos;ll make your defeat so spectacular, even the gods will applaud!" />
+		<string id="NEM_mxZqCCv" text="Your defeat is imminent, like the rising sun!" />
+		<string id="NEM_EgHvVkk" text="My sword is the writer of your tragic tale!" />
+		<string id="NEM_EFgH7DB" text="I&apos;ll defeat you with one hand and use the other to hold my drink!" />
+		<string id="NEM_sVj0Nvg" text="You move like a scarecrow in a storm!" />
+		<string id="NEM_HiKz54n" text="Your armor is as heavy as your defeat will be!" />
+		<string id="NEM_0XdLhDT" text="Your defense is as sturdy as a spider&apos;s web!" />
+		<string id="NEM_YNIyJs0" text="Coward! Lay down your weapon!" />
+		<string id="NEM_QbvVUSd" text="Your courage is as fleeting as a summer breeze!" />
+		<string id="NEM_bhy4HVW" text="I&apos;ll make your defeat so spectacular, the stars will weep!" />
+		<string id="NEM_A4Fx0xL" text="You&apos;re like a dragon without teeth—no bite, only bluster!" />
+		<string id="NEM_DwNB9h9" text="I&apos;ll slice through your defenses like a hawk through the sky!" />
+		<string id="NEM_uhOANCj" text="You&apos;re about as fearsome as a rabbit in a carrot patch!" />
+		<string id="NEM_GdXQNWt" text="Prepare to swim in a river of blood!" />
+		<string id="NEM_CGEXU0n" text="You dare stand before me? Prepare to face the wrath of a thousand storms!" />
+		<string id="NEM_WeLwGiJ" text="I&apos;ll cleave through your armor and feast on your cowardly heart!" />
+		<string id="NEM_KKjNeNR" text="Do you know what horrors await you?!" />
+		<string id="NEM_Woudg80" text="I live, I love, I slay, and I am content!" />
+		<string id="NEM_WPcHaBO" text="Lamentations of your kin will echo across the battlefield!" />
+		<string id="NEM_hVvKgY4" text="What does it matter to me, I have only one life to lose!" />
+		<string id="NEM_2lUXlFR" text="May the Force be with me!" />
+		<string id="NEM_pqMYSZn" text="Once you start down the dark path, forever will it dominate your destiny!" />
+		<string id="NEM_1EHsZTg" text="Fear is the path to the dark side! Fear leads to anger!" />
+		<string id="NEM_AD2a52t" text="Anger leads to hate! Hate leads to suffering!" />
+		<string id="NEM_ThZ2PoV" text="No bastard ever won by dying! He won by making the other poor dumb bastard die!" />
+		<string id="NEM_SWjYagC" text="Honor the gods! Love your woman! Defend your country!" />
+		<string id="NEM_ZtshmJu" text="Live for nothing or die for something!" />
+		<string id="NEM_NnDWITF" text="You will hear the ring of our swords and you will know what we can do!" />
+		<string id="NEM_4yPXfab" text="Every man who wages war believes god is on his side!" />
+		<string id="NEM_Ip2tZVY" text="Only the dead have seen the end of war!" />
+		<string id="NEM_jyQkYox" text="For tonight, you dine in hell!" />
+		<string id="NEM_9xAdrEO" text="At my command, unleash hell!" />
+		<string id="NEM_zutemUg" text="I don&apos;t start fights! I finish them!" />
+		<string id="NEM_AWSNJEK" text="What we do in life, echoes in eternity!" />
+		<string id="NEM_dOe27HG" text="There will be no glory in your sacrifice!" />
+		<string id="NEM_EzqNf7m" text="We&apos;ll give you nothing, but will take everything!" />
+		<string id="NEM_Hm9jCLX" text="This will be over quickly! You will not enjoy this!" />
+		<string id="NEM_DW5ZIpH" text="You will come back without your shield but on it!" />
+		<string id="NEM_3dkIJAM" text="Unless I miss my guess, we&apos;re in for one wild fight!" />
+		<string id="NEM_Cri1T5B" text="Prepare to die!" />
+		<string id="NEM_nCnK3wH" text="Prepare to be crushed!" />
+		<string id="NEM_BH4DSEG" text="Prepare to be sacrificed!" />
+		<string id="NEM_YCqWw2g" text="Come back here and face me!" />
+		<string id="NEM_5HDdlE6" text="Surrender now and save yourself!" />
+		<string id="NEM_7BsU30M" text="You call yourself a warrior?" />
+		<string id="NEM_81Npe5c" text="I&apos;ve seen newborns put up a better fight!" />
+		<string id="NEM_PmXIR06" text="Your efforts are in vain!" />
+		<string id="NEM_UIlXRS1" text="Is that the best you&apos;ve got?" />
+		<string id="NEM_vYdSgUV" text="Pathetic weakling, prepare to taste defeat!" />
+		<string id="NEM_tUotmFR" text="You&apos;re a stain on the battlefield, easily wiped away!" />
+		<string id="NEM_X7uD83D" text="You swing like a blindfolded child!" />
+		<string id="NEM_r61E4nA" text="Your skills are laughable, just like your resolve!" />
+		<string id="NEM_zgHY6RM" text="I&apos;ll shatter your hopes and your bones!" />
+		<string id="NEM_Jae9DM3" text="You&apos;re a mere annoyance, soon to be forgotten!" />
+		<string id="NEM_aGEbpoV" text="Your defeat is inevitable, accept it gracefully!" />
+		<string id="NEM_kmqHqUQ" text="I&apos;ll crush you like an insect under my heel!" />
+		<string id="NEM_vE9E2aP" text="You fight with the grace of a stumbling drunkard!" />
+		<string id="NEM_YIahc2D" text="You&apos;re a disappointment, even to your own ancestors!" />
+		<string id="NEM_lPGmROx" text="Your efforts are in vain, a waste of breath and steel!" />
+		<string id="NEM_czk0bpm" text="You dare challenge me? Prepare for a swift and humiliating defeat, fool!" />
+		<string id="NEM_2YiBrSx" text="I am ready to decorate the grounds with your innards" />
+		<string id="NEM_dyMSAVD" text="Survival is all that matters!" />
+		<string id="NEM_pDe8Iuj" text="You are not a wolf, you are just a dog without manners!" />
+		<string id="NEM_FNytI8Q" text="Your skull will look great in my trophy room!" />
+		<string id="NEM_bb8Nk9j" text="Don&apos;t get cute with me, you cabbage!" />
+		<string id="NEM_G3o2cBQ" text="I&apos;ll finish you quickly!" />
+		<string id="NEM_sW0xVBK" text="I&apos;ll dissect you!" />
+		<string id="NEM_x7QXrKV" text="No one stopped me yet!" />
+		<string id="NEM_yKs2W2p" text="Your thing is tiny!" />
+		<string id="NEM_gbUIj9x" text="I&apos;m gonna bite the &apos;eads of yer kids! An&apos; yer birdies! An&apos; yer dogs!" />
+		<string id="NEM_BTUZuAW" text="You petulant bollocks!" />
+		<string id="NEM_J7ZA6we" text="I&apos;ll rip your spine out of your arshole!" />
+		<string id="NEM_KmG4GHi" text="I&apos;ll use your blood to spice my stew!" />
+		<string id="NEM_VdzNpJR" text="I&apos;ll suck marrow from your bones!" />
+		<string id="NEM_89BYMzC" text="I&apos;ll feast upon your shattered dreams and relish in your misery!" />
+		<string id="NEM_AVDbepT" text="Your strategy is as feeble as your intellect. Prepare for humiliation!" />
+		<string id="NEM_1PctTra" text="I&apos;ll enjoy watching you crawl and beg for mercy before delivering your final blow!" />
+		<string id="NEM_W6Mtw2P" text="Your bloodline ends here, for I will wipe every trace of your existence from this realm!" />
+		<string id="NEM_8MyzjoM" text="Your defeat will be a tale told for generations, a testament to your utter incompetence!" />
+		<string id="NEM_Ywe9x7N" text="I&apos;ll paint the battlefield with your blood, leaving no trace of your pitiful existence!" />
+		<string id="NEM_C37mX1W" text="Your skills are as sharp as a butter knife. Prepare to be disarmed!" />
+		<string id="NEM_2gU2MFY" text="You&apos;re so weak, even the wind could knock you over!" />
+		<string id="NEM_odVZPsh" text="I&apos;ll make sure your name is forever synonymous with failure and defeat!" />
+		<string id="NEM_kzAwFFj" text="You&apos;re not even worth the effort it takes to draw my sword!" />
+		<string id="NEM_BzIvPEk" text="I&apos;ll enjoy watching you whimper and beg for mercy, but rest assured, I won&apos;t grant it!" />
+		<string id="NEM_JYZdZKa" text="Your ancestors must be weeping in shame at the sight of your incompetence!" />
+		<string id="NEM_VasMq3i" text="Your feeble attempts at resistance amuse me. How long will you cling to false hope?" />
+		<string id="NEM_A4OQEcL" text="I&apos;ll carve a smile into your face as a lasting reminder of the humiliation you&apos;ll suffer!" />
+		<string id="NEM_Oak0bms" text="Your battle cries are nothing more than the wailing of a defeated soul!" />
+		<string id="NEM_tTV4xWs" text="Bow before your conqueror!" />
+		<string id="NEM_31jKi6y" text="Tremble in the presence of true power!" />
+		<string id="NEM_LXNyBIx" text="Your defeat is inevitable!" />
+		<string id="NEM_NzsswLP" text="Prepare to meet your doom!" />
+		<string id="NEM_CN0FAZT" text="I&apos;ll make you beg for mercy!" />
+		<string id="NEM_EWB9Nfg" text="Witness the might of a true warrior!" />
+		<string id="NEM_FZp0qj2" text="You&apos;re not just a knight; you&apos;re a walking comedy act!" />
+		<string id="NEM_C9iKu8C" text="I love the smell of burning meat in the morning!" />
+		<string id="NEM_53VLb1I" text="Your tactics are so chaotic, I&apos;m surprised you haven&apos;t defeated yourself already!" />
+		<string id="NEM_2NLMMdl" text="You&apos;re not just a knight; you&apos;re a knightmare!" />
+		<string id="NEM_bk2kOsm" text="Your like a peacock—more show than substance!" />
+		<string id="NEM_zX15Klg" text="Your courage is like a puddle—shallow and easily evaporated!" />
+		<string id="NEM_4UwOObP" text="I will invade your country and burn it to the ashes!" />
+		<string id="NEM_wSS8yGy" text="The Lord tells me he can&apos;t get you out of this mess!" />
+		<string id="NEM_bIzCbWK" text="You will die today!" />
+		<string id="NEM_bc4QTU5" text="I will unscrew your head and dump my goods down your neck!" />
+		<string id="NEM_EHawv8j" text="I am a minister of death praying for war!" />
+		<string id="NEM_qRBODUE" text="You are the lowest form of life in this land!" />
+		<string id="NEM_esCrdSv" text="You are nothing but unorganized piece of amphibian dump!" />
+		<string id="NEM_BouH7zW" text="I think you&apos;ve been afraid all your life!" />
+		<string id="NEM_DKebVi2" text="Sometimes I do what I want to do! The rest of the time, I do what I have to!" />
+		<string id="NEM_tjlD2RE" text="Strength and honor!" />
+		<string id="NEM_4FNyB4T" text="You should know when you are conquered!" />
+		<string id="NEM_MMr26tM" text="You are so scared, your bones are clicking!" />
+		<string id="NEM_ktebJ2f" text="You&apos;re a hard to kill, aren&apos;t you?!" />
+		<string id="NEM_vWdAkaO" text="I can see you are anxious to die!" />
+		<string id="NEM_RTClmGe" text="It isn&apos;t training over there, it&apos;s war!" />
+		<string id="NEM_3ZDBBcw" text="Victory belongs to those who believe in it the most and believe in it the longest!" />
+		<string id="NEM_ctXNijG" text="May the gods keep the wolves in the hills and the women in our beds!" />
+		<string id="NEM_dcr1Sez" text="Before my time is over, I will look down upon your corpse and smile!" />
+		<string id="NEM_CClRRS7" text="See the crows? They never tasted lord before!" />
+		<string id="NEM_MqR6E7H" text="You will not live long, dull and uninteresting life!" />
+		<string id="NEM_TRgH7uS" text="Well, I&apos;m here to kick your ass!" />
+		<string id="NEM_OOTarqH" text="You&apos;re very quiet! Are you high on some poppies?" />
+		<string id="NEM_6IdDjsO" text="Nothing is over! Nothing!" />
+		<string id="NEM_KmiMrMD" text="Don&apos;t push it or I&apos;ll give you a war you won&apos;t believe!" />
+		<string id="NEM_t9Vn7kA" text="What the heck are you even doing here?!" />
+		<string id="NEM_TAMnNXA" text="Your mission is to kill me. My mission is to kill you first. And I&apos;m good!" />
+		<string id="NEM_UHWhxTF" text="I&apos;m only trying to do my job!" />
+		<string id="NEM_GE7IJCD" text="I don&apos;t mind killing you, but I&apos;ll be damned if I&apos;m gonna sweat over it!" />
+		<string id="NEM_OvciI4V" text="Did I or did I not hear you call me a bastard?!" />
+		<string id="NEM_TgCb1En" text="I figured there was going to be one funeral... Yours!" />
+		<string id="NEM_brgpphc" text="Why haven&apos;t you started to pray already?!" />
+		<string id="NEM_wC1Zlab" text="How about that? I offer you a stab in the eye with a sharp stick!" />
+		<string id="NEM_FcHfCfs" text="Everybody&apos;s got a right to be a sucker once!" />
+		<string id="NEM_2A2nw9c" text="When I give the signal, you get ready to die!" />
+		<string id="NEM_Ic3S1ur" text="Before this fight is over, I&apos;m going to kill you!" />
+		<string id="NEM_BwNdlfo" text="I will remove your teeth one by one!" />
+		<string id="NEM_woJQHvK" text="Everybody gotta die sometime!" />
+		<string id="NEM_RlYVUDu" text="Shut up and take the pain!" />
+		<string id="NEM_9feHQXT" text="Prepare to die!" />
+		<string id="NEM_hRXSy5z" text="Prepare to be crushed!" />
+		<string id="NEM_2FOkvyi" text="Prepare to be sacrificed!" />
+		<string id="NEM_0g9qAG6" text="Come back here and face me!" />
+		<string id="NEM_lO8DSdY" text="Surrender now and save yourself!" />
+		<string id="NEM_35JuuV8" text="You call yourself a warrior?" />
+		<string id="NEM_H6MAYuP" text="I&apos;ve seen newborns put up a better fight!" />
+		<string id="NEM_hlnPcYI" text="Your efforts are in vain!" />
+		<string id="NEM_xLvn2nR" text="Is that the best you&apos;ve got?" />
+		<string id="NEM_TTp3RdE" text="Pathetic weakling, prepare to taste defeat!" />
+		<string id="NEM_PvIHtjC" text="Face your mortality!" />
+		<string id="NEM_fP6xAdp" text="Get ready to be obliterated!" />
+		<string id="NEM_gT0vGAr" text="Your fate is sealed, destined for sacrifice!" />
+		<string id="NEM_i5pRwaO" text="Don&apos;t run away, confront me like a true warrior!" />
+		<string id="NEM_KYv7yNn" text="Yield now and salvage what&apos;s left of your existence!" />
+		<string id="NEM_vU1Jsxo" text="Warrior? You&apos;re an embarrassment!" />
+		<string id="NEM_KZzjy5L" text="I&apos;ve witnessed snails move faster than you!" />
+		<string id="NEM_iOxVDQC" text="Strive all you want, it won&apos;t change the outcome!" />
+		<string id="NEM_47BhB3J" text="Is that the extent of your capabilities?" />
+		<string id="NEM_PmKisOM" text="Pathetic fool, your defeat is inevitable!" />
+		<string id="NEM_YhwjoF6" text="You dare challenge me? Prepare for a swift and humiliating defeat, fool!" />
+		<string id="NEM_7Ktiuvz" text="It seems my grandmother could strike harder than you!" />
+		<string id="NEM_kdTPCqF" text="I&apos;ve faced farm animals with more skill than your sorry lot!" />
+		<string id="NEM_E3FIA4g" text="I&apos;ll wipe you from the battlefield like an insignificant pest!" />
+		<string id="NEM_zrSuAAl" text="Your insults are as feeble as your fighting!" />
+		<string id="NEM_3TxNBTe" text="I shall revel in your defeat and savor the taste of victory!" />
+		<string id="NEM_Ry21c84" text="You can&apos;t escape the clutches of destiny!" />
+		<string id="NEM_k6DTEum" text="Prepare for utter annihilation!" />
+		<string id="NEM_rGVhA12" text="Your demise awaits, like a shadow in the night!" />
+		<string id="NEM_6LRnjXA" text="Challenge me if you dare, but it&apos;ll end in sorrow!" />
+		<string id="NEM_JFmyidl" text="Your defeat will be etched in the annals of time!" />
+		<string id="NEM_P5DDUw8" text="You&apos;re a mere pawn in the game of fate!" />
+		<string id="NEM_JbBmL4a" text="I&apos;ll crush your spirit along with your feeble attempts!" />
+		<string id="NEM_S2bg3YT" text="Surrender now and avoid further humiliation!" />
+		<string id="NEM_wbF0hi6" text="Your skills are laughable at best!" />
+		<string id="NEM_1mw9mta" text="A true warrior wouldn&apos;t crumble like you!" />
+		<string id="NEM_VWu51uQ" text="You&apos;re no match for my superior prowess!" />
+		<string id="NEM_lZPfDTg" text="Your defeat will be a symphony of humiliation!" />
+		<string id="NEM_zzAG0xd" text="You&apos;re like a candle flickering before a tempest!" />
+		<string id="NEM_PbxO4FC" text="Prepare to be shattered like glass!" />
+		<string id="NEM_jWAm0Ne" text="Your resistance only prolongs the inevitable!" />
+		<string id="NEM_aGouY1P" text="Is that the best you can muster? How disappointing!" />
+		<string id="NEM_2QU8D37" text="Your arrogance will be your undoing!" />
+		<string id="NEM_HUR4vBv" text="I&apos;ll make you regret ever crossing my path!" />
+		<string id="NEM_6jgY3Jw" text="Your weak will shall be your downfall!" />
+		<string id="NEM_UtM98WF" text="In the face of true power, you are insignificant!" />
+		<string id="NEM_V8iU8ot" text="Your bravado masks your incompetence!" />
+		<string id="NEM_If96fpR" text="Your pathetic insults won&apos;t save you from defeat!" />
+		<string id="NEM_6EOkrt5" text="You&apos;re nothing more than a fleeting distraction!" />
+		<string id="NEM_iwQmA1W" text="Your mother is a hamster and your father smells of elderberry!" />
+		<string id="NEM_E55qHmS" text="I&apos;ll relish the moment when you beg for mercy!" />
+		<string id="NEM_8mX4qyr" text="Your end is nigh, and no one can save you now!" />
+		<string id="NEM_DKetHFP" text="Your fighting style is a joke, not worthy of a warrior!" />
+		<string id="NEM_jjAEzuM" text="I&apos;ll make you eat your words, along with your defeat!" />
+		<string id="NEM_lTIKkjJ" text="Your fate is sealed, and resistance is futile!" />
+		<string id="NEM_tpglUTb" text="There&apos;s no place to hide from my relentless pursuit!" />
+		<string id="NEM_E615DZQ" text="Your struggle is like a candle against a raging inferno!" />
+		<string id="NEM_9PATPhN" text="You&apos;ll wither like a flower without sunlight!" />
+		<string id="NEM_eH732ki" text="I&apos;ll enjoy tearing down your false bravado!" />
+		<string id="NEM_sjygpXl" text="Your weak resolve crumbles like a sandcastle!" />
+		<string id="NEM_PTngBxj" text="You&apos;re a mere insect before the might of a titan!" />
+		<string id="NEM_2DLpN1m" text="Prepare to be vanquished like the rest!" />
+		<string id="NEM_Ugfz9Xz" text="Your resistance is as fleeting as a passing breeze!" />
+		<string id="NEM_rQVfgze" text="I&apos;ll shatter your illusions of grandeur!" />
+		<string id="NEM_cW0nyGD" text="Your defeat will be a spectacle of humiliation!" />
+		<string id="NEM_7kOYbpn" text="Your destiny lies in the dust at my feet!" />
+		<string id="NEM_cSOSaTu" text="You&apos;re like a puppet dancing to my tune!" />
+		<string id="NEM_g7hmNU5" text="Prepare to face the wrath of a true conqueror!" />
+		<string id="NEM_dgjxHgU" text="You&apos;re no more than a fading star in the night sky!" />
+		<string id="NEM_3hYan0M" text="Your feeble attempts at resistance are laughable!" />
+		<string id="NEM_AheZYuQ" text="I&apos;ll revel in your misery and bathe in your defeat!" />
+		<string id="NEM_0axl1jX" text="You&apos;re not even worth the effort it takes to crush you!" />
+		<string id="NEM_TjtS7N7" text="Your weakness is a stain on the art of combat!" />
+		<string id="NEM_u1Jxpam" text="I&apos;ll make sure the world remembers your failure!" />
+		<string id="NEM_4CSIvwq" text="Your delusions of grandeur are your downfall!" />
+		<string id="NEM_80ngWmA" text="You&apos;re a mere whisper in the winds of destiny!" />
+		<string id="NEM_WcKds7g" text="Prepare for your moment of reckoning!" />
+		<string id="NEM_BXchOBb" text="You&apos;re like a fly buzzing around my sword—annoying, but easily squashed!" />
+		<string id="NEM_iY78xVC" text="You&apos;re like a dragon with no fire—just a lot of hot air!" />
+		<string id="NEM_2H3rZ7G" text="You fight like a drunken bard trying to juggle!" />
+		<string id="NEM_3624ieD" text="Every man dies, not every man really lives!" />
+		<string id="NEM_LEH9aX7" text="Say goodbye in your own way!" />
+		<string id="NEM_yWiDsdK" text="Who do you think will rule this kingdom?" />
+		<string id="NEM_dAFIW6g" text="Learn to use your weapon!" />
+		<string id="NEM_Bvhinqg" text="If I could live in peace, I would!" />
+		<string id="NEM_CYvZ2Wf" text="I am required to kill, so I kill!" />
+		<string id="NEM_n1DCkwi" text="Death smiles at us all! All a man can do is smile back!" />
+		<string id="NEM_NbA5O7v" text="Hey soldier, do you know who&apos;s in command here?" />
+		<string id="NEM_6beIqyo" text="The horror... The horror!" />
+		<string id="NEM_ZDJDups" text="You&apos;re not gonna hurt me, I&apos;m gonna hurt you!" />
+		<string id="NEM_btaVpra" text="It&apos;s judgment day!" />
+		<string id="NEM_EKa1HsD" text="You probably heard we ain&apos;t in the prisoner-takin&apos; business!" />
+		<string id="NEM_SeUymj9" text="It will end, soon. But before it does, you will have to die!" />
+		<string id="NEM_8nG5FSU" text="Never interrupt your enemy while he&apos;s making a mistake. That&apos;s bad manners!" />
+		<string id="NEM_EqtseBq" text="I will catch you and will put you in a cage!" />
+		<string id="NEM_2fviLNl" text="My metal will meet your meat!" />
+		<string id="NEM_uoHKvAB" text="You have made a covenant with death, and with Hell you are in agreement!" />
+		<string id="NEM_2Z5k6kX" text="You&apos;re are going to die! Don&apos;t you realize? Can&apos;t you see?" />
+		<string id="NEM_ABXAvHA" text="You move like a female hippopotamus in labor!" />
+		<string id="NEM_bdiTucC" text="You should be on your knees!" />
+		<string id="NEM_RIRB5cw" text="Prepare to die!" />
+		<string id="NEM_Kfq54Tf" text="Prepare to be crushed!" />
+		<string id="NEM_9bAOeTh" text="Prepare to be sacrificed!" />
+		<string id="NEM_QDB8v0s" text="Come back here and face me!" />
+		<string id="NEM_xgavq7M" text="Surrender now and save yourself!" />
+		<string id="NEM_7EjnRIc" text="You call yourself a warrior?" />
+		<string id="NEM_eBN9FSD" text="I&apos;ve seen newborns put up a better fight!" />
+		<string id="NEM_WH37Mxr" text="Your efforts are in vain!" />
+		<string id="NEM_xkAaIgb" text="Is that the best you&apos;ve got?" />
+		<string id="NEM_QWXIyRl" text="Pathetic weakling, prepare to taste defeat!" />
+		<string id="NEM_hXfmD4I" text="Beware, for I am the unstoppable force you cannot challenge!" />
+		<string id="NEM_B35cGGU" text="Tremble before the might of the one true ruler!" />
+		<string id="NEM_zVh4uTH" text="There is no escape from your impending downfall!" />
+		<string id="NEM_1sZ2cbi" text="Embrace the certainty of your demise!" />
+		<string id="NEM_t7U1Sye" text="I&apos;ll make you plead for mercy, but it shall not be granted!" />
+		<string id="NEM_NeFyFxG" text="Behold the prowess of a warrior born to dominate!" />
+		<string id="NEM_99QdHZe" text="Your futile resistance only adds to the glory of my triumph!" />
+		<string id="NEM_KPafec0" text="In this battle, I shall seal your fate forever!" />
+		<string id="NEM_qLvJgXB" text="Your feeble skills stand no chance against my unmatched might!" />
+		<string id="NEM_kT5OQFU" text="Summon your courage if you dare to face me!" />
+		<string id="NEM_hK4VY9I" text="You dare challenge me? Prepare for a swift and humiliating defeat, fool!" />
+		<string id="NEM_bqni67H" text="It seems my grandmother could strike harder than you!" />
+		<string id="NEM_Uz9NkBd" text="I&apos;ve faced farm animals with more skill than your sorry lot!" />
+		<string id="NEM_6YkEzmU" text="I&apos;ll wipe you from the battlefield like an insignificant pest!" />
+		<string id="NEM_e4C2C2S" text="I&apos;ll scatter your remains across the fields of defeat!" />
+		<string id="NEM_2yETvor" text="Your existence is but a mere blemish on my path to greatness!" />
+		<string id="NEM_t4fA6bU" text="Prostrate yourself before me, and perhaps your life will be spared!" />
+		<string id="NEM_bTWlcbz" text="Yield to the supremacy that stands before you!" />
+		<string id="NEM_66VXNwd" text="Quiver in fear as you witness the true extent of my power!" />
+		<string id="NEM_05H5TB2" text="There&apos;s no escape from the destiny I have woven for you!" />
+		<string id="NEM_8eQuoCb" text="Brace yourself to confront the abyss of your own destruction!" />
+		<string id="NEM_5wCGgHG" text="Your pleas for mercy shall be drowned in the sound of your defeat!" />
+		<string id="NEM_NiPGhg4" text="Witness the indomitable spirit of a warrior who knows no fear!" />
+		<string id="NEM_SXJfrCv" text="Your resistance is a futile struggle against the inevitable!" />
+		<string id="NEM_W8STzop" text="This encounter shall mark the end of your pitiful existence!" />
+		<string id="NEM_pp2q2MD" text="Your feeble abilities will crumble before my unstoppable might!" />
+		<string id="NEM_xTVUzeZ" text="Stand and face your doom, if you have the nerve to do so!" />
+		<string id="NEM_cvpKT03" text="I&apos;ll reduce you to ashes, a mere memory in the annals of time!" />
+		<string id="NEM_PMIGBrr" text="Your insignificance is highlighted in the shadow of my greatness!" />
+		<string id="NEM_39YLGLz" text="Kneel before the ruler of this realm, or face utter annihilation!" />
+		<string id="NEM_3orWnhW" text="Tremble as the tides of fate shift against you!" />
+		<string id="NEM_CZ5vyWh" text="I am the tempest that will sweep away all remnants of your pride!" />
+		<string id="NEM_jCzcY1E" text="Your futile defiance only serves to deepen your despair!" />
+		<string id="NEM_Ajtq96S" text="I&apos;ll engrave the tale of your defeat in the minds of all who witness it!" />
+		<string id="NEM_9kHcmbP" text="Your resistance is like a flickering candle against the storm!" />
+		<string id="NEM_4roDHpB" text="Gaze upon the abyss of your own demise, for it draws near!" />
+		<string id="NEM_fqPgYjs" text="Bow before me, for I am the embodiment of unstoppable conquest!" />
+		<string id="NEM_To6JFNf" text="You stand at the precipice of oblivion, a mere puppet in my hands!" />
+		<string id="NEM_kWnQUch" text="Every step you take leads you closer to your ultimate downfall!" />
+		<string id="NEM_uruBN7j" text="Your mother is a hamster and your father smells of elderberry!" />
+		<string id="NEM_mOqZWL0" text="The cosmos itself trembles at my might, and you are no exception!" />
+		<string id="NEM_EFVUqbL" text="Your bravery is but a facade, unable to shield you from your fate!" />
+		<string id="NEM_wMCQKsS" text="You grasp at straws, hoping for a lifeline, but it&apos;s futile!" />
+		<string id="NEM_HjK8ZZE" text="In the realm of power, you are a mere mortal amidst gods!" />
+		<string id="NEM_1Jsf0R6" text="The sword of destiny hangs above your head, ready to strike!" />
+		<string id="NEM_xwW67Mq" text="You may stand tall now, but soon you shall kneel in surrender!" />
+		<string id="NEM_AU5jWyG" text="Your bravado is but a flicker in the face of an all-consuming inferno!" />
+		<string id="NEM_qreUPFd" text="In the grand theater of life, you play the role of a tragic protagonist!" />
+		<string id="NEM_amGjWBQ" text="Your defeat will serve as a cautionary tale for generations to come!" />
+		<string id="NEM_vUzuLYs" text="I am the architect of destiny, and your destiny is to be vanquished!" />
+		<string id="NEM_oVIvMtr" text="The celestial beings themselves shudder at the thought of your demise!" />
+		<string id="NEM_NvuqAVs" text="You tread on the precipice of doom, and there&apos;s no turning back!" />
+		<string id="NEM_LBeFuqI" text="Your resilience wanes as the night of defeat engulfs your soul!" />
+		<string id="NEM_kp0zb5v" text="You are a pawn in the cosmic game, moved by forces beyond your grasp!" />
+		<string id="NEM_OkerbjU" text="Your valor and valor alone won&apos;t protect you from the jaws of defeat!" />
+		<string id="NEM_MmUcqpu" text="Your dreams of triumph crumble like a sandcastle before the rising tide!" />
+		<string id="NEM_GF5iC34" text="In the realm of power and conquest, you are a fleeting shadow." />
+		<string id="NEM_8TvJK9k" text="You&apos;re are going to die! Die! Death awaits you!" />
+		<string id="NEM_oTa5RmE" text="I&apos;ll forget your mother was so nice to me and I&apos;ll cut you deep!" />
+		<string id="NEM_g8WGHK7" text="I do have are a very particular set of skills!" />
+		<string id="NEM_ZKjafC4" text="I will take your mother, out for a nice dinner and never meet her again!" />
+		<string id="NEM_d37pqKp" text="I will rain down in a godly firestorm upon you!" />
+		<string id="NEM_J7mnCAy" text="I will massacre you! I will mess you up!" />
+		<string id="NEM_sXoWNGy" text="You just mess with the wrong guy!" />
+		<string id="NEM_jDncjMW" text="Don&apos;t push it or I&apos;ll give you a war you won&apos;t believe. Let it go. Let it go!" />
+		<string id="NEM_xgATYvK" text="I&apos;ll bleed ya, real quiet. Leave ya here. Got that?" />
+		<string id="NEM_LEncB6J" text="I will knock your lord-ass down!" />
+		<string id="NEM_UL3q9Go" text="I&apos;m gonna give you three seconds to wipe that stupid-looking grin off your face!" />
+		<string id="NEM_UJDzOct" text="I&apos;ll give you more than you can handle!" />
+		<string id="NEM_QiLSLz4" text="I will tear your soul apart!" />
+		<string id="NEM_XLTZOQ7" text="I&apos;ll split you from groin to gullet!" />
+		<string id="NEM_o0FsqIm" text="I&apos;ll bathe the stars with your blood!" />
+		<string id="NEM_JSk7rmE" text="You&apos;re gonna learn about loss!" />
+		<string id="NEM_HtGWK9X" text="Wanna know what happens to a toad when it gets struck by lightning?!" />
+		<string id="NEM_LziUE4j" text="I’m gonna put some dirt in your eye!" />
+		<string id="NEM_wjJb5VL" text="The only thing I&apos;ll be waving is your head on a stick in front of your weeping mother!" />
+		<string id="NEM_m3demRN" text="You ever pick up your teeth with broken fingers?" />
+		<string id="NEM_7wAeV2M" text="You do not know what pain is, yet! You will learn!" />
+		<string id="NEM_KCVBbJn" text="I&apos;m coming to get you!" />
+		<string id="NEM_1hPgvl8" text="You better grow eyes in the back of your head, you piece of crap!" />
+		<string id="NEM_XmxxyD1" text="I&apos;m not gonna sleep until worms are crawling up your ass!" />
+		<string id="NEM_OkAENHv" text="I’m gonna slit your eyelids in half so you don’t blink when I stab you in the face!" />
+		<string id="NEM_4e1JBV8" text="The only thing that will save you is if I can’t find you...and I already found you!" />
+		<string id="NEM_lQWrCs1" text="I’m going to nail your ass to the wall!" />
+		<string id="NEM_9BNZviu" text="I’ll blow a hole in your face then go inside and sleep like a baby!" />
+		<string id="NEM_gHURXNc" text="I&apos;m gonna cut something off! And I promise you, they will be things you&apos;ll miss!" />
+		<string id="NEM_xYejyyz" text="I eat pieces of crap like you for breakfast!" />
+		<string id="NEM_tclxB4j" text="I take no pleasure in the thought, but you will die, weeping!" />
+		<string id="NEM_qzgIvDt" text="I will burn you so bad, you&apos;ll wish you died as a child!" />
+		<string id="NEM_RLvhKO1" text="Go ahead! Make my day!" />
+		<string id="NEM_xk8A5Uu" text="You are a filthy bastard, a son of a pig and a whore!" />
+		<string id="NEM_NwPwc6k" text="You smell worse than a rotten cheese!" />
+		<string id="NEM_L67dZ0M" text="Miserable rat! Your lineage will be erased with a single swing of my blade!" />
+		<string id="NEM_axLqUce" text="Spineless toad! Grovel before my might, or go back to your swamp!" />
+		<string id="NEM_6wZCElo" text="You&apos;re fighting worse and worse every minute and right now you&apos;re fighting like it&apos;s tomorrow!" />
+		<string id="NEM_8kXHXZ0" text="You are the human equivalent of a participation trophy!" />
+		<string id="NEM_KGP9yn6" text="I will wipe my ass with the clothes you wear!" />
+		<string id="NEM_8eqPXVS" text="You couldn&apos;t organize a piss up in brewery!" />
+		<string id="NEM_aOn84TA" text="I will teach you manners! You lowlife piece of merde!" />
+		<string id="NEM_u8DVEyG" text="I will trade your mother, sisters and daughters for a camel!" />
+		<string id="NEM_mfI9lJR" text="You are a thief, a robber and a murderer! You have no law, no justice, no morals!" />
+		<string id="NEM_kL5PGj6" text="Your face is like a blind cobbler’s thumb!" />
+		<string id="NEM_zRhDQic" text="I never forget a face but, in this case I&apos;ll make an exception!" />
+		<string id="NEM_3rV4fBA" text="You should&apos;ve been shot into a sock!" />
+		<string id="NEM_p9jdjSi" text="You are a mangy dog, a flea-bitten cur! I will kick you like the dog you are!" />
+		<string id="NEM_7PfBlfO" text="God wasted a perfectly good asshole when he put teeth in your mouth!" />
+		<string id="NEM_C1fCFuh" text="I bet your parents change the subject when their friends ask about you!" />
+		<string id="NEM_TW7OrXE" text="You are the past, the obsolete, the outdated! You will fall forever!" />
+		<string id="NEM_rXjeqP7" text="You are uglier than the devil’s asshole!" />
+		<string id="NEM_nPOsRtc" text="I&apos;d tell you to go to hell but I never want to see you again!" />
+		<string id="NEM_TIHWw94" text="I will cleave your skull in twain, and I will send your brains flying!" />
+		<string id="NEM_oTrS2kt" text="I will send you to meet your maker, and I will laugh as you burn in the fires of Hell!" />
+		<string id="NEM_K0DWQdn" text="I would make a joke about your mother but disrespecting cows is against my religion!" />
+		<string id="NEM_8fW9goU" text="You are a venomous spider, a weaver of webs of deceit! I will tear down your webs and expose your true nature!" />
+		<string id="NEM_4pFsSxV" text="You will flee like a rabbit, you will cry like a baby!" />
+		<string id="NEM_iVaMz5K" text="You are the rival, the adversary, the enemy! You will make me victorious!" />
+		<string id="NEM_EXHUYsu" text="Your own dog don’t even like you!" />
+		<string id="NEM_aZD6WmD" text="Do your tits drag on the ground while you&apos;re sniffing for truffles?" />
+		<string id="NEM_mSfpnEl" text="You will have a sparsely attended funeral!" />
+		<string id="NEM_zwxCclX" text="You seem to be suffering from delusions of adequacy!" />
+		<string id="NEM_yHR5iin" text="You are not slow. You are just not as fast as everyone else!" />
+		<string id="NEM_omTeFsn" text="I cannot believe you haven’t killed yourself yet!" />
+		<string id="NEM_0CdAWxX" text="Your mother is so lazy and flat, that only her bra works less then her!" />
+		<string id="NEM_3D6MXL6" text="Your abilities are as useless as a broken arrow!" />
+		<string id="NEM_8xCcaYz" text="I’d call you a cunt, but you lack the depth and warmth!" />
+		<string id="NEM_CtTlkx5" text="I may not be perfect, but at least I am not you!" />
+		<string id="NEM_RkQvhb5" text="You are a worthless collection of holes!" />
+		<string id="NEM_uBR0dtp" text="You look like a goblin, you are disgusting like a slug!" />
+		<string id="NEM_kSxa2T0" text="Your intelligence is as limited as a dung beetle&apos;s mind!" />
+		<string id="NEM_icSYgpO" text="I will dance on your grave beating a drum made of your skin!" />
+		<string id="NEM_NL9jLFE" text="You’re like a lighthouse in a desert: bright but not very useful!" />
+		<string id="NEM_SByXKZH" text="You have no honor, no courage, no skill!" />
+		<string id="NEM_gBKwLc7" text="I care about your demise as much as I care about the dust under my shoes!" />
+		<string id="NEM_yX3iWQs" text="Stupidity is not a crime! You’re free to go!" />
+		<string id="NEM_RxV7fwP" text="You are about as cool as a hand job on a honeymoon!" />
+		<string id="NEM_B31DnsB" text="Swine in shining armor! Your ancestors weep from the shame of your futile resistance!" />
+		<string id="NEM_mv1DLZt" text="You are not fit to pour piss out of a boot with instructions written on the heel!" />
+		<string id="NEM_B0MUOM3" text="Your personality is as repulsive as a troll&apos;s stench!" />
+		<string id="NEM_Dx3tye3" text="You’re so rubbish if you were throwing stones at the floor you’d miss!" />
+		<string id="NEM_Q2WFCwy" text="Your parents haven&apos;t left you alone in the woods because bears don&apos;t eat crap!" />
+		<string id="NEM_oC69wym" text="Guess you’re not as dumb as you look. How could you be?!" />
+		<string id="NEM_L3J4l3B" text="You are the prey, the target, the victim! You have doomed yourself!" />
+		<string id="NEM_eKgjWxp" text="If I happened to be walking past you with a bucket of lukewarm piss and saw you were on fire, I&apos;d keep walking!" />
+		<string id="NEM_cOwj7vt" text="You are a heretic, a blasphemer and a sinner! You have no faith, no hope, no love!" />
+		<string id="NEM_pjtkKCT" text="A sewage plant would be jealous of the amount of shit you’re full of!" />
+		<string id="NEM_S5GpMqD" text="You backwoods, country living cousin-fucking moron!" />
+		<string id="NEM_azezqUn" text="Your face looks like someone tried to put out a forest fire with a fork!" />
+		<string id="NEM_B3iE661" text="Pathetic imbecile! Your very existence soils the nobility of combat!" />
+		<string id="NEM_TDn1Fpx" text="Bow before me, and perhaps your insignificant name will be spared from oblivion!" />
+		<string id="NEM_ahbLeEG" text="I would rather listen to a banshee wail than listen to your voice!" />
+		<string id="NEM_U49jPya" text="You look like you moan when you wipe!" />
+		<string id="NEM_ISHyofV" text="Your tactics are as predictable as a snail&apos;s crawl!" />
+		<string id="NEM_XkFqN0a" text="Your mother makes badger noises when I tup her sideways!" />
+		<string id="NEM_hOhGApC" text="I’d slap you but shit splatters!" />
+		<string id="NEM_bH7l3GP" text="Your dreams are as shattered as a broken mirror!" />
+		<string id="NEM_tGN9dJ0" text="I will use you as a bench for my feet at the next feast!" />
+		<string id="NEM_ZBcwUhx" text="If you ever had a thought, it would die of loneliness!" />
+		<string id="NEM_1dGlmjR" text="I will grow mushrooms on your grave and fertilise them with your ashes!" />
+		<string id="NEM_Q9YMqx8" text="Your only chance of getting laid is crawling up a chickens butt!" />
+		<string id="NEM_opBTKON" text="Your mother is so fat, she falls of both sides of the bed!" />
+		<string id="NEM_7tdJFqn" text="I envy people who don’t know you!" />
+		<string id="NEM_KoxZtem" text="Your teeth are as yellow as a rotten egg!" />
+		<string id="NEM_lkipybn" text="I’m gonna go find your mother and give her a child she can be proud of!" />
+		<string id="NEM_iLxxADf" text="You&apos;re as useless as tits on a bull!" />
+		<string id="NEM_W6Y8AGJ" text="You look like you just fell of gravediggers shovel!" />
+		<string id="NEM_rtvU39r" text="Don’t worry—the first 30 years of childhood are always the hardest!" />
+		<string id="NEM_1N2X5yU" text="I may be drunk but tomorrow I shall be sober. You, however, shall always be ugly!" />
+		<string id="NEM_PDTRpzN" text="Your father must&apos;ve jerked off in a flower pot, because he raised a blooming idiot!" />
+		<string id="NEM_FpsktnV" text="You are the scum, the filth, the trash!" />
+		<string id="NEM_F81teOC" text="You have a face crying out for a slap!" />
+		<string id="NEM_aC8mDX0" text="If I had a dog as ugly as you I&apos;d shave its ass and make it walk backwards!" />
+		<string id="NEM_T51MDjP" text="How do you not fall down more?" />
+		<string id="NEM_bN90sxN" text="You are so ugly that your parents kept you locked up!" />
+		<string id="NEM_ZHf79Vu" text="If I had a face like yours I&apos;d teach my ass to speak!" />
+		<string id="NEM_0KAQWOH" text="Coward! I&apos;ll paint the ground with the colors of your surrender! Crawl back to the shadows!" />
+		<string id="NEM_sA2bMUe" text="You look like you&apos;re decaying before you&apos;ve died!" />
+		<string id="NEM_F880BsO" text="You have the charisma of a wet sock!" />
+		<string id="NEM_DlsghbA" text="Your mama is so slow, it took her 9 months to come up with a joke!" />
+		<string id="NEM_jLcTCl9" text="I’m not saying you’re ugly, but maybe you should start walking backward!" />
+		<string id="NEM_BYhNRbe" text="You will burn like a witch, you will suffer like a demon!" />
+		<string id="NEM_hjoVHtb" text="Anyone can make it look easy! You make it look hard!" />
+		<string id="NEM_vrU0A93" text="In the eyes of god there are no ugly and stupid people! And I am not a god!" />
+		<string id="NEM_0fOmBd5" text="You are a ravenous flea, a suckler of blood! I will scratch you off like the itch you are!" />
+		<string id="NEM_3iJbBVV" text="Is that your face or did your neck throw up?" />
+		<string id="NEM_H5Vz4ms" text="Your face looks like my balls... with road rash!" />
+		<string id="NEM_d70Qxtf" text="You are a disgusting bedbug, a creature of the night! I will smoke you out and burn you to a crisp!" />
+		<string id="NEM_sQF1kr5" text="Your hopes are as unrealistic as a pig&apos;s dream of flying!" />
+		<string id="NEM_myMmD8F" text="I will cut you down to size, and I will make you beg for mercy!" />
+		<string id="NEM_YwtdCZy" text="Your mother sucks bears in the forest!" />
+		<string id="NEM_k9XfJKA" text="How appropriate! You fight like a cow!" />
+	</strings>
+</base>

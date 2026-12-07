@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Nemesis - configuration.
+
+  This file is ONLY used when Mod Configuration Menu (MCM) is NOT installed.
+  With MCM installed, use: Options -> Mod Options -> Nemesis.
+  The file is read every time a campaign is started or loaded.
+
+  LordTaunts
+    LordTauntsEnabled           true  - enemy lords shout taunts at you in battle when you are near and they can see you.
+    HitReactionsEnabled         true  - lords shout when you hit them, block them or wound their horse, and when you
+                                        or your horse are hit or you block an attack near them.
+    TournamentReactionsEnabled  true  - lords in your tournament matches react to hits and blocks (half as often).
+    SpeakerNameEnabled          true  - icon and name above the speaking lord's head, in his relation colour.
+    SpeakerPortraitEnabled      true  - portrait, name and words of a taunting lord on the left side of the screen.
+
+  Relations
+    TrueNobleOpinionEnabled     true  - every lord has his own relation with you instead of his clan leader's.
+    PrisonerReleaseBonusEnabled true  - a captured lord you let go in conversation gains 5 more relation with you.
+
+  HeroHighlight (ignored while All Heroes Are Visible In Battle is enabled: its highlight is used instead)
+    HighlightEnabled            true  - outlines heroes in battle in their role colour while the key is held or toggled.
+                                        Green: companions and clan, yellow: friendly lords, red: enemy lords,
+                                        blue: formation captains, cyan: army general.
+    HighlightMode
+      Hold   - heroes are outlined only while the key is held down.
+      Toggle - press once to turn the outlines on, press again to turn them off.
+
+    KeyboardKey / ControllerKey
+      Both are active at the same time. Either one triggers the highlight.
+      Use None to disable that input.
+
+      Keyboard values:
+        LeftAlt, RightAlt, LeftControl, RightControl, LeftShift, RightShift,
+        Tab, CapsLock, Tilde, Space, Q, E, R, T, F, G, H, Z, X, C, V, B, N, M,
+        MiddleMouseButton, X1MouseButton, X2MouseButton, F1 ... F12
+
+      Controller values:
+        ControllerLBumper   (LB)              ControllerRBumper   (RB)
+        ControllerLTrigger  (LT)              ControllerRTrigger  (RT)
+        ControllerLThumb    (L3)              ControllerRThumb    (R3)
+        ControllerLOption   (View / Back)     ControllerROption   (Menu / Start)
+        ControllerLUp / ControllerLDown / ControllerLLeft / ControllerLRight   (D-Pad)
+        ControllerRUp (Y) / ControllerRDown (A) / ControllerRLeft (X) / ControllerRRight (B)
+
+    HighlightDistance
+      Heroes further than this many metres from the camera are not outlined.
+      Whole number, allowed range: 10 - 200. Default: 30.
+
+    ShowNames
+      true  - hero names are drawn above their heads while highlighted.
+      false - outlines only.
+
+  TechnicalSettings
+    LoggingEnabled
+      true  - writes debug lines to Modules\Nemesis\logs\ (English only).
+      false - only problems are written there. Default: false.
+
+  If this file is missing or broken, the mod recreates it with the default settings.
+-->
+<ModConfiguration>
+    <LordTaunts>
+        <LordTauntsEnabled>true</LordTauntsEnabled>
+        <HitReactionsEnabled>true</HitReactionsEnabled>
+        <TournamentReactionsEnabled>true</TournamentReactionsEnabled>
+        <SpeakerNameEnabled>true</SpeakerNameEnabled>
+        <SpeakerPortraitEnabled>true</SpeakerPortraitEnabled>
+    </LordTaunts>
+    <Relations>
+        <TrueNobleOpinionEnabled>true</TrueNobleOpinionEnabled>
+        <PrisonerReleaseBonusEnabled>true</PrisonerReleaseBonusEnabled>
+    </Relations>
+    <HeroHighlight>
+        <HighlightEnabled>true</HighlightEnabled>
+        <HighlightMode>Hold</HighlightMode>
+        <KeyboardKey>LeftAlt</KeyboardKey>
+        <ControllerKey>None</ControllerKey>
+        <HighlightDistance>30</HighlightDistance>
+        <ShowNames>true</ShowNames>
+    </HeroHighlight>
+    <TechnicalSettings>
+        <LoggingEnabled>false</LoggingEnabled>
+    </TechnicalSettings>
+</ModConfiguration>

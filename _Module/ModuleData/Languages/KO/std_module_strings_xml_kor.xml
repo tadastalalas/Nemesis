@@ -1,0 +1,1072 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="한국어" />
+	</tags>
+	<strings>
+		<string id="NEM_16LehwG" text="네메시스" />
+		<string id="NEM_J85Y0im" text="영주 도발" />
+		<string id="NEM_nQyLR1I" text="영주 도발" />
+		<string id="NEM_t2kaGhc" text="전투 중 플레이어가 가까이 있고 적 영주의 시야에 들어오면 적 영주가 도발과 모욕을 외칩니다. [기본값: 활성화]" />
+		<string id="NEM_tfgPEhm" text="타격 반응" />
+		<string id="NEM_MpiQkTq" text="플레이어가 적 영주를 타격하거나, 그의 공격을 막거나, 그의 말을 다치게 할 때, 그리고 근처에서 플레이어나 플레이어의 말이 공격받거나 플레이어가 공격을 막을 때 적 영주가 소리칩니다. [기본값: 활성화]" />
+		<string id="NEM_LcwkvVk" text="토너먼트 반응" />
+		<string id="NEM_cUOL9MI" text="토너먼트 경기에서 상대하는 영주도 타격과 방어에 반응합니다. 빈도는 전투의 절반입니다. [기본값: 활성화]" />
+		<string id="NEM_ZafpmuF" text="화자 이름" />
+		<string id="NEM_BOImtZL" text="말하는 영주의 머리 위에 아이콘과 이름을 플레이어와의 관계에 따른 색상으로 표시합니다. [기본값: 활성화]" />
+		<string id="NEM_WC8Tox1" text="화자 초상화 및 대사" />
+		<string id="NEM_bvkm9DB" text="도발하는 영주의 초상화, 이름, 대사를 화면 왼쪽에 표시합니다. [기본값: 활성화]" />
+		<string id="NEM_KOcPkwp" text="관계" />
+		<string id="NEM_dZ59537" text="귀족 개별 관계" />
+		<string id="NEM_Z1c813M" text="모든 영주가 플레이어와 각자의 관계를 가집니다. 비활성화하면 게임은 클랜 수장의 관계를 클랜 전체에 적용합니다. [기본값: 활성화]" />
+		<string id="NEM_GJ5Alch" text="포로 석방 보너스" />
+		<string id="NEM_jgBAE9J" text="대화로 풀어준 포로 영주와의 관계가 게임 자체 보너스에 더해 5만큼 추가로 오릅니다. [기본값: 활성화]" />
+		<string id="NEM_N8CIdCJ" text="영웅 강조" />
+		<string id="NEM_w8Rj1H9" text="영웅 강조" />
+		<string id="NEM_IV7t4gE" text="강조 키를 누르고 있거나 전환으로 켜 둔 동안 전투 중인 영웅에게 역할 색상의 윤곽선을 표시합니다. All Heroes Are Visible In Battle이 활성화되어 있으면 무시되며, 대신 해당 모드의 강조 기능이 사용됩니다. [기본값: 활성화]" />
+		<string id="NEM_paXGfpT" text="강조 방식" />
+		<string id="NEM_WcisrDZ" text="누르고 있기: 키를 누르고 있는 동안에만 강조합니다. 전환: 한 번 누르면 켜지고, 다시 누르면 꺼집니다. [기본값: 누르고 있기]" />
+		<string id="NEM_eg2lucb" text="누르고 있기" />
+		<string id="NEM_CeRLoN1" text="전환" />
+		<string id="NEM_hPrEwaj" text="키보드 키" />
+		<string id="NEM_eCpmUAn" text="강조를 실행하는 키보드/마우스 키입니다. 컨트롤러 버튼과 동시에 사용할 수 있습니다. [기본값: 왼쪽 Alt]" />
+		<string id="NEM_vmz5oMa" text="컨트롤러 버튼" />
+		<string id="NEM_5rjyHHx" text="강조를 실행하는 컨트롤러 버튼입니다. 없음으로 두면 기본 전투 조작과 겹치지 않습니다. [기본값: 없음]" />
+		<string id="NEM_apiu6Vn" text="강조 거리" />
+		<string id="NEM_Enu4Cbi" text="카메라에서 이 거리보다 멀리 있는 영웅에게는 윤곽선을 표시하지 않습니다. [기본값: 30]" />
+		<string id="NEM_L5RpCky" text="이름 표시" />
+		<string id="NEM_mewAaNf" text="강조되는 동안 영웅의 머리 위에 윤곽선과 같은 색상으로 이름을 표시합니다. [기본값: 활성화]" />
+		<string id="NEM_YvJuS4A" text="기술 설정" />
+		<string id="NEM_EPgfBuj" text="디버그 로그" />
+		<string id="NEM_cOm2InX" text="디버깅용 로그를 기록합니다(영어로만 기록). [기본값: 비활성화]" />
+		<string id="NEM_o4ZF9Qh" text="없음" />
+		<string id="NEM_zOqyyAb" text="왼쪽 Alt" />
+		<string id="NEM_lequXA4" text="오른쪽 Alt" />
+		<string id="NEM_QdroNOb" text="왼쪽 Ctrl" />
+		<string id="NEM_IEHHt6j" text="오른쪽 Ctrl" />
+		<string id="NEM_YBuCfbG" text="왼쪽 Shift" />
+		<string id="NEM_cuYhUIO" text="오른쪽 Shift" />
+		<string id="NEM_3ujeHBv" text="Caps Lock" />
+		<string id="NEM_ei0zJoG" text="물결표 (~)" />
+		<string id="NEM_LJCidZ3" text="스페이스바" />
+		<string id="NEM_cO2KePR" text="마우스 가운데 버튼" />
+		<string id="NEM_mozXjGC" text="마우스 버튼 4" />
+		<string id="NEM_GAcZlri" text="마우스 버튼 5" />
+		<string id="NEM_ENPZWte" text="왼쪽 범퍼 (LB)" />
+		<string id="NEM_KfIp8Sx" text="오른쪽 범퍼 (RB)" />
+		<string id="NEM_aHdaJR8" text="왼쪽 트리거 (LT)" />
+		<string id="NEM_9JHJ1EE" text="오른쪽 트리거 (RT)" />
+		<string id="NEM_oGPdjkW" text="왼쪽 스틱 누르기 (L3)" />
+		<string id="NEM_QqkV6o2" text="오른쪽 스틱 누르기 (R3)" />
+		<string id="NEM_yDPwAuG" text="보기 / 뒤로" />
+		<string id="NEM_l3btXlP" text="메뉴 / 시작" />
+		<string id="NEM_Bx4zCGO" text="방향 패드 위" />
+		<string id="NEM_kbQ04B0" text="방향 패드 아래" />
+		<string id="NEM_5MZvzqF" text="방향 패드 왼쪽" />
+		<string id="NEM_viwHpzv" text="방향 패드 오른쪽" />
+		<string id="NEM_Ss0fYJO" text="위쪽 버튼 (Y)" />
+		<string id="NEM_b1pzTR2" text="아래쪽 버튼 (A)" />
+		<string id="NEM_n9oHHHQ" text="왼쪽 버튼 (X)" />
+		<string id="NEM_Pd00e5H" text="오른쪽 버튼 (B)" />
+		<string id="NEM_PJm6SW5" text="죽을 준비나 해라!" />
+		<string id="NEM_dMFxRad" text="짓밟힐 각오나 해라!" />
+		<string id="NEM_mgGZnaU" text="제물이 될 각오를 해라!" />
+		<string id="NEM_CnogFSU" text="이리 돌아와서 나와 맞서라!" />
+		<string id="NEM_m6y6G8g" text="지금 항복해서 목숨이나 건져라!" />
+		<string id="NEM_d8y2Alf" text="그러고도 네가 전사라고?" />
+		<string id="NEM_OhZMH10" text="갓난아기도 너보단 잘 싸우더구나!" />
+		<string id="NEM_sSGuZ1U" text="네 노력은 다 헛수고다!" />
+		<string id="NEM_OG8GO2C" text="그게 네 최선이냐?" />
+		<string id="NEM_ON3Fm6K" text="한심한 약골아, 패배의 맛을 볼 준비나 해라!" />
+		<string id="NEM_uAksxT0" text="넌 전장의 얼룩일 뿐, 쉽게 닦아 낼 수 있지!" />
+		<string id="NEM_CBq1ZGJ" text="눈 가린 어린애처럼 휘두르는구나!" />
+		<string id="NEM_l3vRUc4" text="네 실력은 우스꽝스럽구나, 네 각오만큼이나!" />
+		<string id="NEM_q0D335a" text="네 희망도, 네 뼈도 박살 내 주마!" />
+		<string id="NEM_QFdFkip" text="넌 그저 성가신 존재, 곧 잊힐 뿐이다!" />
+		<string id="NEM_1AyaCvq" text="네 패배는 피할 수 없다, 품위 있게 받아들여라!" />
+		<string id="NEM_mcDJIXc" text="발밑의 벌레처럼 짓밟아 주마!" />
+		<string id="NEM_UXJ06rW" text="비틀대는 술주정뱅이처럼 참 우아하게도 싸우는구나!" />
+		<string id="NEM_UmoDoSu" text="넌 실망 그 자체다, 네 조상들에게조차!" />
+		<string id="NEM_g6VQjou" text="네 노력은 헛수고다, 숨과 강철만 낭비할 뿐!" />
+		<string id="NEM_IcL8y9p" text="감히 내게 도전해? 빠르고 굴욕적인 패배를 각오해라, 멍청이!" />
+		<string id="NEM_eTvvmwh" text="우리 할머니가 너보다 더 세게 치겠구나!" />
+		<string id="NEM_6Ck4cIt" text="너희 한심한 무리보다 솜씨 좋은 가축도 상대해 봤다!" />
+		<string id="NEM_pqNWvLi" text="하찮은 해충처럼 전장에서 쓸어버려 주마!" />
+		<string id="NEM_V5botn2" text="한심한 오합지졸들, 내 전리품 진열실에 잘 어울리겠구나!" />
+		<string id="NEM_2SUwhK2" text="그 한심한 칼질은 네 가문의 수치다!" />
+		<string id="NEM_I09Tpsy" text="네 이름도 그 초라한 실력처럼 잊히게 해 주마!" />
+		<string id="NEM_VChSEMw" text="눈 가리고 빗자루 휘두르는 농부처럼 싸우는구나!" />
+		<string id="NEM_A3jQQ2D" text="전장에서 이리 무능한 꼴을 보면 네 어미가 부끄러워하겠구나!" />
+		<string id="NEM_wfj7DCt" text="날 이기겠다고 버둥대는 꼴을 보니 웃어야 할지 울어야 할지 모르겠구나!" />
+		<string id="NEM_jrCR9yU" text="네 존재는 금세 잊히겠지, 그 부질없는 저항처럼!" />
+		<string id="NEM_0K5qwxH" text="마을 바보도 너보단 잘 싸우겠다! 정말 실망스럽구나!" />
+		<string id="NEM_XAm4Zdw" text="넌 내 장화에 묻은 흙만도 못하다, 이 비루한 똥개야!" />
+		<string id="NEM_VLtrPQI" text="실력이 그리 형편없는데 전장까지 길은 용케 찾아왔구나!" />
+		<string id="NEM_Sjpv4x8" text="찌꺼기를 구걸하며 낑낑대는 개처럼 싸우는구나!" />
+		<string id="NEM_R7nNm4X" text="산산이 부서진 네 꿈을 만찬 삼아 네 비참함을 음미해 주마!" />
+		<string id="NEM_a2Tasim" text="네 전략은 네 머리만큼이나 형편없구나. 굴욕을 맛볼 준비나 해라!" />
+		<string id="NEM_2yLEy6K" text="마지막 일격을 날리기 전에, 네가 기어다니며 자비를 구걸하는 꼴을 즐겨 주마!" />
+		<string id="NEM_HAa3pyO" text="네 혈통은 여기서 끝이다, 이 땅에서 네 흔적을 모조리 지워 줄 테니!" />
+		<string id="NEM_JoMAaR5" text="네 패배는 대대로 전해지겠지, 너의 철저한 무능을 증명하는 이야기로!" />
+		<string id="NEM_G88Sr6w" text="네 피로 전장을 물들이고, 그 하찮은 존재의 흔적조차 남기지 않겠다!" />
+		<string id="NEM_V9blb4S" text="네 실력은 버터 칼만큼이나 날카롭구나. 무기를 빼앗길 준비나 해라!" />
+		<string id="NEM_9CyvHXV" text="어찌나 약한지 바람만 불어도 쓰러지겠구나!" />
+		<string id="NEM_gvMdzQ6" text="네 이름이 영원히 실패와 패배의 대명사가 되게 해 주마!" />
+		<string id="NEM_WnYyaA1" text="넌 내가 검을 뽑을 가치조차 없다!" />
+		<string id="NEM_nLppsyU" text="네가 훌쩍이며 자비를 구걸하는 꼴은 즐기겠지만, 안심해라, 자비는 없다!" />
+		<string id="NEM_LUufmEu" text="네 무능한 꼴을 보고 조상들이 수치심에 울고 있겠구나!" />
+		<string id="NEM_WxfRdY7" text="네 하찮은 저항이 참 재미있구나. 언제까지 헛된 희망에 매달릴 테냐?" />
+		<string id="NEM_A44xHFc" text="네 얼굴에 웃음을 새겨 주마, 네가 당할 굴욕을 평생 기억하도록!" />
+		<string id="NEM_dkn6Hlo" text="네 함성은 패배한 영혼의 울부짖음일 뿐이다!" />
+		<string id="NEM_yUwf7PH" text="네 정복자 앞에 고개를 숙여라!" />
+		<string id="NEM_3EDoLeK" text="진정한 힘 앞에서 떨어라!" />
+		<string id="NEM_vxg5ufz" text="네 패배는 피할 수 없다!" />
+		<string id="NEM_DrNrakG" text="파멸을 맞이할 준비를 해라!" />
+		<string id="NEM_lwYbbhX" text="자비를 구걸하게 만들어 주마!" />
+		<string id="NEM_5i4hwQy" text="진정한 전사의 힘을 똑똑히 봐라!" />
+		<string id="NEM_qLvYgOK" text="저항해 봐야 소용없다!" />
+		<string id="NEM_BRg1wrK" text="이 전투가 네 마지막이 될 거다!" />
+		<string id="NEM_cRncmTd" text="네 실력으로는 내 상대가 안 된다!" />
+		<string id="NEM_E2W1mEH" text="자신 있으면 덤벼 봐라, 겁쟁이야!" />
+		<string id="NEM_voAKuNH" text="네 뼈를 전장에 흩뿌려 주마!" />
+		<string id="NEM_T8rR3SU" text="넌 내 칼날에 묻은 얼룩일 뿐이다!" />
+		<string id="NEM_LlzIqwf" text="내 앞에 무릎 꿇어라, 그럼 목숨은 살려 줄지도 모르지!" />
+		<string id="NEM_LDT3QRs" text="날개 부러진 나비만큼이나 무섭구나!" />
+		<string id="NEM_LSzvpE6" text="반드시 잡아서 죽여 주마!" />
+		<string id="NEM_p4hIIJD" text="운이 좋을 것 같으냐? 천만에!" />
+		<string id="NEM_XSAyuHI" text="네가 제일 먼저 죽는다, 알겠느냐?" />
+		<string id="NEM_C67KMgY" text="얼굴을 세게 갈겨서 이빨 개수나 세게 해 주마!" />
+		<string id="NEM_MkXEMaP" text="네 눈알을 파내서 내 수프에 넣어 주마!" />
+		<string id="NEM_db2WVMH" text="그 고귀한 엉덩이를 내 발이 부러지도록 걷어차 주마!" />
+		<string id="NEM_4qdDc42" text="네 심장을 뜯어내 주마!" />
+		<string id="NEM_rQ9GxdV" text="네 엉덩이를 걷어차서 옷깃까지 밀어 올려 주마!" />
+		<string id="NEM_FOO7u6V" text="도망친 노예처럼 두들겨 패 주마!" />
+		<string id="NEM_mcGQwFR" text="어찌나 세게 칠지 네 조상들까지 어지러울 거다!" />
+		<string id="NEM_ziCP1pK" text="어찌나 세게 칠지 깨어나면 네 옷이 유행 지나 있을 거다!" />
+		<string id="NEM_9lagQtx" text="그 손 한 번만 더 놀려 봐, 입맛이 싹 달아나게 따귀를 갈겨 주마!" />
+		<string id="NEM_jb2ld6Y" text="얌전히 따라와라, 안 그러면... 곤란해질 거다!" />
+		<string id="NEM_jz9oeq7" text="한 마디만 더 찍찍거려 봐, 네 넥타이에 버터를 발라 주마!" />
+		<string id="NEM_6ZOiBQe" text="네 뒤통수에 가위차기를 날려 주마!" />
+		<string id="NEM_tBZuNh5" text="널 부숴 버려야겠다!" />
+		<string id="NEM_YEe1zlg" text="재밌는 녀석이구나, 마음에 들어. 그러니 너는 마지막에 죽여 주마!" />
+		<string id="NEM_hdKusZV" text="잘난 척하지 마라! 끝장내 주마!" />
+		<string id="NEM_Xodxd70" text="네 얼굴을 돌에 처박아 주마!" />
+		<string id="NEM_AmBoCyu" text="네가 어디 사는지도, 어디서 자는지도 다 안다!" />
+		<string id="NEM_hOvIEnN" text="맹세하지, 내가 널 어떻게 만들었는지 보면 네 어미가 울 거다!" />
+		<string id="NEM_JCteDJr" text="네 불알을 뜯어내 뜨거운 버터에 삶아 주마!" />
+		<string id="NEM_R0YWwRA" text="약속하지, 널 땅에 묻어 주겠다!" />
+		<string id="NEM_C1XE7b3" text="썩 꺼져라, 안 그러면 한 번 더 조롱해 주마!" />
+		<string id="NEM_rCyh11a" text="황소를 건드리지 마라! 뿔에 받힐 테니!" />
+		<string id="NEM_d59y09o" text="내겐 친구들이 있지, 다들 너보다 빨리 달린다고!" />
+		<string id="NEM_epb3W6F" text="널 때려눕히고 입에 뜨거운 버터를 부어 주마!" />
+		<string id="NEM_vDiFAcw" text="네 머리를 자몽처럼 짓뭉개 주마!" />
+		<string id="NEM_4W5p76D" text="금방 끝내 주마!" />
+		<string id="NEM_nDMegDQ" text="약속하지, 네 왼발 맛을 알게 될 일은 없을 거다!" />
+		<string id="NEM_1BKvvgu" text="해가 질 때까지 내 말로 네 머리를 짓밟아 주마!" />
+		<string id="NEM_m3yqwlm" text="손톱을 몽땅 뽑아 놓고 그걸 곱씹으며 지내게 해 주마!" />
+		<string id="NEM_RcVfnTD" text="다리미로 네 얼굴을 짓이겨 주마!" />
+		<string id="NEM_AEMpIlv" text="네 심장을 숟가락으로 떠먹여 주마!" />
+		<string id="NEM_idjgnQ4" text="네 목숨을 단번에 낚아채 주마, 알아들었느냐?!" />
+		<string id="NEM_vNH85nb" text="널 파멸시켜 주마! 그걸 내 평생의 사명으로 삼겠다!" />
+		<string id="NEM_Yi635Uf" text="죽을 준비나 해라!" />
+		<string id="NEM_ACvSAID" text="짓밟힐 각오나 해라!" />
+		<string id="NEM_yEOJMUt" text="제물이 될 각오를 해라!" />
+		<string id="NEM_FFrzOlp" text="이리 돌아와서 나와 맞서라!" />
+		<string id="NEM_fPGmDMZ" text="지금 항복해서 목숨이나 건져라!" />
+		<string id="NEM_O1vwxyG" text="그러고도 네가 전사라고?" />
+		<string id="NEM_jsHEPuY" text="갓난아기도 너보단 잘 싸우더구나!" />
+		<string id="NEM_rk7zGMs" text="네 노력은 다 헛수고다!" />
+		<string id="NEM_LOZsreq" text="그게 네 최선이냐?" />
+		<string id="NEM_BXCyaRU" text="한심한 약골아, 패배의 맛을 볼 준비나 해라!" />
+		<string id="NEM_RipC8A7" text="넌 전장의 얼룩일 뿐, 쉽게 닦아 낼 수 있지!" />
+		<string id="NEM_WvrE2gT" text="눈 가린 어린애처럼 휘두르는구나!" />
+		<string id="NEM_FRGq4RR" text="네 실력은 우스꽝스럽구나, 네 각오만큼이나!" />
+		<string id="NEM_5VzDnfo" text="네 희망도, 네 뼈도 박살 내 주마!" />
+		<string id="NEM_bFq1uJ2" text="넌 그저 성가신 존재, 곧 잊힐 뿐이다!" />
+		<string id="NEM_NyU5NaB" text="네 패배는 피할 수 없다, 품위 있게 받아들여라!" />
+		<string id="NEM_uwmR1SB" text="발밑의 벌레처럼 짓밟아 주마!" />
+		<string id="NEM_7j8oeyH" text="비틀대는 술주정뱅이처럼 참 우아하게도 싸우는구나!" />
+		<string id="NEM_6u83ykh" text="넌 실망 그 자체다, 네 조상들에게조차!" />
+		<string id="NEM_vKnRhGi" text="네 노력은 헛수고다, 숨과 강철만 낭비할 뿐!" />
+		<string id="NEM_sAhFEbg" text="감히 내게 도전해? 빠르고 굴욕적인 패배를 각오해라, 멍청이!" />
+		<string id="NEM_jj4eEJy" text="우리 할머니가 너보다 더 세게 치겠구나!" />
+		<string id="NEM_PTVzjjJ" text="너희 한심한 무리보다 솜씨 좋은 가축도 상대해 봤다!" />
+		<string id="NEM_Cob8S4K" text="하찮은 해충처럼 전장에서 쓸어버려 주마!" />
+		<string id="NEM_nnFnDo3" text="한심한 오합지졸들, 내 전리품 진열실에 잘 어울리겠구나!" />
+		<string id="NEM_OrOieFI" text="그 한심한 칼질은 네 가문의 수치다!" />
+		<string id="NEM_cICVtdF" text="네 이름도 그 초라한 실력처럼 잊히게 해 주마!" />
+		<string id="NEM_CxmoHQr" text="눈 가리고 빗자루 휘두르는 농부처럼 싸우는구나!" />
+		<string id="NEM_tXrTG4o" text="전장에서 이리 무능한 꼴을 보면 네 어미가 부끄러워하겠구나!" />
+		<string id="NEM_COTUkFN" text="날 이기겠다고 버둥대는 꼴을 보니 웃어야 할지 울어야 할지 모르겠구나!" />
+		<string id="NEM_T8WkNR1" text="네 존재는 금세 잊히겠지, 그 부질없는 저항처럼!" />
+		<string id="NEM_G5UOaRC" text="마을 바보도 너보단 잘 싸우겠다! 정말 실망스럽구나!" />
+		<string id="NEM_RDRS8qC" text="넌 내 장화에 묻은 흙만도 못하다, 이 비루한 똥개야!" />
+		<string id="NEM_hBgEz2I" text="실력이 그리 형편없는데 전장까지 길은 용케 찾아왔구나!" />
+		<string id="NEM_j0OWIEY" text="찌꺼기를 구걸하며 낑낑대는 개처럼 싸우는구나!" />
+		<string id="NEM_O5RrJM9" text="산산이 부서진 네 꿈을 만찬 삼아 네 비참함을 음미해 주마!" />
+		<string id="NEM_OlerzBD" text="네 전략은 네 머리만큼이나 형편없구나. 굴욕을 맛볼 준비나 해라!" />
+		<string id="NEM_3WmG1DS" text="마지막 일격을 날리기 전에, 네가 기어다니며 자비를 구걸하는 꼴을 즐겨 주마!" />
+		<string id="NEM_2EnGQH4" text="네 혈통은 여기서 끝이다, 이 땅에서 네 흔적을 모조리 지워 줄 테니!" />
+		<string id="NEM_9uyscHp" text="네 패배는 대대로 전해지겠지, 너의 철저한 무능을 증명하는 이야기로!" />
+		<string id="NEM_TNUAHBQ" text="네 피로 전장을 물들이고, 그 하찮은 존재의 흔적조차 남기지 않겠다!" />
+		<string id="NEM_L6HtFCR" text="네 실력은 버터 칼만큼이나 날카롭구나. 무기를 빼앗길 준비나 해라!" />
+		<string id="NEM_gSsJIZM" text="어찌나 약한지 바람만 불어도 쓰러지겠구나!" />
+		<string id="NEM_IUPyeQR" text="네 이름이 영원히 실패와 패배의 대명사가 되게 해 주마!" />
+		<string id="NEM_SucNKEg" text="넌 내가 검을 뽑을 가치조차 없다!" />
+		<string id="NEM_qFARA76" text="네가 훌쩍이며 자비를 구걸하는 꼴은 즐기겠지만, 안심해라, 자비는 없다!" />
+		<string id="NEM_hxRLWur" text="네 무능한 꼴을 보고 조상들이 수치심에 울고 있겠구나!" />
+		<string id="NEM_D3mBBoS" text="네 하찮은 저항이 참 재미있구나. 언제까지 헛된 희망에 매달릴 테냐?" />
+		<string id="NEM_ZTpmLMf" text="네 얼굴에 웃음을 새겨 주마, 네가 당할 굴욕을 평생 기억하도록!" />
+		<string id="NEM_5A8G0lB" text="네 함성은 패배한 영혼의 울부짖음일 뿐이다!" />
+		<string id="NEM_H7v7P6y" text="네 정복자 앞에 고개를 숙여라!" />
+		<string id="NEM_dZXqQyG" text="진정한 힘 앞에서 떨어라!" />
+		<string id="NEM_9WA7A6n" text="네 패배는 피할 수 없다!" />
+		<string id="NEM_UyOyF1v" text="파멸을 맞이할 준비를 해라!" />
+		<string id="NEM_dzQWCte" text="자비를 구걸하게 만들어 주마!" />
+		<string id="NEM_7nUB0L6" text="진정한 전사의 힘을 똑똑히 봐라!" />
+		<string id="NEM_EMxfwFn" text="저항해 봐야 소용없다!" />
+		<string id="NEM_FGw3WB0" text="이 전투가 네 마지막이 될 거다!" />
+		<string id="NEM_73nus3D" text="네 실력으로는 내 상대가 안 된다!" />
+		<string id="NEM_HaXL9Tt" text="자신 있으면 덤벼 봐라, 겁쟁이야!" />
+		<string id="NEM_dOqh2jD" text="네 뼈를 전장에 흩뿌려 주마!" />
+		<string id="NEM_tVZH3jb" text="넌 내 칼날에 묻은 얼룩일 뿐이다!" />
+		<string id="NEM_WHaKP64" text="내 앞에 무릎 꿇어라, 그럼 목숨은 살려 줄지도 모르지!" />
+		<string id="NEM_IcYmOuT" text="피를 보게 될 거다!" />
+		<string id="NEM_no8Iw2A" text="네 목을 따 주마!" />
+		<string id="NEM_ljSjDAw" text="네 손가락뼈로 이쑤시개를 깎아 주마!" />
+		<string id="NEM_F4kYv6I" text="딱 한 번만 말한다! 나와 싸우지 마라! 절대 나와 싸울 생각도 하지 마라!" />
+		<string id="NEM_G5T906n" text="넌 진짜 전투보다 베개 싸움이 더 어울리는구나!" />
+		<string id="NEM_e4Hiqnv" text="그거 내려놓는 게 좋을 거다, 안 그러면 무슨 일이 벌어지는지 당하면서도 못 믿을 테니!" />
+		<string id="NEM_NitM8w7" text="내겐 아주 특별한 기술이 있지!" />
+		<string id="NEM_x924OlG" text="널 버터에 빠뜨려 죽여 주마!" />
+		<string id="NEM_QX5iLev" text="넌 좀 맞아야 해, 자주, 그것도 제대로 때릴 줄 아는 자한테!" />
+		<string id="NEM_EE3pNN4" text="그래서 어쩔 건데?! 날 막아 보겠다고?!" />
+		<string id="NEM_XCr2YVO" text="내 품 안에서 숨이 막혀 죽을 거다!" />
+		<string id="NEM_kaMkUOM" text="널 돼지 먹이로 던져 주마!" />
+		<string id="NEM_8vJCBgi" text="이빨 없이 밥 먹으려 애쓰는 꼴이 꽤 우스울 거다!" />
+		<string id="NEM_bLWRBJ6" text="시체처럼 안 보이려고 꽤나 애썼구나!" />
+		<string id="NEM_nlzxbTU" text="그 고귀한 엉덩이를 내 발이 부러지도록 걷어차 주마!" />
+		<string id="NEM_znGGg8g" text="흠씬 두들겨 패 주마!" />
+		<string id="NEM_JZfjFZ4" text="당근밭의 토끼만큼이나 무섭구나!" />
+		<string id="NEM_1bTU9CZ" text="어머니께 맹세코, 날 건드리면 넌 죽은 목숨이다!" />
+		<string id="NEM_TpdsePZ" text="어서 덤벼 봐라, 내 하루를 즐겁게 해 다오!" />
+		<string id="NEM_qCOTAuE" text="생선처럼 배를 갈라 주마!" />
+		<string id="NEM_vuNd36j" text="네 전략은 짝 없이 추는 춤 같구나!" />
+		<string id="NEM_O1OrqBw" text="선택권을 주마: 복종하든가, 벌을 받든가!" />
+		<string id="NEM_zHeVDAv" text="주먹을 배에 꽂아서 그 빌어먹을 척추를 부러뜨려 주마!" />
+		<string id="NEM_vb2O4A0" text="건드릴 여자를 잘못 골랐구나!" />
+		<string id="NEM_I3qGNjA" text="내 스카프로 네 목을 졸라 주마!" />
+		<string id="NEM_IS5MpmW" text="숟가락으로 네 심장을 도려내 주마!" />
+		<string id="NEM_u5cAWBR" text="이리 와라, 뜨거운 버터 세례를 받을 준비나 하고!" />
+		<string id="NEM_f9VLobL" text="신께 맹세코, 네 척추를 뽑아 주마!" />
+		<string id="NEM_A4RdiDg" text="널 깊고 어두운 곳으로 보내 주마, 아주 즐겁게 말이야!" />
+		<string id="NEM_uzeIiyp" text="깃털 장난감 가지고 노는 새끼 고양이만큼이나 무섭구나!" />
+		<string id="NEM_B9EdM2f" text="지옥으로 곧장 보내 주마!" />
+		<string id="NEM_4LZaVEq" text="넌 비명을 지르며 죽을 거다... 난 그걸 지켜볼 거고!" />
+		<string id="NEM_FfuHf2I" text="네 골통을 그냥 박살 내 주마. 아주 확 박살 내 주겠어!" />
+		<string id="NEM_vhijn3y" text="네 해골을 내 해골 왕좌에 올려 주마!" />
+		<string id="NEM_IMA2CbJ" text="네 엉덩짝을 버터에 구워 주마!" />
+		<string id="NEM_oM8ZgHu" text="네 아랫도리에 주먹을 꽂아 주마! 정통으로!" />
+		<string id="NEM_Yd8DPnD" text="어찌나 세게 칠지 네 자식들은 멍든 채로 태어날 거다!" />
+		<string id="NEM_57H18zE" text="죽을 준비나 해라!" />
+		<string id="NEM_4OlEAUx" text="짓밟힐 각오나 해라!" />
+		<string id="NEM_fKNF0L4" text="제물이 될 각오를 해라!" />
+		<string id="NEM_Umglu7m" text="이리 돌아와서 나와 맞서라!" />
+		<string id="NEM_FhAEqUd" text="지금 항복해서 목숨이나 건져라!" />
+		<string id="NEM_ww4vWUI" text="그러고도 네가 전사라고?" />
+		<string id="NEM_I8YN1fa" text="갓난아기도 너보단 잘 싸우더구나!" />
+		<string id="NEM_hr1pveN" text="네 노력은 다 헛수고다!" />
+		<string id="NEM_tMoYVmr" text="그게 네 최선이냐?" />
+		<string id="NEM_djy7Lf1" text="한심한 약골아, 패배의 맛을 볼 준비나 해라!" />
+		<string id="NEM_RVXH4cj" text="넌 전장의 얼룩일 뿐, 쉽게 닦아 낼 수 있지!" />
+		<string id="NEM_mcYkVq0" text="눈 가린 어린애처럼 휘두르는구나!" />
+		<string id="NEM_XfacyDN" text="네 실력은 우스꽝스럽구나, 네 각오만큼이나!" />
+		<string id="NEM_unnc3IB" text="네 희망도, 네 뼈도 박살 내 주마!" />
+		<string id="NEM_27irxUf" text="넌 그저 성가신 존재, 곧 잊힐 뿐이다!" />
+		<string id="NEM_g60Ldib" text="네 패배는 피할 수 없다, 품위 있게 받아들여라!" />
+		<string id="NEM_FTmM797" text="발밑의 벌레처럼 짓밟아 주마!" />
+		<string id="NEM_T7FQbyR" text="비틀대는 술주정뱅이처럼 참 우아하게도 싸우는구나!" />
+		<string id="NEM_Y4fTCOU" text="넌 실망 그 자체다, 네 조상들에게조차!" />
+		<string id="NEM_YiCBTXc" text="네 노력은 헛수고다, 숨과 강철만 낭비할 뿐!" />
+		<string id="NEM_qsEgayh" text="감히 내게 도전해? 빠르고 굴욕적인 패배를 각오해라, 멍청이!" />
+		<string id="NEM_OuuUUkZ" text="우리 할머니가 너보다 더 세게 치겠구나!" />
+		<string id="NEM_IAYZHXZ" text="너희 한심한 무리보다 솜씨 좋은 가축도 상대해 봤다!" />
+		<string id="NEM_91poyRS" text="하찮은 해충처럼 전장에서 쓸어버려 주마!" />
+		<string id="NEM_BT1ZS5P" text="한심한 오합지졸들, 내 전리품 진열실에 잘 어울리겠구나!" />
+		<string id="NEM_ggE1dld" text="그 한심한 칼질은 네 가문의 수치다!" />
+		<string id="NEM_T8Eefhz" text="네 이름도 그 초라한 실력처럼 잊히게 해 주마!" />
+		<string id="NEM_x6A6H72" text="눈 가리고 빗자루 휘두르는 농부처럼 싸우는구나!" />
+		<string id="NEM_rHNoSsD" text="전장에서 이리 무능한 꼴을 보면 네 어미가 부끄러워하겠구나!" />
+		<string id="NEM_71FflgH" text="날 이기겠다고 버둥대는 꼴을 보니 웃어야 할지 울어야 할지 모르겠구나!" />
+		<string id="NEM_2knqtuc" text="네 존재는 금세 잊히겠지, 그 부질없는 저항처럼!" />
+		<string id="NEM_Z4BerIX" text="마을 바보도 너보단 잘 싸우겠다! 정말 실망스럽구나!" />
+		<string id="NEM_dWaS7EN" text="넌 내 장화에 묻은 흙만도 못하다, 이 비루한 똥개야!" />
+		<string id="NEM_ekOjNi6" text="실력이 그리 형편없는데 전장까지 길은 용케 찾아왔구나!" />
+		<string id="NEM_FlnT5cl" text="찌꺼기를 구걸하며 낑낑대는 개처럼 싸우는구나!" />
+		<string id="NEM_7buGHkA" text="산산이 부서진 네 꿈을 만찬 삼아 네 비참함을 음미해 주마!" />
+		<string id="NEM_48782Lq" text="네 전략은 네 머리만큼이나 형편없구나. 굴욕을 맛볼 준비나 해라!" />
+		<string id="NEM_7YdUIbm" text="마지막 일격을 날리기 전에, 네가 기어다니며 자비를 구걸하는 꼴을 즐겨 주마!" />
+		<string id="NEM_3hc6Tij" text="네 혈통은 여기서 끝이다, 이 땅에서 네 흔적을 모조리 지워 줄 테니!" />
+		<string id="NEM_sFYc8Nr" text="네 패배는 대대로 전해지겠지, 너의 철저한 무능을 증명하는 이야기로!" />
+		<string id="NEM_xoU2A9K" text="네 피로 전장을 물들이고, 그 하찮은 존재의 흔적조차 남기지 않겠다!" />
+		<string id="NEM_nlbjstj" text="네 실력은 버터 칼만큼이나 날카롭구나. 무기를 빼앗길 준비나 해라!" />
+		<string id="NEM_hqxPhKI" text="어찌나 약한지 바람만 불어도 쓰러지겠구나!" />
+		<string id="NEM_tv49LRu" text="네 이름이 영원히 실패와 패배의 대명사가 되게 해 주마!" />
+		<string id="NEM_nHJ6kjf" text="넌 내가 검을 뽑을 가치조차 없다!" />
+		<string id="NEM_2Co9c9w" text="네가 훌쩍이며 자비를 구걸하는 꼴은 즐기겠지만, 안심해라, 자비는 없다!" />
+		<string id="NEM_z75Wyxa" text="네 무능한 꼴을 보고 조상들이 수치심에 울고 있겠구나!" />
+		<string id="NEM_VRPtMDj" text="네 하찮은 저항이 참 재미있구나. 언제까지 헛된 희망에 매달릴 테냐?" />
+		<string id="NEM_t37vf7o" text="네 얼굴에 웃음을 새겨 주마, 네가 당할 굴욕을 평생 기억하도록!" />
+		<string id="NEM_aLsmMRl" text="네 함성은 패배한 영혼의 울부짖음일 뿐이다!" />
+		<string id="NEM_YBhGCt1" text="네 정복자 앞에 고개를 숙여라!" />
+		<string id="NEM_FxpP4HK" text="진정한 힘 앞에서 떨어라!" />
+		<string id="NEM_omdCqdY" text="네 패배는 피할 수 없다!" />
+		<string id="NEM_hWzfUp8" text="파멸을 맞이할 준비를 해라!" />
+		<string id="NEM_FpAVLE6" text="자비를 구걸하게 만들어 주마!" />
+		<string id="NEM_nAUNWfy" text="진정한 전사의 힘을 똑똑히 봐라!" />
+		<string id="NEM_SB41cFZ" text="저항해 봐야 소용없다!" />
+		<string id="NEM_WiExEKI" text="이 전투가 네 마지막이 될 거다!" />
+		<string id="NEM_q2v12Ok" text="네 실력으로는 내 상대가 안 된다!" />
+		<string id="NEM_db3jT06" text="자신 있으면 덤벼 봐라, 겁쟁이야!" />
+		<string id="NEM_AE5cFbn" text="네 뼈를 전장에 흩뿌려 주마!" />
+		<string id="NEM_vvgOpfQ" text="넌 내 칼날에 묻은 얼룩일 뿐이다!" />
+		<string id="NEM_EbEKHBH" text="내 앞에 무릎 꿇어라, 그럼 목숨은 살려 줄지도 모르지!" />
+		<string id="NEM_4RStGRg" text="어찌나 세게 칠지 네 일가족까지 다 죽을 거다!" />
+		<string id="NEM_b6NlUCb" text="네 갑옷을 쪼개고 그 비겁한 심장을 먹어 치워 주마!" />
+		<string id="NEM_R7R1Bm0" text="나는 살고, 사랑하고, 베어 넘긴다. 그걸로 족하다!" />
+		<string id="NEM_aonE7Hw" text="난 싸움을 시작하지 않는다! 끝낼 뿐이지!" />
+		<string id="NEM_zNzbIcF" text="금방 끝날 거다! 즐겁지는 않겠지만!" />
+		<string id="NEM_yizW61e" text="넌 이 땅에서 가장 하찮은 생명체다!" />
+		<string id="NEM_pxZ4uST" text="때로는 하고 싶은 일을 하지! 나머지는 해야 할 일을 하고!" />
+		<string id="NEM_BoMQmpm" text="얼마나 겁에 질렸는지 뼈가 달그락거리는구나!" />
+		<string id="NEM_FafSvup" text="죽고 싶어 안달이 났구나!" />
+		<string id="NEM_4bu0nNY" text="승리는 가장 굳게, 가장 오래 믿는 자의 것이다!" />
+		<string id="NEM_1usSG0j" text="내 생이 다하기 전에, 네 시체를 내려다보며 웃어 주마!" />
+		<string id="NEM_qDokuTp" text="네 임무는 날 죽이는 것. 내 임무는 널 먼저 죽이는 것. 그리고 난 꽤 잘하지!" />
+		<string id="NEM_fOqSYXA" text="내가 신호를 보내면 죽을 준비를 해라!" />
+		<string id="NEM_WVF1fpJ" text="네 이빨을 하나씩 뽑아 주마!" />
+		<string id="NEM_W6jNFkw" text="무기 쓰는 법부터 배워라!" />
+		<string id="NEM_CjhCae6" text="죽이라는 명이 있으니 죽일 뿐이다!" />
+		<string id="NEM_LhvlTUb" text="넌 날 다치게 못 해, 다치는 건 너다!" />
+		<string id="NEM_P0FaFhN" text="들었겠지, 우린 포로 따윈 안 잡는다고!" />
+		<string id="NEM_Mj3xc9y" text="곧 끝날 거다. 하지만 그 전에 넌 죽어야겠지!" />
+		<string id="NEM_lzR8pOc" text="널 잡아서 우리에 가둬 주마!" />
+		<string id="NEM_jYwzisE" text="넌 죽을 거다! 모르겠느냐? 안 보이느냐?" />
+		<string id="NEM_lNbPGi7" text="넌 무릎을 꿇고 있어야 마땅하다!" />
+		<string id="NEM_bZPznGX" text="신의 불폭풍이 되어 네 머리 위로 쏟아져 주마!" />
+		<string id="NEM_mszKcHg" text="널 학살해 주마! 엉망진창으로 만들어 주마!" />
+		<string id="NEM_Dxn7WKL" text="조용히 피를 흘리게 해 주지. 여기 버려두고 말이야. 알아들었느냐?" />
+		<string id="NEM_vdtSOk3" text="그 영주 나리 엉덩이를 바닥에 처박아 주마!" />
+		<string id="NEM_rwnEVG2" text="네 영혼을 갈기갈기 찢어 주마!" />
+		<string id="NEM_SgrYzq5" text="네 피로 별들을 적셔 주마!" />
+		<string id="NEM_zUQT1iT" text="부러진 손가락으로 이빨 주워 본 적 있느냐?" />
+		<string id="NEM_7h76l8c" text="넌 아직 고통이 뭔지 모른다! 곧 알게 될 거다!" />
+		<string id="NEM_0EdtTSS" text="네 엉덩이를 벽에 못 박아 주마!" />
+		<string id="NEM_DtlIqqm" text="네 심장을 숟가락으로 떠먹여 주마!" />
+		<string id="NEM_KUjNaqy" text="네 목숨을 단번에 낚아채 주마, 알아들었느냐?!" />
+		<string id="NEM_FNvY3jp" text="주먹을 배에 꽂아서 그 빌어먹을 척추를 부러뜨려 주마!" />
+		<string id="NEM_YwHndEX" text="건드릴 여자를 잘못 골랐구나!" />
+		<string id="NEM_eORxLaM" text="널 깊고 어두운 곳으로 보내 주마, 아주 즐겁게 말이야!" />
+		<string id="NEM_c7qF5B1" text="넌 비명을 지르며 죽을 거다... 난 그걸 지켜볼 거고!" />
+		<string id="NEM_ajldBHw" text="죽을 준비나 해라!" />
+		<string id="NEM_VDNGxM2" text="짓밟힐 각오나 해라!" />
+		<string id="NEM_QPzvL4U" text="제물이 될 각오를 해라!" />
+		<string id="NEM_I15lFzA" text="이리 돌아와서 나와 맞서라!" />
+		<string id="NEM_0PyQmFY" text="지금 항복해서 목숨이나 건져라!" />
+		<string id="NEM_rSwdYDz" text="그러고도 네가 전사라고?" />
+		<string id="NEM_2qY5Oht" text="갓난아기도 너보단 잘 싸우더구나!" />
+		<string id="NEM_Ah1Zl1L" text="네 노력은 다 헛수고다!" />
+		<string id="NEM_ekdlQTi" text="그게 네 최선이냐?" />
+		<string id="NEM_p7n2CEl" text="한심한 약골아, 패배의 맛을 볼 준비나 해라!" />
+		<string id="NEM_VyrZ3Zx" text="넌 전장의 얼룩일 뿐, 쉽게 닦아 낼 수 있지!" />
+		<string id="NEM_caORPhJ" text="눈 가린 어린애처럼 휘두르는구나!" />
+		<string id="NEM_gWMCYzT" text="네 실력은 우스꽝스럽구나, 네 각오만큼이나!" />
+		<string id="NEM_hIgocN3" text="네 희망도, 네 뼈도 박살 내 주마!" />
+		<string id="NEM_6v9bHc3" text="넌 그저 성가신 존재, 곧 잊힐 뿐이다!" />
+		<string id="NEM_9Ml2Upm" text="네 패배는 피할 수 없다, 품위 있게 받아들여라!" />
+		<string id="NEM_u1C0ljG" text="꿈속에서도 너보다 강한 적을 상대해 봤다!" />
+		<string id="NEM_AEmM6QI" text="발밑의 벌레처럼 짓밟아 주마!" />
+		<string id="NEM_wAFrDoV" text="내 실력을 따라잡으려면 운만으로는 어림없다!" />
+		<string id="NEM_Lx7tbWR" text="갑옷은 번쩍여도 내 독설은 못 막을 거다!" />
+		<string id="NEM_fJcuNjX" text="감히 내게 도전해? 빠르고 굴욕적인 패배를 각오해라, 멍청이!" />
+		<string id="NEM_FPGIb2d" text="우리 할머니가 너보다 더 세게 치겠구나!" />
+		<string id="NEM_BHKpORr" text="너희 한심한 무리보다 솜씨 좋은 가축도 상대해 봤다!" />
+		<string id="NEM_oebNuPI" text="하찮은 해충처럼 전장에서 쓸어버려 주마!" />
+		<string id="NEM_88XYFl6" text="넌 그저 성가신 존재, 곧 잊힐 뿐이다!" />
+		<string id="NEM_y3gAftQ" text="네 실력은 우스꽝스럽구나, 네 각오만큼이나!" />
+		<string id="NEM_mYMLLd2" text="네 이름도 그 초라한 실력처럼 잊히게 해 주마!" />
+		<string id="NEM_xGgp8wU" text="눈 가린 어린애처럼 휘두르는구나!" />
+		<string id="NEM_QCIjunc" text="넌 전장의 얼룩일 뿐, 쉽게 닦아 낼 수 있지!" />
+		<string id="NEM_Dyw0d0e" text="날 이기겠다고 버둥대는 꼴을 보니 웃어야 할지 울어야 할지 모르겠구나!" />
+		<string id="NEM_PNCX2Ch" text="싸우려는 거냐, 아니면 광대극 연습이라도 하는 거냐?" />
+		<string id="NEM_XlzgWqt" text="이건 전투가 아니라 여흥 공연이구나, 광대는 바로 너고!" />
+		<string id="NEM_zuSgvh5" text="넌 기사가 아니라 걸어 다니는 훈련용 허수아비다!" />
+		<string id="NEM_0RxoNlS" text="네 공격은 폭풍 속 빗방울 같구나, 보잘것없어!" />
+		<string id="NEM_g3ggCD0" text="네 묘비에 네 패배를 새겨 주마!" />
+		<string id="NEM_bJEhJub" text="겉모습은 전사인데 싸우는 건 겁먹은 토끼 같구나!" />
+		<string id="NEM_3Sj7TAE" text="네 전술은 네 갑옷만큼 낡았구나, 구닥다리에 녹까지 슬었어!" />
+		<string id="NEM_sWkGq8U" text="똑똑히 봐라, 진정한 전사란 이런 거다!" />
+		<string id="NEM_Lep3t1I" text="사자라도 된 줄 아나 본데, 넌 가르릉대는 새끼 고양이일 뿐이다!" />
+		<string id="NEM_hNc5fSQ" text="머리가 칼이었다면 넌 맨손이었겠구나!" />
+		<string id="NEM_sXpDeTE" text="실력이 어찌나 우스운지 선술집 음유시인조차 널 노래하지 않을 거다!" />
+		<string id="NEM_XZVcz0z" text="넌 펼쳐진 책이고, 난 결말까지 다 읽었다. 결말은 네 패배다!" />
+		<string id="NEM_PKxUGhr" text="넌 자존심을 위해 싸우지만, 난 영광을 위해 싸운다!" />
+		<string id="NEM_nl6CztG" text="내 승리는 확실하다, 얼마나 화려하게 이기느냐만 남았을 뿐!" />
+		<string id="NEM_CHGFcGR" text="네 전략은 닭춤 같구나, 어설프고 쓸모없어!" />
+		<string id="NEM_aQdfZ2H" text="네 몸이 쓰러지기도 전에 내 검술에 네 머리가 핑핑 돌 거다!" />
+		<string id="NEM_nqztD1R" text="선술집 주먹다짐 구경하면서 싸움을 배웠느냐?" />
+		<string id="NEM_gK6FVjz" text="나를 이길 수 있다고 믿는 꼴이 거의 귀엽기까지 하구나!" />
+		<string id="NEM_BnwzCb6" text="난 그냥 전사가 아니다, 전설이 되어 가는 중이지!" />
+		<string id="NEM_4s0cb1D" text="넌 녹슨 갑옷의 기사, 네 상대는 잘 벼린 칼날이다!" />
+		<string id="NEM_BqumCD1" text="꼬리를 말고 네 동굴로 기어 돌아가게 해 주마!" />
+		<string id="NEM_Q0doCkV" text="장미밭의 나비만큼이나 위협적이구나!" />
+		<string id="NEM_mtN8KtT" text="날랜 그림자처럼 네 주위를 춤추듯 돌 테니, 넌 손가락 하나 대지 못할 거다!" />
+		<string id="NEM_NgbhKrk" text="오만이 네 몰락을 부를 거다, 그걸 증명하는 건 나고!" />
+		<string id="NEM_qIyEGP7" text="내 승리는 별에 새겨져 있다, 넌 운명을 피할 수 없어!" />
+		<string id="NEM_EgwOQi4" text="네 전술은 낡은 양피지 같구나, 빛바래고 쓸모없어!" />
+		<string id="NEM_Da9iFej" text="넌 풍차고, 내 무기는 폭풍이다!" />
+		<string id="NEM_A4WzRpR" text="항복 문서에 서명할 펜은 챙겨 왔겠지, 잉크는 내 무기가 대 줄 테니!" />
+		<string id="NEM_tOGyoQ1" text="내 전략은 벼락과 같다, 빠르고 막을 수 없지!" />
+		<string id="NEM_GgBJAKG" text="넌 길가의 조약돌일 뿐, 발로 짓밟아 주마!" />
+		<string id="NEM_oxj8rYV" text="네 초라한 인생이라는 문장 끝에 느낌표를 찍어 주마!" />
+		<string id="NEM_jDSSTWl" text="네 용기는 깜박이는 촛불 같구나, 곧 꺼지겠어!" />
+		<string id="NEM_GEXG43G" text="뜨거운 칼로 버터를 자르듯 내 무기가 네 방어를 갈라 버릴 거다!" />
+		<string id="NEM_Hm56Gb1" text="갑옷은 번쩍이지만 네 심장은 텅 비었구나!" />
+		<string id="NEM_FuonThG" text="싸우는 꼴이 어찌나 난잡한지, 짝짓기하는 다람쥐를 보는 것 같구나!" />
+		<string id="NEM_mbuSHVv" text="길을 잃었느냐, 아니면 패배 속에서 보물이라도 찾을 줄 알았느냐?" />
+		<string id="NEM_gjH3GQF" text="너를 맞수라 부르고 싶지만, 그건 과장이겠지!" />
+		<string id="NEM_gTOAR6K" text="난 전장의 언어 장인, 내 조롱은 내 검보다 날카롭다!" />
+		<string id="NEM_dn8zx2y" text="그게 전투 자세냐, 아니면 제 발에 걸려 넘어진 거냐?" />
+		<string id="NEM_zHhz5Jv" text="어찌나 처참하게 박살 낼지 네 조상들이 무덤 속에서도 느낄 거다!" />
+		<string id="NEM_2Aans4D" text="넌 역병 같구나, 다행히 난 치료약을 가져왔지!" />
+		<string id="NEM_C4NKS3w" text="이 이야기의 영웅은 나고, 넌 각주일 뿐이다!" />
+		<string id="NEM_ZtEUgve" text="난 용도 쓰러뜨렸는데, 넌 꼬마 도마뱀에 가깝구나!" />
+		<string id="NEM_lLdGRWr" text="폭풍 속에서 도토리 줍는 다람쥐처럼 싸우는구나!" />
+		<string id="NEM_gYHRfYz" text="네 전술은 길 건너는 닭만큼이나 영리하구나!" />
+		<string id="NEM_19b1uBg" text="정말 전사가 맞느냐? 떠돌이 곡예단원이 아니고?" />
+		<string id="NEM_cd8BiON" text="네 패배는 어찌나 빠를지 꿈이라도 꾼 줄 알 거다!" />
+		<string id="NEM_9nNa6Ix" text="새 노래를 부르게 해 주마, 패배의 발라드를!" />
+		<string id="NEM_ZALGE4m" text="나비들 사이에서 꼿꼿이 서 보려는 애벌레 같구나!" />
+		<string id="NEM_nACabPu" text="정말 나와 맞설 테냐? 적을 쓰러뜨리는 게 내 본업이다!" />
+		<string id="NEM_mcqUCt6" text="내 검술은 빠르지만, 내 재치는 그보다 더 날카롭지!" />
+		<string id="NEM_WoGfDIv" text="지금 항복하면 내 궁정 광대로 써 주마!" />
+		<string id="NEM_XZAGtMv" text="얼음판 위 세 발 염소처럼 우아하게도 싸우는구나!" />
+		<string id="NEM_1diqE9W" text="네 패배를 전설로 만들어 주마, 음유시인들이 수백 년 동안 노래하도록!" />
+		<string id="NEM_fUfA8be" text="내 검은 너처럼 거들먹거리는 기사를 베는 걸 특히 좋아하지!" />
+		<string id="NEM_1DYWr0b" text="갑옷 보험은 잘 들어 뒀길 바란다, 곧 찌그러뜨려 줄 테니!" />
+		<string id="NEM_RH5PRUP" text="허수아비도 너보단 자세가 좋더구나!" />
+		<string id="NEM_I2X5V2c" text="폭풍 속 나비만큼이나 위협적이구나!" />
+		<string id="NEM_66NNyiO" text="내 무기는 승리에 굶주렸다, 오늘의 요리는 바로 너다!" />
+		<string id="NEM_8samFIw" text="나와 맞서려면 용기만으로는 부족하다, 기적이 필요하지!" />
+		<string id="NEM_4eG6mbP" text="지금 항복하면 몸값도 깎아 주마!" />
+		<string id="NEM_H0lCdlo" text="깃털 든 새끼 고양이만큼이나 위협적이구나!" />
+		<string id="NEM_BfGYAyM" text="네 전술은 고장 난 축음기 같구나, 같은 실수만 되풀이해!" />
+		<string id="NEM_ZTmpTqj" text="외줄 타는 홍학처럼 화려하게도 싸우는구나!" />
+		<string id="NEM_IZ8OLCX" text="넌 기사냐, 아니면 기사 흉내 내는 궁정 광대냐?" />
+		<string id="NEM_5JATeoN" text="네 전략은 키 잃은 배 같구나, 바다에서 길을 잃었어!" />
+		<string id="NEM_b8bZiNS" text="이 이야기의 영웅은 나고, 넌 웃음거리 조연이다!" />
+		<string id="NEM_HaGaols" text="갑옷은 반들반들한데 실력은 녹슬었구나!" />
+		<string id="NEM_DYRr6uH" text="내 검은 승리의 맛을 알지, 널 생각하니 군침을 흘리는구나!" />
+		<string id="NEM_ApLg5Hg" text="너보다 센 적도 자면서 이겼다, 말 그대로!" />
+		<string id="NEM_JJ4AaY8" text="흙바닥을 기는 벌레 같은 것! 짓밟아 주마!" />
+		<string id="NEM_5VrvqZ0" text="전장의 더러운 쥐새끼! 네 용기는 썩은 시체 냄새만큼이나 역겹구나!" />
+		<string id="NEM_H9jKcJe" text="멍청이! 곧 패배의 싸늘한 손길을 맛보고, 네 이름은 잊힐 거다!" />
+		<string id="NEM_fa4tD6N" text="똑똑히 봐라, 줏대 없는 개구리야! 네 심장에 내 이름을 새겨 주마, 네가 진정한 전사와 맞선 날을 세상이 기억하도록!" />
+		<string id="NEM_bjYgTf2" text="넌 구슬만큼이나 예리하구나!" />
+		<string id="NEM_N8OrIMe" text="산골 촌구석 괭이 대가리, 닭이나 걷어차는 건초 씨앗 더미 같은 놈!" />
+		<string id="NEM_zstxagO" text="드레싱 뿌린 샐러드도 너보단 잘 차려입었더라!" />
+		<string id="NEM_MH9MsBA" text="시작부터 약했는데 갈수록 더 형편없어지는구나!" />
+		<string id="NEM_YQ97g6I" text="넌 눅눅한 흰 빵 꽁다리다!" />
+		<string id="NEM_mOx6XJn" text="네 갑옷장이 이름 좀 알려 주겠느냐? 절대 가지 말아야 할 곳을 알아 둬야겠다!" />
+		<string id="NEM_uILGatc" text="너한텐 날마다 새날이겠구나, 응?" />
+		<string id="NEM_vbvvKf5" text="꼴이 꼭 배를 갈라 놓은 시체 같구나!" />
+		<string id="NEM_dFaEa72" text="거울 볼 때마다 기겁한다면 나라도 심술이 났겠지!" />
+		<string id="NEM_iaVbWhk" text="이제 썩 꺼지고 그만 귀찮게 해라!" />
+		<string id="NEM_TPV3K3F" text="넌 혀를 내밀지 않고는 글씨도 못 쓰지!" />
+		<string id="NEM_Sozi3mz" text="네 얼굴은 바닥에 떨어진 파이 같구나!" />
+		<string id="NEM_JWr85sA" text="이봐! 네 어깨 위에 까마귀 똥이 있구나! 아, 내 실수! 그건 네 머리군!" />
+		<string id="NEM_oAXAWi8" text="네 엉덩이 털이 엉켜서 그물이나 돼라!" />
+		<string id="NEM_vbcdGgw" text="넌 왜 주소도 안 적힌 편지 봉투처럼 생겼느냐?" />
+		<string id="NEM_pFlzNut" text="넌 친구도, 동맹도, 지지자도 없다! 잊힌 영웅처럼 죽게 될 거다!" />
+		<string id="NEM_E3Ss893" text="기대도 안 했는데 그래도 실망스럽구나!" />
+		<string id="NEM_UD1aAcS" text="뻔한 것 하나는 기가 막히게 잘 아는구나!" />
+		<string id="NEM_cDAcBkF" text="지옥에서의 첫날이 만 년 동안 이어지기를, 그리고 그게 가장 짧은 날이기를!" />
+		<string id="NEM_M8A2nDy" text="네가 책이라면 일부러 비워 둔 쪽이었겠지!" />
+		<string id="NEM_GWgTetW" text="넌 유리 망치만큼이나 쓸모 있구나!" />
+		<string id="NEM_ONwc8oD" text="넌 옷을 벗어야 스물하나까지 셀 수 있지!" />
+		<string id="NEM_iy00Hll" text="난 한 번 본 얼굴은 절대 안 잊지만, 너만은 예외로 해 주마!" />
+		<string id="NEM_9aUsQ2c" text="감히 우리의 신성한 땅을 침범했구나! 목숨으로 대가를 치러라!" />
+		<string id="NEM_K4YIRJz" text="넌 패배자야, 지는 시합에서도 일등은 못 할 거다, 워낙 패배자라서!" />
+		<string id="NEM_Th0Jg4a" text="공원에 새나 때리러 다닐 것처럼 생겼구나!" />
+		<string id="NEM_Hxqha8z" text="내가 왼손으로 그린 그림처럼 생겼구나!" />
+		<string id="NEM_H3spy3w" text="어릴 때 얼마나 못생겼으면 네 어미가 투석기로 밥을 먹였겠느냐!" />
+		<string id="NEM_8BATXrV" text="넌 돼지우리 웅덩이만큼이나 깊이가 있구나!" />
+		<string id="NEM_P5YAjy8" text="거리 얘기가 나와서 말인데, 네 어미는 잘 지내느냐?" />
+		<string id="NEM_9zZsmCZ" text="실력보다 야망만 크구나!" />
+		<string id="NEM_OX57B4o" text="너 같은 놈은 싸우러 가는 길에 덤으로 해치운다!" />
+		<string id="NEM_4Jx9s9n" text="넌 당나귀 엉덩이에 난 뾰루지다!" />
+		<string id="NEM_0zHtb4j" text="네가 그렇게 개구리 노릇을 잘하는 줄은 몰랐구나!" />
+		<string id="NEM_kc7zQNW" text="겁쟁이 애완견 같으니! 네 운명은 내 장화나 핥는 거다!" />
+		<string id="NEM_VEzPnwq" text="네가 안에 든 채로 갑옷을 구겨 접어 주마!" />
+		<string id="NEM_C7GkFYi" text="넌 지렁이, 벌레, 벼룩이다! 크기도, 모양도, 형체도 없지!" />
+		<string id="NEM_HvcDli4" text="남쪽으로 달리는 말의 북쪽 끝, 딱 그 꼴이로구나!" />
+		<string id="NEM_5WchCTw" text="난 네가 좋다! 다들 내 취향이 형편없다지만, 그래도 네가 좋아!" />
+		<string id="NEM_jI2D9kJ" text="신이 가운뎃손가락을 만든 이유가 바로 너로구나!" />
+		<string id="NEM_vd8Qmep" text="애벌레처럼 기어 다니고, 모기처럼 물어 대는구나!" />
+		<string id="NEM_pPBnVv6" text="그냥 궁금해서 그러는데, 네 부모가 남매냐?!" />
+		<string id="NEM_PufLpDd" text="이가 몽땅 빠지고, 치통을 앓을 하나만 남거라!" />
+		<string id="NEM_FBRrdrY" text="네가 너 자신을 만난다면 질색할 거다!" />
+		<string id="NEM_c4Qvoff" text="넌 압제자, 우리의 적이다! 여기서 끝장이다!" />
+		<string id="NEM_kDBvq44" text="너를 과소평가하는 건 불가능하구나!" />
+		<string id="NEM_R1R3E8T" text="얼굴이 참 특별하구나. 특별히 때려 주고 싶게 생겼어!" />
+		<string id="NEM_gZhACss" text="널 사랑했던 이들은 모두 틀렸다!" />
+		<string id="NEM_YJ450Wm" text="넌 못생긴 데다 네 어미가 옷도 우스꽝스럽게 입혔구나!" />
+		<string id="NEM_FQl3E7o" text="내 앞을 가로막는 건 절대 현명한 짓이 아니다!" />
+		<string id="NEM_saBgrNp" text="네 인생은 목표 달성보다 후회 관리가 전부지, 안 그러냐?" />
+		<string id="NEM_x0pRS1P" text="네 어미는 어찌나 가난한지 오리들이 빵을 던져 주더라!" />
+		<string id="NEM_pX6ARQp" text="남은 뇌세포 두 개가 삼등 자리를 놓고 저리 치열하게 싸우는 건 생전 처음 보는구나!" />
+		<string id="NEM_5vDcGry" text="지혜가 늘 널 쫓아다녔지만, 넌 언제나 더 빨랐구나!" />
+		<string id="NEM_g51spFg" text="넌 배에서 떨어져도 물에 못 맞힐 거다!" />
+		<string id="NEM_KSkP3QH" text="안아 줄 사람이 필요하면 지옥에 가서 네 어미나 찾아라!" />
+		<string id="NEM_GCXKPpY" text="너는 무시하기 힘들지만, 애써 무시할 가치는 있지!" />
+		<string id="NEM_ximkjhm" text="마을 바보들이 모두 마을을 떠나 새 마을을 세운다면, 너는 거기서도 마을 바보일 거다!" />
+		<string id="NEM_OETJHqu" text="너랑 얘기하면 내가 똑똑해진 기분이 드는구나!" />
+		<string id="NEM_bcmfMa9" text="너와 같은 하늘 아래 있어야 한다니 괴롭구나!" />
+		<string id="NEM_AVwfSho" text="네가 향신료라면 밀가루였을 거다!" />
+		<string id="NEM_eKGYhe7" text="네 아비가 제 누이와 혼인하지만 않았어도 네 삶이 더 행복했을 텐데!" />
+		<string id="NEM_Pm6BZDy" text="신이 널 만들 때 남은 자투리를 몽땅 썼나 보구나!" />
+		<string id="NEM_irdbA5F" text="경주 끝에 받는 상이 너라면 난 뒤로 걸어가겠다!" />
+		<string id="NEM_4Cn5wue" text="고양이가 널 잡아먹고, 악마가 그 고양이를 잡아먹기를!" />
+		<string id="NEM_mQTVpw9" text="머리만 있었으면 위험한 놈이 됐을 텐데!" />
+		<string id="NEM_v7VvqtU" text="덤불 속을 거꾸로 끌려 나온 몰골이구나!" />
+		<string id="NEM_S1bnjsZ" text="냄새나는 데다 네 어미가 옷도 우스꽝스럽게 입혔구나!" />
+		<string id="NEM_KctHmqS" text="너 같은 놈들 때문에 신이 더는 우리에게 말을 걸지 않는 거다!" />
+		<string id="NEM_DN4FCx6" text="어릴 때 물감을 얼마나 퍼먹었길래 이리 멍청해졌느냐?" />
+		<string id="NEM_VnfqUxB" text="네 죽 그릇에 똥을 싸 주마!" />
+		<string id="NEM_FZwLlx6" text="근친을 어찌나 했는지 네 족보는 나무가 아니라 화환이구나!" />
+		<string id="NEM_e6FISRM" text="네 아비가 대단한 사람이었다던데, 넌 그 찌꺼기인가 보구나!" />
+		<string id="NEM_kTwg2Dd" text="넌 식은 방귀를 데운 것에 불과하다!" />
+		<string id="NEM_BY3Gmth" text="성공을 두려워할 필요는 없다! 너랑은 상관없는 일이니까!" />
+		<string id="NEM_nT4os7t" text="네 두개골을 열면 신발 속까지 훤히 들여다보이겠구나!" />
+		<string id="NEM_KpxJESX" text="네 정원은 잡초투성이고, 네 오이는 물렁하구나!" />
+		<string id="NEM_SFgI7Z5" text="양파도 널 보면 울겠구나!" />
+		<string id="NEM_ZgClaai" text="개처럼 죽고, 벌레처럼 썩게 될 거다!" />
+		<string id="NEM_6hIabAn" text="집 나서기 전에 신발 끈은 누가 묶어 주느냐?" />
+		<string id="NEM_LxW2000" text="네 집에 찾아가서 찬장 문을 쾅쾅 닫아 주마!" />
+		<string id="NEM_D7qCwqE" text="넌 약하고, 한심하고, 불쌍하다! 가진 게 아무것도 없어!" />
+		<string id="NEM_dqqkR2P" text="심해 경주용 새우처럼 생겼구나!" />
+		<string id="NEM_9oZTmyS" text="넌 분명 미끈거려서 자주 떨어뜨린 아기였겠지!" />
+		<string id="NEM_pRdcT7h" text="평생 어디 있다가 이제 나타났느냐? 어딘지 몰라도 거기 계속 있지 그랬느냐!" />
+		<string id="NEM_Qu4qllB" text="넌 평생 아무것도 못 이룰 거다!" />
+		<string id="NEM_6NN2QAP" text="네 어미가 뼈 여물기 전에 널 먹어 치웠어야 했는데!" />
+		<string id="NEM_b5L8tEC" text="네 아비가 네 삼촌이기도 하냐?!" />
+		<string id="NEM_LlKbqcI" text="3일 시한부 선고를 받고 5일째 버티는 몰골이구나!" />
+		<string id="NEM_LI5D3Ce" text="누가 네 머리에 자루를 씌우고 원숭이로 얼굴을 후려친 것 같구나!" />
+		<string id="NEM_TCOaTBq" text="얼마나 멍청한지 기둥 주위를 돌다가도 길을 잃겠구나!" />
+		<string id="NEM_EIVrJHo" text="넌 재수 없는 천재에서 천재만 뺀 꼴이구나!" />
+		<string id="NEM_Xq7SHZW" text="짓밟힌 포도밭 8에이커보다 더 흉하구나!" />
+		<string id="NEM_BcxS4Gv" text="우리가 처음 만난 날은 절대 못 잊을 거다. 그래도 잊으려고 계속 애쓰겠지만!" />
+		<string id="NEM_fqcbplA" text="베개 양쪽이 다 미지근해서 밤새 뒤척이기를!" />
+		<string id="NEM_jWwbocY" text="순록이 네 집 굴뚝에 똥이나 싸 버려라!" />
+		<string id="NEM_v0CrrAp" text="죽을 준비나 해라!" />
+		<string id="NEM_vOh0rfR" text="짓밟힐 각오나 해라!" />
+		<string id="NEM_9KE49jF" text="제물이 될 각오를 해라!" />
+		<string id="NEM_3NjbhzT" text="이리 돌아와서 나와 맞서라!" />
+		<string id="NEM_IWy5Re4" text="지금 항복해서 목숨이나 건져라!" />
+		<string id="NEM_sr2mBUs" text="그러고도 네가 전사라고?" />
+		<string id="NEM_5ToqAbM" text="갓난아기도 너보단 잘 싸우더구나!" />
+		<string id="NEM_WIK9bFG" text="네 노력은 다 헛수고다!" />
+		<string id="NEM_h2eC2GM" text="그게 네 최선이냐?" />
+		<string id="NEM_N2XwwRz" text="한심한 약골아, 패배의 맛을 볼 준비나 해라!" />
+		<string id="NEM_hfD9xOT" text="넌 전장의 얼룩일 뿐, 쉽게 닦아 낼 수 있지!" />
+		<string id="NEM_15pV9Hs" text="눈 가린 어린애처럼 휘두르는구나!" />
+		<string id="NEM_UE3fZYB" text="네 실력은 우스꽝스럽구나, 네 각오만큼이나!" />
+		<string id="NEM_89N3cdl" text="네 희망도, 네 뼈도 박살 내 주마!" />
+		<string id="NEM_SF3XoK3" text="넌 그저 성가신 존재, 곧 잊힐 뿐이다!" />
+		<string id="NEM_aqPUVtA" text="네 패배는 피할 수 없다, 품위 있게 받아들여라!" />
+		<string id="NEM_F1tGozg" text="발밑의 벌레처럼 짓밟아 주마!" />
+		<string id="NEM_JuuGHQH" text="비틀대는 술주정뱅이처럼 참 우아하게도 싸우는구나!" />
+		<string id="NEM_PUe5ACc" text="넌 실망 그 자체다, 네 조상들에게조차!" />
+		<string id="NEM_nrcfOVG" text="네 노력은 헛수고다, 숨과 강철만 낭비할 뿐!" />
+		<string id="NEM_hishhUF" text="감히 내게 도전해? 빠르고 굴욕적인 패배를 각오해라, 멍청이!" />
+		<string id="NEM_dwu9TDM" text="우리 할머니가 너보다 더 세게 치겠구나!" />
+		<string id="NEM_T4FF3VH" text="너희 한심한 무리보다 솜씨 좋은 가축도 상대해 봤다!" />
+		<string id="NEM_OCG3Y2X" text="하찮은 해충처럼 전장에서 쓸어버려 주마!" />
+		<string id="NEM_xFovdht" text="한심한 오합지졸들, 내 전리품 진열실에 잘 어울리겠구나!" />
+		<string id="NEM_MYvTqZN" text="그 한심한 칼질은 네 가문의 수치다!" />
+		<string id="NEM_FP5AWEs" text="네 이름도 그 초라한 실력처럼 잊히게 해 주마!" />
+		<string id="NEM_NliiDth" text="눈 가리고 빗자루 휘두르는 농부처럼 싸우는구나!" />
+		<string id="NEM_RQvZkkW" text="전장에서 이리 무능한 꼴을 보면 네 어미가 부끄러워하겠구나!" />
+		<string id="NEM_tq9i5gT" text="날 이기겠다고 버둥대는 꼴을 보니 웃어야 할지 울어야 할지 모르겠구나!" />
+		<string id="NEM_dPSfaHa" text="네 존재는 금세 잊히겠지, 그 부질없는 저항처럼!" />
+		<string id="NEM_oYj94mS" text="마을 바보도 너보단 잘 싸우겠다! 정말 실망스럽구나!" />
+		<string id="NEM_VWVA1KH" text="넌 내 장화에 묻은 흙만도 못하다, 이 비루한 똥개야!" />
+		<string id="NEM_9ZHrozb" text="실력이 그리 형편없는데 전장까지 길은 용케 찾아왔구나!" />
+		<string id="NEM_Bhvby5a" text="찌꺼기를 구걸하며 낑낑대는 개처럼 싸우는구나!" />
+		<string id="NEM_6xteaDV" text="산산이 부서진 네 꿈을 만찬 삼아 네 비참함을 음미해 주마!" />
+		<string id="NEM_74sEbNC" text="네 전략은 네 머리만큼이나 형편없구나. 굴욕을 맛볼 준비나 해라!" />
+		<string id="NEM_GuuBjDB" text="마지막 일격을 날리기 전에, 네가 기어다니며 자비를 구걸하는 꼴을 즐겨 주마!" />
+		<string id="NEM_JGKCjvR" text="네 혈통은 여기서 끝이다, 이 땅에서 네 흔적을 모조리 지워 줄 테니!" />
+		<string id="NEM_lrvoBHU" text="네 패배는 대대로 전해지겠지, 너의 철저한 무능을 증명하는 이야기로!" />
+		<string id="NEM_O034V0V" text="네 피로 전장을 물들이고, 그 하찮은 존재의 흔적조차 남기지 않겠다!" />
+		<string id="NEM_7fqtX2w" text="네 실력은 버터 칼만큼이나 날카롭구나. 무기를 빼앗길 준비나 해라!" />
+		<string id="NEM_JHVzCMx" text="어찌나 약한지 바람만 불어도 쓰러지겠구나!" />
+		<string id="NEM_STjoGj2" text="네 이름이 영원히 실패와 패배의 대명사가 되게 해 주마!" />
+		<string id="NEM_fUqhf4g" text="넌 내가 검을 뽑을 가치조차 없다!" />
+		<string id="NEM_NLdX7Bs" text="네가 훌쩍이며 자비를 구걸하는 꼴은 즐기겠지만, 안심해라, 자비는 없다!" />
+		<string id="NEM_T6BluZ7" text="네 무능한 꼴을 보고 조상들이 수치심에 울고 있겠구나!" />
+		<string id="NEM_K1JrwmU" text="네 하찮은 저항이 참 재미있구나. 언제까지 헛된 희망에 매달릴 테냐?" />
+		<string id="NEM_dWvze27" text="네 얼굴에 웃음을 새겨 주마, 네가 당할 굴욕을 평생 기억하도록!" />
+		<string id="NEM_VyNwjHZ" text="네 함성은 패배한 영혼의 울부짖음일 뿐이다!" />
+		<string id="NEM_UFgxF5I" text="네 정복자 앞에 고개를 숙여라!" />
+		<string id="NEM_mlJhqkB" text="진정한 힘 앞에서 떨어라!" />
+		<string id="NEM_37kChHV" text="네 패배는 피할 수 없다!" />
+		<string id="NEM_T4oQ3rU" text="파멸을 맞이할 준비를 해라!" />
+		<string id="NEM_rIYObnT" text="자비를 구걸하게 만들어 주마!" />
+		<string id="NEM_dN8PCme" text="진정한 전사의 힘을 똑똑히 봐라!" />
+		<string id="NEM_RMmwR8W" text="목 잘린 닭처럼 싸우는구나, 정신없이 날뛰기만 하고 생각은 없어!" />
+		<string id="NEM_hJ265jZ" text="음유시인조차 노래하기 민망할 만큼 창피한 패배를 안겨 주마!" />
+		<string id="NEM_1ewtOsp" text="네 패배는 전설이 될 거다, 두고두고 모닥불 앞에서 회자되겠지!" />
+		<string id="NEM_81iKplY" text="내 검은 자만심을 베는 데 도가 텄지!" />
+		<string id="NEM_ieckzlL" text="네 갑옷이 승리에 대한 네 망상만큼 튼튼하길 바란다!" />
+		<string id="NEM_FEmVrDF" text="신들마저 박수 칠 만큼 화려한 패배를 안겨 주마!" />
+		<string id="NEM_mxZqCCv" text="네 패배는 떠오르는 해처럼 코앞에 다가왔다!" />
+		<string id="NEM_EgHvVkk" text="네 비극을 써 내려갈 작가는 바로 내 검이다!" />
+		<string id="NEM_EFgH7DB" text="한 손으로 널 꺾고, 다른 손엔 술잔을 들고 있겠다!" />
+		<string id="NEM_sVj0Nvg" text="폭풍 속 허수아비처럼 움직이는구나!" />
+		<string id="NEM_HiKz54n" text="네 갑옷은 곧 겪을 네 패배만큼이나 무겁겠구나!" />
+		<string id="NEM_0XdLhDT" text="네 방어는 거미줄만큼이나 튼튼하구나!" />
+		<string id="NEM_YNIyJs0" text="겁쟁이 놈! 무기를 내려놔라!" />
+		<string id="NEM_QbvVUSd" text="네 용기는 여름 산들바람처럼 덧없구나!" />
+		<string id="NEM_bhy4HVW" text="별들마저 눈물 흘릴 만큼 화려한 패배를 안겨 주마!" />
+		<string id="NEM_A4Fx0xL" text="넌 이빨 빠진 용 같구나, 물지도 못하고 허세만 부리지!" />
+		<string id="NEM_DwNB9h9" text="하늘을 가르는 매처럼 네 방어를 갈라 주마!" />
+		<string id="NEM_uhOANCj" text="당근밭의 토끼만큼이나 무섭구나!" />
+		<string id="NEM_GdXQNWt" text="피의 강에서 헤엄칠 준비나 해라!" />
+		<string id="NEM_CGEXU0n" text="감히 내 앞을 막아서? 천 개의 폭풍이 내리는 분노를 맞을 준비를 해라!" />
+		<string id="NEM_WeLwGiJ" text="네 갑옷을 쪼개고 그 비겁한 심장을 먹어 치워 주마!" />
+		<string id="NEM_KKjNeNR" text="어떤 끔찍한 일이 널 기다리는지 아느냐?!" />
+		<string id="NEM_Woudg80" text="나는 살고, 사랑하고, 베어 넘긴다. 그걸로 족하다!" />
+		<string id="NEM_WPcHaBO" text="네 일족의 통곡이 전장에 울려 퍼질 거다!" />
+		<string id="NEM_hVvKgY4" text="내가 알 게 뭐냐, 어차피 잃을 목숨은 하나뿐이다!" />
+		<string id="NEM_2lUXlFR" text="포스가 나와 함께하기를!" />
+		<string id="NEM_pqMYSZn" text="한번 어둠의 길에 들어서면, 영원히 그 길이 네 운명을 지배하리라!" />
+		<string id="NEM_1EHsZTg" text="두려움은 어둠으로 가는 길이다! 두려움은 분노로 이어지지!" />
+		<string id="NEM_AD2a52t" text="분노는 증오로 이어진다! 증오는 고통으로 이어지지!" />
+		<string id="NEM_ThZ2PoV" text="죽어서 이긴 개자식은 없다! 상대편의 불쌍하고 멍청한 개자식을 죽게 만들어서 이긴 거지!" />
+		<string id="NEM_SWjYagC" text="신을 공경하라! 네 여인을 사랑하라! 조국을 지켜라!" />
+		<string id="NEM_ZtshmJu" text="헛되이 살 테냐, 무언가를 위해 죽을 테냐!" />
+		<string id="NEM_NnDWITF" text="우리 칼이 울리는 소리를 들으면, 우리가 뭘 할 수 있는지 알게 될 거다!" />
+		<string id="NEM_4yPXfab" text="전쟁을 벌이는 자는 누구나 신이 제 편이라 믿지!" />
+		<string id="NEM_Ip2tZVY" text="전쟁의 끝을 본 건 죽은 자들뿐이다!" />
+		<string id="NEM_jyQkYox" text="오늘 밤, 너는 지옥에서 저녁을 먹게 될 거다!" />
+		<string id="NEM_9xAdrEO" text="내 명령과 함께, 지옥을 풀어놓아라!" />
+		<string id="NEM_zutemUg" text="난 싸움을 시작하지 않는다! 끝낼 뿐이지!" />
+		<string id="NEM_AWSNJEK" text="살아생전 우리가 한 일은 영원히 메아리친다!" />
+		<string id="NEM_dOe27HG" text="네 희생엔 아무런 영광도 없을 거다!" />
+		<string id="NEM_EzqNf7m" text="너에겐 아무것도 주지 않고, 모든 걸 빼앗아 주마!" />
+		<string id="NEM_Hm9jCLX" text="금방 끝날 거다! 즐겁지는 않겠지만!" />
+		<string id="NEM_DW5ZIpH" text="넌 방패를 들고 돌아오지 못하고, 방패에 실려 돌아올 거다!" />
+		<string id="NEM_3dkIJAM" text="내 짐작이 틀리지 않다면, 아주 화끈한 싸움이 되겠구나!" />
+		<string id="NEM_Cri1T5B" text="죽을 준비나 해라!" />
+		<string id="NEM_nCnK3wH" text="짓밟힐 각오나 해라!" />
+		<string id="NEM_BH4DSEG" text="제물이 될 각오를 해라!" />
+		<string id="NEM_YCqWw2g" text="이리 돌아와서 나와 맞서라!" />
+		<string id="NEM_5HDdlE6" text="지금 항복해서 목숨이나 건져라!" />
+		<string id="NEM_7BsU30M" text="그러고도 네가 전사라고?" />
+		<string id="NEM_81Npe5c" text="갓난아기도 너보단 잘 싸우더구나!" />
+		<string id="NEM_PmXIR06" text="네 노력은 다 헛수고다!" />
+		<string id="NEM_UIlXRS1" text="그게 네 최선이냐?" />
+		<string id="NEM_vYdSgUV" text="한심한 약골아, 패배의 맛을 볼 준비나 해라!" />
+		<string id="NEM_tUotmFR" text="넌 전장의 얼룩일 뿐, 쉽게 닦아 낼 수 있지!" />
+		<string id="NEM_X7uD83D" text="눈 가린 어린애처럼 휘두르는구나!" />
+		<string id="NEM_r61E4nA" text="네 실력은 우스꽝스럽구나, 네 각오만큼이나!" />
+		<string id="NEM_zgHY6RM" text="네 희망도, 네 뼈도 박살 내 주마!" />
+		<string id="NEM_Jae9DM3" text="넌 그저 성가신 존재, 곧 잊힐 뿐이다!" />
+		<string id="NEM_aGEbpoV" text="네 패배는 피할 수 없다, 품위 있게 받아들여라!" />
+		<string id="NEM_kmqHqUQ" text="발밑의 벌레처럼 짓밟아 주마!" />
+		<string id="NEM_vE9E2aP" text="비틀대는 술주정뱅이처럼 참 우아하게도 싸우는구나!" />
+		<string id="NEM_YIahc2D" text="넌 실망 그 자체다, 네 조상들에게조차!" />
+		<string id="NEM_lPGmROx" text="네 노력은 헛수고다, 숨과 강철만 낭비할 뿐!" />
+		<string id="NEM_czk0bpm" text="감히 내게 도전해? 빠르고 굴욕적인 패배를 각오해라, 멍청이!" />
+		<string id="NEM_2YiBrSx" text="네 내장으로 땅바닥을 장식해 줄 준비가 됐다" />
+		<string id="NEM_dyMSAVD" text="살아남는 것만이 중요하다!" />
+		<string id="NEM_pDe8Iuj" text="넌 늑대가 아니다, 버릇없는 개일 뿐이지!" />
+		<string id="NEM_FNytI8Q" text="네 해골이 내 전리품 진열실에 아주 잘 어울리겠구나!" />
+		<string id="NEM_bb8Nk9j" text="까불지 마라, 이 배추 대가리야!" />
+		<string id="NEM_G3o2cBQ" text="금방 끝내 주마!" />
+		<string id="NEM_sW0xVBK" text="널 해부해 주마!" />
+		<string id="NEM_x7QXrKV" text="아직 날 막은 놈은 아무도 없다!" />
+		<string id="NEM_yKs2W2p" text="네 물건은 쥐꼬리만 하구나!" />
+		<string id="NEM_gbUIj9x" text="니 새끼들 대가리를 물어뜯어 주마! 니 새들도! 니 개들도!" />
+		<string id="NEM_BTUZuAW" text="이 칭얼대는 불알 같은 놈!" />
+		<string id="NEM_J7ZA6we" text="네 똥구멍으로 척추를 뽑아 주마!" />
+		<string id="NEM_KmG4GHi" text="네 피로 내 스튜에 간을 맞춰 주마!" />
+		<string id="NEM_VdzNpJR" text="네 뼈에서 골수를 쪽쪽 빨아 먹어 주마!" />
+		<string id="NEM_89BYMzC" text="산산이 부서진 네 꿈을 만찬 삼아 네 비참함을 음미해 주마!" />
+		<string id="NEM_AVDbepT" text="네 전략은 네 머리만큼이나 형편없구나. 굴욕을 맛볼 준비나 해라!" />
+		<string id="NEM_1PctTra" text="마지막 일격을 날리기 전에, 네가 기어다니며 자비를 구걸하는 꼴을 즐겨 주마!" />
+		<string id="NEM_W6Mtw2P" text="네 혈통은 여기서 끝이다, 이 땅에서 네 흔적을 모조리 지워 줄 테니!" />
+		<string id="NEM_8MyzjoM" text="네 패배는 대대로 전해지겠지, 너의 철저한 무능을 증명하는 이야기로!" />
+		<string id="NEM_Ywe9x7N" text="네 피로 전장을 물들이고, 그 하찮은 존재의 흔적조차 남기지 않겠다!" />
+		<string id="NEM_C37mX1W" text="네 실력은 버터 칼만큼이나 날카롭구나. 무기를 빼앗길 준비나 해라!" />
+		<string id="NEM_2gU2MFY" text="어찌나 약한지 바람만 불어도 쓰러지겠구나!" />
+		<string id="NEM_odVZPsh" text="네 이름이 영원히 실패와 패배의 대명사가 되게 해 주마!" />
+		<string id="NEM_kzAwFFj" text="넌 내가 검을 뽑을 가치조차 없다!" />
+		<string id="NEM_BzIvPEk" text="네가 훌쩍이며 자비를 구걸하는 꼴은 즐기겠지만, 안심해라, 자비는 없다!" />
+		<string id="NEM_JYZdZKa" text="네 무능한 꼴을 보고 조상들이 수치심에 울고 있겠구나!" />
+		<string id="NEM_VasMq3i" text="네 하찮은 저항이 참 재미있구나. 언제까지 헛된 희망에 매달릴 테냐?" />
+		<string id="NEM_A4OQEcL" text="네 얼굴에 웃음을 새겨 주마, 네가 당할 굴욕을 평생 기억하도록!" />
+		<string id="NEM_Oak0bms" text="네 함성은 패배한 영혼의 울부짖음일 뿐이다!" />
+		<string id="NEM_tTV4xWs" text="네 정복자 앞에 고개를 숙여라!" />
+		<string id="NEM_31jKi6y" text="진정한 힘 앞에서 떨어라!" />
+		<string id="NEM_LXNyBIx" text="네 패배는 피할 수 없다!" />
+		<string id="NEM_NzsswLP" text="파멸을 맞이할 준비를 해라!" />
+		<string id="NEM_CN0FAZT" text="자비를 구걸하게 만들어 주마!" />
+		<string id="NEM_EWB9Nfg" text="진정한 전사의 힘을 똑똑히 봐라!" />
+		<string id="NEM_FZp0qj2" text="넌 그냥 기사가 아니라 걸어 다니는 희극이구나!" />
+		<string id="NEM_C9iKu8C" text="아침에 맡는 고기 타는 냄새가 참 좋구나!" />
+		<string id="NEM_53VLb1I" text="네 전술은 어찌나 엉망인지, 아직 혼자 자멸하지 않은 게 놀랍구나!" />
+		<string id="NEM_2NLMMdl" text="넌 그냥 기사가 아니다, 기사 꼴을 한 악몽이지!" />
+		<string id="NEM_bk2kOsm" text="넌 공작새 같구나, 겉치레만 요란하고 실속은 없어!" />
+		<string id="NEM_zX15Klg" text="네 용기는 웅덩이 같구나, 얕고 금방 말라 버리지!" />
+		<string id="NEM_4UwOObP" text="네 나라를 침략해서 잿더미로 만들어 주마!" />
+		<string id="NEM_wSS8yGy" text="신께서 그러시더군, 이 난장판에서 널 구해 줄 순 없다고!" />
+		<string id="NEM_bIzCbWK" text="넌 오늘 죽는다!" />
+		<string id="NEM_bc4QTU5" text="네 머리통을 비틀어 떼고 목구멍에 내 똥을 싸 주마!" />
+		<string id="NEM_EHawv8j" text="나는 전쟁을 기도하는 죽음의 사제다!" />
+		<string id="NEM_qRBODUE" text="넌 이 땅에서 가장 하찮은 생명체다!" />
+		<string id="NEM_esCrdSv" text="넌 굴러다니는 양서류 똥 덩어리일 뿐이다!" />
+		<string id="NEM_BouH7zW" text="넌 평생 겁에 질려 살아온 것 같구나!" />
+		<string id="NEM_DKebVi2" text="때로는 하고 싶은 일을 하지! 나머지는 해야 할 일을 하고!" />
+		<string id="NEM_tjlD2RE" text="힘과 명예를!" />
+		<string id="NEM_4FNyB4T" text="정복당했으면 정복당한 줄 알아야지!" />
+		<string id="NEM_MMr26tM" text="얼마나 겁에 질렸는지 뼈가 달그락거리는구나!" />
+		<string id="NEM_ktebJ2f" text="질기게도 안 죽는구나, 응?!" />
+		<string id="NEM_vWdAkaO" text="죽고 싶어 안달이 났구나!" />
+		<string id="NEM_RTClmGe" text="저기선 훈련이 아니다, 전쟁이다!" />
+		<string id="NEM_3ZDBBcw" text="승리는 가장 굳게, 가장 오래 믿는 자의 것이다!" />
+		<string id="NEM_ctXNijG" text="신들이시여, 늑대는 언덕에, 여인들은 우리 침상에 머물게 하소서!" />
+		<string id="NEM_dcr1Sez" text="내 생이 다하기 전에, 네 시체를 내려다보며 웃어 주마!" />
+		<string id="NEM_CClRRS7" text="저 까마귀들 보이느냐? 영주 고기는 처음 맛보겠지!" />
+		<string id="NEM_MqR6E7H" text="넌 길고 따분하고 재미없는 삶 따위는 못 살 거다!" />
+		<string id="NEM_TRgH7uS" text="자, 네 엉덩이를 걷어차러 왔다!" />
+		<string id="NEM_OOTarqH" text="꽤나 조용하구나! 양귀비라도 피웠느냐?" />
+		<string id="NEM_6IdDjsO" text="아무것도 끝나지 않았다! 아무것도!" />
+		<string id="NEM_KmiMrMD" text="날 자극하지 마라, 안 그러면 믿기 힘든 전쟁을 보여 주마!" />
+		<string id="NEM_t9Vn7kA" text="대체 여기서 뭘 하는 거냐?!" />
+		<string id="NEM_TAMnNXA" text="네 임무는 날 죽이는 것. 내 임무는 널 먼저 죽이는 것. 그리고 난 꽤 잘하지!" />
+		<string id="NEM_UHWhxTF" text="난 그저 내 일을 할 뿐이다!" />
+		<string id="NEM_GE7IJCD" text="널 죽이는 건 상관없지만, 그걸로 땀 흘릴 생각은 추호도 없다!" />
+		<string id="NEM_OvciI4V" text="방금 네가 날 개자식이라고 불렀느냐, 안 불렀느냐?!" />
+		<string id="NEM_TgCb1En" text="장례식이 하나 치러질 줄 알았지... 바로 네 장례식이!" />
+		<string id="NEM_brgpphc" text="왜 아직도 기도를 시작하지 않았느냐?!" />
+		<string id="NEM_wC1Zlab" text="이건 어떠냐? 뾰족한 막대기로 눈깔을 찔러 주마!" />
+		<string id="NEM_FcHfCfs" text="누구나 한 번쯤은 호구가 될 권리가 있지!" />
+		<string id="NEM_2A2nw9c" text="내가 신호를 보내면 죽을 준비를 해라!" />
+		<string id="NEM_Ic3S1ur" text="이 싸움이 끝나기 전에 널 죽여 주마!" />
+		<string id="NEM_BwNdlfo" text="네 이빨을 하나씩 뽑아 주마!" />
+		<string id="NEM_woJQHvK" text="누구나 언젠가는 죽는 법이다!" />
+		<string id="NEM_RlYVUDu" text="닥치고 고통이나 받아라!" />
+		<string id="NEM_9feHQXT" text="죽을 준비나 해라!" />
+		<string id="NEM_hRXSy5z" text="짓밟힐 각오나 해라!" />
+		<string id="NEM_2FOkvyi" text="제물이 될 각오를 해라!" />
+		<string id="NEM_0g9qAG6" text="이리 돌아와서 나와 맞서라!" />
+		<string id="NEM_lO8DSdY" text="지금 항복해서 목숨이나 건져라!" />
+		<string id="NEM_35JuuV8" text="그러고도 네가 전사라고?" />
+		<string id="NEM_H6MAYuP" text="갓난아기도 너보단 잘 싸우더구나!" />
+		<string id="NEM_hlnPcYI" text="네 노력은 다 헛수고다!" />
+		<string id="NEM_xLvn2nR" text="그게 네 최선이냐?" />
+		<string id="NEM_TTp3RdE" text="한심한 약골아, 패배의 맛을 볼 준비나 해라!" />
+		<string id="NEM_PvIHtjC" text="네 죽음과 마주해라!" />
+		<string id="NEM_fP6xAdp" text="흔적도 없이 사라질 준비나 해라!" />
+		<string id="NEM_gT0vGAr" text="네 운명은 정해졌다, 제물이 될 운명이지!" />
+		<string id="NEM_i5pRwaO" text="도망치지 마라, 진정한 전사답게 맞서라!" />
+		<string id="NEM_KYv7yNn" text="지금 굴복해서 남은 목숨이라도 건져라!" />
+		<string id="NEM_vU1Jsxo" text="전사? 넌 수치 그 자체다!" />
+		<string id="NEM_KZzjy5L" text="달팽이도 너보단 빠르더구나!" />
+		<string id="NEM_iOxVDQC" text="마음껏 발버둥 쳐 봐라, 결과는 달라지지 않는다!" />
+		<string id="NEM_47BhB3J" text="네 능력은 고작 그게 다냐?" />
+		<string id="NEM_PmKisOM" text="한심한 바보, 네 패배는 정해졌다!" />
+		<string id="NEM_YhwjoF6" text="감히 내게 도전해? 빠르고 굴욕적인 패배를 각오해라, 멍청이!" />
+		<string id="NEM_7Ktiuvz" text="우리 할머니가 너보다 더 세게 치겠구나!" />
+		<string id="NEM_kdTPCqF" text="너희 한심한 무리보다 솜씨 좋은 가축도 상대해 봤다!" />
+		<string id="NEM_E3FIA4g" text="하찮은 해충처럼 전장에서 쓸어버려 주마!" />
+		<string id="NEM_zrSuAAl" text="네 욕설은 네 칼솜씨만큼이나 시시하구나!" />
+		<string id="NEM_3TxNBTe" text="네 패배를 즐기며 승리의 맛을 음미하겠다!" />
+		<string id="NEM_Ry21c84" text="운명의 손아귀에서 벗어날 순 없다!" />
+		<string id="NEM_k6DTEum" text="완전히 전멸할 각오를 해라!" />
+		<string id="NEM_rGVhA12" text="밤의 그림자처럼 네 최후가 기다리고 있다!" />
+		<string id="NEM_6LRnjXA" text="덤빌 테면 덤벼라, 하지만 슬픔으로 끝날 거다!" />
+		<string id="NEM_JFmyidl" text="네 패배는 역사의 연대기에 새겨질 거다!" />
+		<string id="NEM_P5DDUw8" text="넌 운명의 판 위에 놓인 졸개일 뿐이다!" />
+		<string id="NEM_JbBmL4a" text="네 하찮은 발버둥과 함께 네 기백도 꺾어 주마!" />
+		<string id="NEM_S2bg3YT" text="더 망신당하기 전에 지금 항복해라!" />
+		<string id="NEM_wbF0hi6" text="네 실력은 잘 봐줘도 웃음거리다!" />
+		<string id="NEM_1mw9mta" text="진정한 전사라면 너처럼 무너지지 않는다!" />
+		<string id="NEM_VWu51uQ" text="넌 내 뛰어난 무용의 상대가 못 된다!" />
+		<string id="NEM_lZPfDTg" text="네 패배는 굴욕의 교향곡이 될 거다!" />
+		<string id="NEM_zzAG0xd" text="넌 폭풍 앞에 깜박이는 촛불 같구나!" />
+		<string id="NEM_PbxO4FC" text="유리처럼 산산조각 날 각오를 해라!" />
+		<string id="NEM_jWAm0Ne" text="저항해 봐야 피할 수 없는 결말을 늦출 뿐이다!" />
+		<string id="NEM_aGouY1P" text="짜낸 게 고작 그거냐? 실망스럽구나!" />
+		<string id="NEM_2QU8D37" text="네 오만이 널 파멸로 이끌 거다!" />
+		<string id="NEM_HUR4vBv" text="내 앞길을 막아선 걸 후회하게 해 주마!" />
+		<string id="NEM_6jgY3Jw" text="나약한 의지가 네 몰락을 부를 거다!" />
+		<string id="NEM_UtM98WF" text="진정한 힘 앞에서 넌 보잘것없다!" />
+		<string id="NEM_V8iU8ot" text="허세로 네 무능을 가리는구나!" />
+		<string id="NEM_If96fpR" text="한심한 욕지거리로는 패배를 면할 수 없다!" />
+		<string id="NEM_6EOkrt5" text="넌 잠깐 거슬리는 존재일 뿐이다!" />
+		<string id="NEM_iwQmA1W" text="네 어미는 햄스터고 네 아비한테선 엘더베리 냄새가 난다!" />
+		<string id="NEM_E55qHmS" text="네가 자비를 구걸하는 순간을 만끽해 주마!" />
+		<string id="NEM_8mX4qyr" text="네 최후가 머지않았다, 이제 아무도 널 구할 수 없다!" />
+		<string id="NEM_DKetHFP" text="네 싸움 방식은 웃음거리다, 전사라 부를 가치도 없어!" />
+		<string id="NEM_jjAEzuM" text="네가 한 말을 패배와 함께 삼키게 해 주마!" />
+		<string id="NEM_lTIKkjJ" text="네 운명은 정해졌다, 저항해 봐야 소용없다!" />
+		<string id="NEM_tpglUTb" text="끈질긴 내 추격을 피해 숨을 곳은 없다!" />
+		<string id="NEM_E615DZQ" text="네 발버둥은 맹렬한 불길 앞의 촛불 같구나!" />
+		<string id="NEM_9PATPhN" text="햇빛 없는 꽃처럼 시들어 버릴 거다!" />
+		<string id="NEM_eH732ki" text="네 가짜 허세를 무너뜨리는 걸 즐겨 주마!" />
+		<string id="NEM_sjygpXl" text="네 약한 각오는 모래성처럼 무너지는구나!" />
+		<string id="NEM_PTngBxj" text="넌 거인의 힘 앞에 선 한낱 벌레일 뿐이다!" />
+		<string id="NEM_2DLpN1m" text="다른 놈들처럼 쓰러질 준비나 해라!" />
+		<string id="NEM_Ugfz9Xz" text="네 저항은 스쳐 가는 바람처럼 덧없구나!" />
+		<string id="NEM_rQVfgze" text="네 과대망상을 산산조각 내 주마!" />
+		<string id="NEM_cW0nyGD" text="네 패배는 굴욕의 구경거리가 될 거다!" />
+		<string id="NEM_7kOYbpn" text="네 운명은 내 발밑 먼지 속에 있다!" />
+		<string id="NEM_cSOSaTu" text="넌 내 장단에 춤추는 꼭두각시 같구나!" />
+		<string id="NEM_g7hmNU5" text="진정한 정복자의 분노를 맞을 준비를 해라!" />
+		<string id="NEM_dgjxHgU" text="넌 밤하늘에서 꺼져 가는 별에 불과하다!" />
+		<string id="NEM_3hYan0M" text="네 하찮은 저항은 웃음만 나오는구나!" />
+		<string id="NEM_AheZYuQ" text="네 비참함을 즐기고 네 패배에 몸을 담그겠다!" />
+		<string id="NEM_0axl1jX" text="넌 짓밟는 수고조차 아까운 놈이다!" />
+		<string id="NEM_TjtS7N7" text="네 나약함은 무예에 묻은 얼룩이다!" />
+		<string id="NEM_u1Jxpam" text="온 세상이 네 실패를 기억하게 해 주마!" />
+		<string id="NEM_4CSIvwq" text="네 과대망상이 네 몰락을 부를 거다!" />
+		<string id="NEM_80ngWmA" text="넌 운명의 바람 속 한낱 속삭임일 뿐이다!" />
+		<string id="NEM_WcKds7g" text="심판의 순간을 맞을 준비를 해라!" />
+		<string id="NEM_BXchOBb" text="넌 내 검 주위에서 윙윙대는 파리 같구나, 성가시지만 쉽게 짓눌러 버릴 수 있지!" />
+		<string id="NEM_iY78xVC" text="넌 불 못 뿜는 용 같구나, 허풍만 뜨겁지!" />
+		<string id="NEM_2H3rZ7G" text="저글링하려는 술 취한 음유시인처럼 싸우는구나!" />
+		<string id="NEM_3624ieD" text="모든 사람은 죽지만, 모두가 진정으로 사는 건 아니다!" />
+		<string id="NEM_LEH9aX7" text="너만의 방식으로 작별 인사나 해라!" />
+		<string id="NEM_yWiDsdK" text="이 왕국을 다스릴 자가 누구일 것 같으냐?" />
+		<string id="NEM_dAFIW6g" text="무기 쓰는 법부터 배워라!" />
+		<string id="NEM_Bvhinqg" text="평화롭게 살 수만 있다면 그리했을 거다!" />
+		<string id="NEM_CYvZ2Wf" text="죽이라는 명이 있으니 죽일 뿐이다!" />
+		<string id="NEM_n1DCkwi" text="죽음은 우리 모두에게 미소 짓는다! 사내가 할 수 있는 건 마주 웃어 주는 것뿐!" />
+		<string id="NEM_NbA5O7v" text="이봐 병사, 여기 누가 지휘하는지 아느냐?" />
+		<string id="NEM_6beIqyo" text="끔찍하다... 끔찍해!" />
+		<string id="NEM_ZDJDups" text="넌 날 다치게 못 해, 다치는 건 너다!" />
+		<string id="NEM_btaVpra" text="심판의 날이다!" />
+		<string id="NEM_EKa1HsD" text="들었겠지, 우린 포로 따윈 안 잡는다고!" />
+		<string id="NEM_SeUymj9" text="곧 끝날 거다. 하지만 그 전에 넌 죽어야겠지!" />
+		<string id="NEM_8nG5FSU" text="적이 실수할 땐 절대 방해하지 마라. 그건 예의가 아니지!" />
+		<string id="NEM_EqtseBq" text="널 잡아서 우리에 가둬 주마!" />
+		<string id="NEM_2fviLNl" text="내 쇠붙이가 네 살덩이를 맛볼 거다!" />
+		<string id="NEM_uoHKvAB" text="너는 죽음과 언약을 맺었고, 지옥과 맹약하였다!" />
+		<string id="NEM_2Z5k6kX" text="넌 죽을 거다! 모르겠느냐? 안 보이느냐?" />
+		<string id="NEM_ABXAvHA" text="진통 중인 암컷 하마처럼 움직이는구나!" />
+		<string id="NEM_bdiTucC" text="넌 무릎을 꿇고 있어야 마땅하다!" />
+		<string id="NEM_RIRB5cw" text="죽을 준비나 해라!" />
+		<string id="NEM_Kfq54Tf" text="짓밟힐 각오나 해라!" />
+		<string id="NEM_9bAOeTh" text="제물이 될 각오를 해라!" />
+		<string id="NEM_QDB8v0s" text="이리 돌아와서 나와 맞서라!" />
+		<string id="NEM_xgavq7M" text="지금 항복해서 목숨이나 건져라!" />
+		<string id="NEM_7EjnRIc" text="그러고도 네가 전사라고?" />
+		<string id="NEM_eBN9FSD" text="갓난아기도 너보단 잘 싸우더구나!" />
+		<string id="NEM_WH37Mxr" text="네 노력은 다 헛수고다!" />
+		<string id="NEM_xkAaIgb" text="그게 네 최선이냐?" />
+		<string id="NEM_QWXIyRl" text="한심한 약골아, 패배의 맛을 볼 준비나 해라!" />
+		<string id="NEM_hXfmD4I" text="조심해라, 나는 네가 감히 맞설 수 없는 멈추지 않는 힘이다!" />
+		<string id="NEM_B35cGGU" text="유일한 진짜 통치자의 힘 앞에 떨어라!" />
+		<string id="NEM_zVh4uTH" text="다가오는 몰락에서 벗어날 길은 없다!" />
+		<string id="NEM_1sZ2cbi" text="피할 수 없는 네 죽음을 받아들여라!" />
+		<string id="NEM_t7U1Sye" text="자비를 애원하게 만들어 주마, 하지만 자비는 없을 거다!" />
+		<string id="NEM_NeFyFxG" text="지배하기 위해 태어난 전사의 무용을 똑똑히 봐라!" />
+		<string id="NEM_99QdHZe" text="네 부질없는 저항은 내 승리의 영광을 더할 뿐이다!" />
+		<string id="NEM_KPafec0" text="이 전투에서 네 운명을 영원히 봉인해 주마!" />
+		<string id="NEM_qLvJgXB" text="네 하찮은 실력으로는 비할 데 없는 내 힘을 당해 낼 수 없다!" />
+		<string id="NEM_kT5OQFU" text="나와 맞설 생각이면 용기부터 끌어모아라!" />
+		<string id="NEM_hK4VY9I" text="감히 내게 도전해? 빠르고 굴욕적인 패배를 각오해라, 멍청이!" />
+		<string id="NEM_bqni67H" text="우리 할머니가 너보다 더 세게 치겠구나!" />
+		<string id="NEM_Uz9NkBd" text="너희 한심한 무리보다 솜씨 좋은 가축도 상대해 봤다!" />
+		<string id="NEM_6YkEzmU" text="하찮은 해충처럼 전장에서 쓸어버려 주마!" />
+		<string id="NEM_e4C2C2S" text="네 유해를 패배의 들판에 흩뿌려 주마!" />
+		<string id="NEM_2yETvor" text="네 존재는 위대함으로 향하는 내 길 위의 작은 흠집일 뿐이다!" />
+		<string id="NEM_t4fA6bU" text="내 앞에 엎드려라, 그럼 목숨만은 건질지도 모르지!" />
+		<string id="NEM_bTWlcbz" text="네 앞에 선 절대적인 힘에 굴복해라!" />
+		<string id="NEM_66VXNwd" text="내 힘의 진면목을 보며 공포에 떨어라!" />
+		<string id="NEM_05H5TB2" text="내가 너를 위해 엮은 운명에서 벗어날 수는 없다!" />
+		<string id="NEM_8eQuoCb" text="네 파멸의 심연과 마주할 각오를 해라!" />
+		<string id="NEM_5wCGgHG" text="자비를 비는 네 애원은 패배의 소음에 묻혀 버릴 거다!" />
+		<string id="NEM_NiPGhg4" text="두려움을 모르는 전사의 불굴의 기백을 똑똑히 봐라!" />
+		<string id="NEM_SXJfrCv" text="네 저항은 피할 수 없는 운명에 맞선 헛된 발버둥이다!" />
+		<string id="NEM_W8STzop" text="이 만남이 네 비참한 생의 끝이 될 거다!" />
+		<string id="NEM_pp2q2MD" text="네 보잘것없는 능력은 막을 수 없는 내 힘 앞에 무너질 거다!" />
+		<string id="NEM_xTVUzeZ" text="배짱이 있다면 버티고 서서 네 파멸과 마주해라!" />
+		<string id="NEM_cvpKT03" text="널 잿더미로 만들어 역사 속 한낱 기억으로 남겨 주마!" />
+		<string id="NEM_PMIGBrr" text="내 위대함의 그림자 속에서 네 하찮음이 더욱 돋보이는구나!" />
+		<string id="NEM_39YLGLz" text="이 땅의 통치자 앞에 무릎 꿇어라, 아니면 완전히 멸망할 것이다!" />
+		<string id="NEM_3orWnhW" text="운명의 물결이 너를 등지는 걸 느끼며 떨어라!" />
+		<string id="NEM_CZ5vyWh" text="나는 네 자존심의 마지막 한 조각까지 쓸어 갈 폭풍이다!" />
+		<string id="NEM_jCzcY1E" text="헛된 반항은 네 절망만 깊게 할 뿐이다!" />
+		<string id="NEM_Ajtq96S" text="이걸 지켜보는 모든 이의 머릿속에 네 패배담을 새겨 주마!" />
+		<string id="NEM_9kHcmbP" text="네 저항은 폭풍 앞에 깜박이는 촛불 같구나!" />
+		<string id="NEM_4roDHpB" text="네 죽음의 심연을 똑똑히 봐라, 바로 코앞까지 다가왔으니!" />
+		<string id="NEM_fqPgYjs" text="내 앞에 고개 숙여라, 나는 멈추지 않는 정복의 화신이다!" />
+		<string id="NEM_To6JFNf" text="넌 망각의 벼랑 끝에 선 내 손안의 꼭두각시일 뿐이다!" />
+		<string id="NEM_kWnQUch" text="네가 내딛는 걸음마다 최후의 몰락에 가까워질 뿐이다!" />
+		<string id="NEM_uruBN7j" text="네 어미는 햄스터고 네 아비한테선 엘더베리 냄새가 난다!" />
+		<string id="NEM_mOqZWL0" text="온 우주가 내 힘 앞에 떨거늘, 너라고 다를 바 없다!" />
+		<string id="NEM_EFVUqbL" text="네 용기는 겉치레일 뿐, 운명에서 널 지켜 주지 못한다!" />
+		<string id="NEM_wMCQKsS" text="살 길을 찾아 지푸라기라도 잡아 보지만, 소용없다!" />
+		<string id="NEM_HjK8ZZE" text="힘의 세계에서 넌 신들 사이에 낀 한낱 인간일 뿐이다!" />
+		<string id="NEM_1Jsf0R6" text="운명의 검이 네 머리 위에 매달려 내리칠 때만 기다리고 있다!" />
+		<string id="NEM_xwW67Mq" text="지금은 꼿꼿이 서 있겠지만, 곧 무릎 꿇고 항복하게 될 거다!" />
+		<string id="NEM_AU5jWyG" text="네 허세는 모든 걸 삼키는 불길 앞의 불티일 뿐이다!" />
+		<string id="NEM_qreUPFd" text="인생이라는 거대한 무대에서 넌 비극의 주인공을 맡았구나!" />
+		<string id="NEM_amGjWBQ" text="네 패배는 후대에 두고두고 교훈담으로 남을 거다!" />
+		<string id="NEM_vUzuLYs" text="나는 운명의 설계자, 그리고 네 운명은 패배다!" />
+		<string id="NEM_oVIvMtr" text="하늘의 존재들조차 네 최후를 떠올리며 몸서리치는구나!" />
+		<string id="NEM_NvuqAVs" text="넌 파멸의 벼랑 끝을 걷고 있다, 돌아갈 길은 없어!" />
+		<string id="NEM_LBeFuqI" text="패배의 밤이 네 영혼을 삼키며 네 끈기도 사그라드는구나!" />
+		<string id="NEM_kp0zb5v" text="넌 우주의 판 위에 놓인 졸개, 네가 알 수 없는 힘에 휘둘릴 뿐이다!" />
+		<string id="NEM_OkerbjU" text="용기만으로는 패배의 아가리에서 널 지킬 수 없다!" />
+		<string id="NEM_MmUcqpu" text="네 승리의 꿈은 밀물 앞의 모래성처럼 무너진다!" />
+		<string id="NEM_GF5iC34" text="힘과 정복의 세계에서 넌 스쳐 가는 그림자일 뿐이다." />
+		<string id="NEM_8TvJK9k" text="넌 죽는다! 죽어! 죽음이 널 기다린다!" />
+		<string id="NEM_oTa5RmE" text="네 어미가 내게 그리 친절했던 건 잊고, 널 깊숙이 베어 주마!" />
+		<string id="NEM_g8WGHK7" text="내겐 아주 특별한 기술이 있지!" />
+		<string id="NEM_ZKjafC4" text="네 어미를 근사한 저녁 식사에 데려가고, 다시는 만나지 않겠다!" />
+		<string id="NEM_d37pqKp" text="신의 불폭풍이 되어 네 머리 위로 쏟아져 주마!" />
+		<string id="NEM_J7mnCAy" text="널 학살해 주마! 엉망진창으로 만들어 주마!" />
+		<string id="NEM_sXoWNGy" text="건드릴 놈을 잘못 골랐구나!" />
+		<string id="NEM_jDncjMW" text="날 자극하지 마라, 안 그러면 믿기 힘든 전쟁을 보여 주마. 그만둬라. 그만두라고!" />
+		<string id="NEM_xgATYvK" text="조용히 피를 흘리게 해 주지. 여기 버려두고 말이야. 알아들었느냐?" />
+		<string id="NEM_LEncB6J" text="그 영주 나리 엉덩이를 바닥에 처박아 주마!" />
+		<string id="NEM_UL3q9Go" text="셋 셀 동안 그 멍청한 웃음을 얼굴에서 지워라!" />
+		<string id="NEM_UJDzOct" text="감당 못 할 만큼 퍼부어 주마!" />
+		<string id="NEM_QiLSLz4" text="네 영혼을 갈기갈기 찢어 주마!" />
+		<string id="NEM_XLTZOQ7" text="사타구니부터 목구멍까지 갈라 주마!" />
+		<string id="NEM_o0FsqIm" text="네 피로 별들을 적셔 주마!" />
+		<string id="NEM_JSk7rmE" text="잃는다는 게 뭔지 알게 될 거다!" />
+		<string id="NEM_HtGWK9X" text="두꺼비가 벼락 맞으면 어떻게 되는지 알고 싶으냐?!" />
+		<string id="NEM_LziUE4j" text="네 눈에 흙이 들어가게 해 주마!" />
+		<string id="NEM_wjJb5VL" text="내가 흔들 거라곤 울부짖는 네 어미 앞에서 막대기에 꽂은 네 머리뿐이다!" />
+		<string id="NEM_m3demRN" text="부러진 손가락으로 이빨 주워 본 적 있느냐?" />
+		<string id="NEM_7wAeV2M" text="넌 아직 고통이 뭔지 모른다! 곧 알게 될 거다!" />
+		<string id="NEM_KCVBbJn" text="널 잡으러 간다!" />
+		<string id="NEM_1hPgvl8" text="뒤통수에 눈이라도 달아 두는 게 좋을 거다, 이 쓰레기 같은 놈아!" />
+		<string id="NEM_XmxxyD1" text="구더기가 네 엉덩이 속을 기어 다닐 때까지 잠도 안 자겠다!" />
+		<string id="NEM_OkAENHv" text="네 눈꺼풀을 반으로 갈라 주마, 얼굴을 찌를 때 눈도 못 깜박이게!" />
+		<string id="NEM_4e1JBV8" text="널 살릴 유일한 방법은 내가 널 못 찾는 건데... 이미 찾았다!" />
+		<string id="NEM_lQWrCs1" text="네 엉덩이를 벽에 못 박아 주마!" />
+		<string id="NEM_9BNZviu" text="네 얼굴에 구멍을 뚫어 놓고 들어가서 아기처럼 푹 자겠다!" />
+		<string id="NEM_gHURXNc" text="뭔가 하나 잘라 주마! 장담하는데, 아주 아쉬울 물건일 거다!" />
+		<string id="NEM_xYejyyz" text="너 같은 쓰레기는 아침거리로 먹어 치운다!" />
+		<string id="NEM_tclxB4j" text="기쁘진 않지만, 넌 울면서 죽게 될 거다!" />
+		<string id="NEM_qzgIvDt" text="어릴 때 죽었기를 바랄 만큼 지독하게 태워 주마!" />
+		<string id="NEM_RLvhKO1" text="어서 해 봐라! 내 하루를 즐겁게 해 다오!" />
+		<string id="NEM_xk8A5Uu" text="이 더러운 개자식, 돼지와 창녀 사이에서 난 놈아!" />
+		<string id="NEM_NwPwc6k" text="썩은 치즈보다 더 지독한 냄새가 나는구나!" />
+		<string id="NEM_L67dZ0M" text="비참한 쥐새끼! 내 칼질 한 번에 네 혈통이 지워질 거다!" />
+		<string id="NEM_axLqUce" text="줏대 없는 두꺼비 놈! 내 힘 앞에 엎드려 기든가, 네 늪으로 돌아가라!" />
+		<string id="NEM_6wZCElo" text="매 순간 갈수록 형편없어지더니, 지금은 아예 내일 싸울 솜씨로 싸우는구나!" />
+		<string id="NEM_8kXHXZ0" text="넌 사람으로 치면 참가상이다!" />
+		<string id="NEM_KGP9yn6" text="네가 입은 옷으로 내 엉덩이를 닦아 주마!" />
+		<string id="NEM_8eqPXVS" text="넌 양조장에서 술판 하나 못 벌일 놈이다!" />
+		<string id="NEM_aOn84TA" text="예의를 가르쳐 주마! 이 비천한 똥 덩어리 같은 놈!" />
+		<string id="NEM_u8DVEyG" text="네 어미와 누이와 딸들을 낙타 한 마리와 바꿔 주마!" />
+		<string id="NEM_mfI9lJR" text="넌 도둑에 강도에 살인자다! 법도, 정의도, 도덕도 없지!" />
+		<string id="NEM_kL5PGj6" text="네 얼굴은 눈먼 구두장이의 엄지손가락 같구나!" />
+		<string id="NEM_zRhDQic" text="난 한 번 본 얼굴은 절대 안 잊지만, 이번만은 예외로 해 주마!" />
+		<string id="NEM_3rV4fBA" text="넌 양말에 싸질러졌어야 할 놈이다!" />
+		<string id="NEM_p9jdjSi" text="넌 옴 붙은 개, 벼룩 들끓는 똥개다! 개 같은 너를 개처럼 걷어차 주마!" />
+		<string id="NEM_7PfBlfO" text="신이 네 입에 이빨을 박으면서 멀쩡한 똥구멍 하나를 낭비했구나!" />
+		<string id="NEM_C1fCFuh" text="네 부모는 친구들이 네 얘기를 꺼내면 분명 화제를 돌리겠지!" />
+		<string id="NEM_TW7OrXE" text="넌 과거이자 퇴물, 구시대의 유물이다! 영원히 몰락할 거다!" />
+		<string id="NEM_rXjeqP7" text="넌 악마의 똥구멍보다 더 흉하다!" />
+		<string id="NEM_nPOsRtc" text="지옥에나 가라고 하고 싶지만, 거기서 널 또 보고 싶진 않다!" />
+		<string id="NEM_TIHWw94" text="네 두개골을 두 쪽으로 쪼개고, 네 골을 사방에 흩날려 주마!" />
+		<string id="NEM_oTrS2kt" text="널 조물주 곁으로 보내 주마, 그리고 네가 지옥불에 타는 걸 보며 웃어 주마!" />
+		<string id="NEM_K0DWQdn" text="네 어미에 대해 농담을 하고 싶지만, 소를 모독하는 건 내 신앙에 어긋나서 말이야!" />
+		<string id="NEM_8fW9goU" text="넌 독거미, 기만의 거미줄을 짜는 놈이다! 네 거미줄을 찢어발기고 네 본색을 드러내 주마!" />
+		<string id="NEM_4pFsSxV" text="토끼처럼 달아나고, 아기처럼 울게 될 거다!" />
+		<string id="NEM_iVaMz5K" text="넌 경쟁자, 적수, 원수다! 넌 내 승리의 제물이 될 거다!" />
+		<string id="NEM_EXHUYsu" text="네 개조차 널 싫어하잖아!" />
+		<string id="NEM_aZD6WmD" text="송로버섯 냄새 맡고 다닐 때 젖통이 땅에 질질 끌리냐?" />
+		<string id="NEM_mSfpnEl" text="네 장례식엔 조문객이 몇 안 올 거다!" />
+		<string id="NEM_zwxCclX" text="넌 스스로 쓸모 있다는 망상에 빠져 있구나!" />
+		<string id="NEM_yHR5iin" text="넌 느린 게 아니다. 그냥 남들만큼 빠르지 않을 뿐이지!" />
+		<string id="NEM_omTeFsn" text="네가 아직 자결하지 않았다니 믿기지 않는구나!" />
+		<string id="NEM_0CdAWxX" text="네 어미는 어찌나 게으르고 납작한지, 그 여자보다 일 안 하는 건 그 여자 가슴가리개뿐이다!" />
+		<string id="NEM_3D6MXL6" text="네 능력은 부러진 화살만큼 쓸모없구나!" />
+		<string id="NEM_8xCcaYz" text="널 보지라고 부르고 싶지만, 넌 그만한 깊이도 온기도 없구나!" />
+		<string id="NEM_CtTlkx5" text="내가 완벽하진 않아도, 적어도 너는 아니지!" />
+		<string id="NEM_RkQvhb5" text="넌 쓸모없는 구멍 덩어리다!" />
+		<string id="NEM_uBR0dtp" text="고블린처럼 생겼고, 민달팽이처럼 역겹구나!" />
+		<string id="NEM_kSxa2T0" text="네 지능은 쇠똥구리 머리만큼이나 모자라구나!" />
+		<string id="NEM_icSYgpO" text="네 가죽으로 만든 북을 두드리며 네 무덤 위에서 춤춰 주마!" />
+		<string id="NEM_NL9jLFE" text="넌 사막의 등대 같구나, 밝긴 한데 쓸모가 없어!" />
+		<string id="NEM_SByXKZH" text="넌 명예도, 용기도, 실력도 없다!" />
+		<string id="NEM_gBKwLc7" text="네가 죽든 말든 내 신발 밑 먼지만큼도 관심 없다!" />
+		<string id="NEM_yX3iWQs" text="멍청한 건 죄가 아니지! 가도 좋다!" />
+		<string id="NEM_RxV7fwP" text="넌 신혼 첫날밤에 손으로 때우는 것만큼이나 근사하구나!" />
+		<string id="NEM_B31DnsB" text="번쩍이는 갑옷 입은 돼지 놈! 네 헛된 저항이 부끄러워 조상들이 울고 있다!" />
+		<string id="NEM_mv1DLZt" text="넌 뒤꿈치에 설명서가 적혀 있어도 장화에서 오줌 하나 못 따라 낼 놈이다!" />
+		<string id="NEM_B0MUOM3" text="네 성격은 트롤 악취만큼이나 역겹구나!" />
+		<string id="NEM_Dx3tye3" text="얼마나 형편없는지 바닥에 돌을 던져도 빗나가겠구나!" />
+		<string id="NEM_Q2WFCwy" text="네 부모가 널 숲에 버리지 않은 건 곰이 똥은 안 먹기 때문이지!" />
+		<string id="NEM_oC69wym" text="보기만큼 멍청하진 않은가 보구나. 하긴 어떻게 그럴 수 있겠느냐?!" />
+		<string id="NEM_L3J4l3B" text="넌 사냥감, 과녁, 희생양이다! 스스로 파멸을 불렀구나!" />
+		<string id="NEM_eKgjWxp" text="미지근한 오줌 한 양동이를 들고 지나가다 네가 불타는 걸 봐도, 난 그냥 지나칠 거다!" />
+		<string id="NEM_cOwj7vt" text="넌 이단자, 신성모독자, 죄인이다! 믿음도, 소망도, 사랑도 없지!" />
+		<string id="NEM_pjtkKCT" text="네 속에 든 똥의 양을 보면 거름 구덩이도 질투하겠구나!" />
+		<string id="NEM_S5GpMqD" text="이 산골 촌구석에서 사촌이랑 붙어먹는 얼간이 놈아!" />
+		<string id="NEM_azezqUn" text="누가 포크로 산불을 끄려 한 것처럼 생긴 얼굴이구나!" />
+		<string id="NEM_B3iE661" text="한심한 천치! 네 존재 자체가 전투의 고귀함을 더럽힌다!" />
+		<string id="NEM_TDn1Fpx" text="내 앞에 고개 숙여라, 그럼 네 하찮은 이름이 잊히는 것만은 면할지도 모르지!" />
+		<string id="NEM_ahbLeEG" text="네 목소리를 듣느니 밴시의 울부짖음을 듣겠다!" />
+		<string id="NEM_U49jPya" text="밑 닦을 때 신음할 것처럼 생겼구나!" />
+		<string id="NEM_ISHyofV" text="네 전술은 달팽이 걸음만큼이나 뻔하구나!" />
+		<string id="NEM_XkFqN0a" text="내가 옆으로 올라타면 네 어미가 오소리 소리를 내더군!" />
+		<string id="NEM_hOhGApC" text="따귀를 갈기고 싶지만, 똥은 튀거든!" />
+		<string id="NEM_bH7l3GP" text="네 꿈은 깨진 거울처럼 산산조각 났구나!" />
+		<string id="NEM_tGN9dJ0" text="다음 연회 때 널 발받침으로 써 주마!" />
+		<string id="NEM_ZBcwUhx" text="네 머리에 생각이 하나라도 들면 외로워서 죽겠구나!" />
+		<string id="NEM_1dGlmjR" text="네 무덤에 버섯을 키우고 네 재로 거름을 주마!" />
+		<string id="NEM_Q9YMqx8" text="네가 누구랑 잘 수 있는 유일한 방법은 닭 똥구멍으로 기어 들어가는 거다!" />
+		<string id="NEM_opBTKON" text="네 어미는 어찌나 뚱뚱한지 침대 양쪽으로 다 떨어진다!" />
+		<string id="NEM_7tdJFqn" text="널 모르는 사람들이 부럽구나!" />
+		<string id="NEM_KoxZtem" text="네 이빨은 썩은 달걀처럼 누렇구나!" />
+		<string id="NEM_lkipybn" text="네 어미를 찾아가서 자랑할 만한 자식 하나 낳게 해 주마!" />
+		<string id="NEM_iLxxADf" text="넌 황소 젖꼭지만큼이나 쓸모없다!" />
+		<string id="NEM_W6Y8AGJ" text="무덤 파는 일꾼 삽에서 방금 굴러떨어진 몰골이구나!" />
+		<string id="NEM_rtvU39r" text="걱정 마라, 어린 시절은 처음 30년이 원래 제일 힘든 법이다!" />
+		<string id="NEM_1N2X5yU" text="난 취했어도 내일이면 깨겠지. 하지만 넌 언제까지나 못생겼을 거다!" />
+		<string id="NEM_PDTRpzN" text="네 아비가 화분에다 딸딸이를 쳤나 보구나, 이리 활짝 핀 천치를 키워 냈으니!" />
+		<string id="NEM_FpsktnV" text="넌 인간쓰레기, 오물, 찌꺼기다!" />
+		<string id="NEM_F81teOC" text="뺨 좀 때려 달라고 울부짖는 얼굴이구나!" />
+		<string id="NEM_aC8mDX0" text="너만큼 못생긴 개가 있다면, 엉덩이 털을 밀고 뒤로 걷게 하겠다!" />
+		<string id="NEM_T51MDjP" text="넌 어떻게 더 자주 안 넘어지느냐?" />
+		<string id="NEM_bN90sxN" text="얼마나 못생겼으면 부모가 널 가둬 놓고 키웠겠느냐!" />
+		<string id="NEM_ZHf79Vu" text="내가 너 같은 얼굴이었다면 엉덩이한테 말하는 법을 가르쳤겠다!" />
+		<string id="NEM_0KAQWOH" text="겁쟁이! 네 항복의 빛깔로 땅을 칠해 주마! 그늘 속으로 기어 돌아가라!" />
+		<string id="NEM_sA2bMUe" text="죽기도 전에 썩어 가는 몰골이구나!" />
+		<string id="NEM_F880BsO" text="네 매력은 젖은 양말 수준이구나!" />
+		<string id="NEM_DlsghbA" text="네 어미는 어찌나 굼뜬지 농담 하나 만드는 데 9개월이 걸렸다!" />
+		<string id="NEM_jLcTCl9" text="못생겼다는 건 아니다만, 앞으로는 뒤로 걸어 다니는 게 좋겠구나!" />
+		<string id="NEM_BYhNRbe" text="마녀처럼 불타고, 악마처럼 고통받을 거다!" />
+		<string id="NEM_hjoVHtb" text="누구나 쉬워 보이게 할 수 있지! 넌 그걸 어려워 보이게 하는구나!" />
+		<string id="NEM_vrU0A93" text="신의 눈에는 못생기고 멍청한 자가 없다지! 그리고 난 신이 아니다!" />
+		<string id="NEM_0fOmBd5" text="넌 굶주린 벼룩, 피나 빠는 놈이다! 가려운 데 긁듯 널 긁어 떼어 주마!" />
+		<string id="NEM_3iJbBVV" text="그게 네 얼굴이냐, 아니면 목이 토해 낸 거냐?" />
+		<string id="NEM_H5Vz4ms" text="네 얼굴은 내 불알 같구나... 길바닥에 쓸린!" />
+		<string id="NEM_d70Qxtf" text="넌 역겨운 빈대, 밤의 벌레다! 연기로 몰아내서 바싹 태워 주마!" />
+		<string id="NEM_sQF1kr5" text="네 희망은 하늘을 나는 돼지의 꿈만큼이나 터무니없구나!" />
+		<string id="NEM_myMmD8F" text="네 콧대를 꺾어 놓고, 자비를 구걸하게 만들어 주마!" />
+		<string id="NEM_YwtdCZy" text="네 어미는 숲에서 곰들 거시기나 빤다!" />
+		<string id="NEM_k9XfJKA" text="참 어울리는구나! 넌 소처럼 싸우니까!" />
+	</strings>
+</base>

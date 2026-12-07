@@ -1,0 +1,14 @@
+<Brushes>
+    <!-- Hero highlight name labels (same values as All Heroes Are Visible In Battle's AHAVIB.HeroNameLabel.Text). -->
+    <Brush Name="Nemesis.HeroNameLabel.Text" Font="Galahad" FontSize="24" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+        <Styles>
+            <Style Name="Default" FontColor="#FFFFFFFF" TextOutlineColor="#000000FF" TextOutlineAmount="0.35" />
+        </Styles>
+    </Brush>
+    <!-- Speaking lord's name above his head. Font size, colour and alpha are bound per frame in NemesisMissionHUD. -->
+    <Brush Name="Nemesis.SpeakerName.Text" Font="Galahad" FontSize="20" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+        <Styles>
+            <Style Name="Default" FontColor="#FFFFFFFF" TextOutlineColor="#000000FF" TextOutlineAmount="0.35" />
+        </Styles>
+    </Brush>
+</Brushes>

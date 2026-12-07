@@ -1,0 +1,115 @@
+[center][size=4]Tired of [color=#93c47d]silent, faceless lords[/color] in the heat of battle? In Nemesis, lords [color=#93c47d]unleash their tongues[/color] and shower you with [color=#93c47d]taunts and insults[/color] mid-battle.[/size]
+[size=3]Prepare for a battlefield where swords clash and witty remarks fly. It's time to bring some banter to Bannerlord![/size]
+
+[color=#93c47d][size=3]Supported game versions: 1.5.7, 1.4.8, 1.4.7.[/size][/color]
+
+[youtube]EgdldbOZtWk[/youtube]
+[i][color=#6d9eeb]v1.5 Update[/color][/i]
+
+[i][color=#6d9eeb]Short [/color][url=https://youtu.be/PJyBzWk3YQE?t=336]Youtube demo[/url][color=#6d9eeb] of v1.0.0 by Jackie Fish[/color][/i]
+
+[img]https://imgur.com/EkSGCF1.png[/img]
+
+[img]https://imgur.com/0HarfAX.png[/img]
+
+[img]https://imgur.com/s8VBIu8.png[/img]
+[i][color=#6d9eeb](Original mod by [url=https://next.nexusmods.com/profile/LitauenLitauen]Litauen[/url]. Now maintained by [url=https://www.nexusmods.com/profile/TadasTheLithuanian]TadasTheLithuanian[/url])[/color][/i][/center]
+
+[color=#ffff00][size=4]What's new in v1.5.7.0 (since v1.6.1)[/size][/color]
+[color=#ffd966]Renamed from LT_Nemesis to Nemesis - delete the old Modules\LT_Nemesis folder before installing.[/color]
+[color=#93c47d]One download for game versions 1.5.7, 1.4.8 and 1.4.7.[/color]
+[color=#ffd966]Settings for every feature, with or without Mod Configuration Menu.[/color]
+[color=#93c47d]New hero highlight with role colours and names, the same as in All Heroes Are Visible In Battle.[/color]
+[color=#ffd966]Lords who join a battle later, and lords in battles without a deployment phase, now taunt you too.[/color]
+[color=#93c47d]More fixes - see the Changelog tab.[/color]
+
+[color=#ffff00][size=4]Features[/size][/color]
+[color=#ffd966]Enemy lords taunt and insult you in battle - only when you are close and they can see you.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#93c47d]Lords react to your actions: when you are hit, when you block an attack, when your horse is hit, when you hit a lord, when he blocks your attack and when you hit his horse.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#ffd966]Lords react to your actions in tournaments too, half as often.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#93c47d]An icon and the name above the speaking lord's head help you find him in the battle.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#ffd966]Their colour shows your relation with that lord - not with his clan.[/color]
+[color=#93c47d]The lord's face and his words are shown when he taunts you.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#ffd966]50 distinct voices, made by changing the pitch of 10 original professional voices.[/color]
+[color=#93c47d]1800+ voice lines, 1400+ unique.[/color]
+[color=#ffd966]Each lord keeps the same voice in every game session.[/color]
+[color=#93c47d]Unique voices for Vlandians (French accent), Battanian men (Scottish accent) and Sturgian women (Ukrainian accent).[/color]
+[color=#ffd966]Each lord has his own relation with you, not his clan leader's (True Noble Opinion, see below).[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#93c47d]Let a captured lord go in conversation and his relation with you rises by 5 more.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#ffd966]Hold [/color][color=#f1c232]Left Alt[/color][color=#ffd966] to outline heroes and see their names: companions and clan members in [/color][color=#00d91a]Green[/color][color=#ffd966], friendly lords in [/color][color=#ffff00]Yellow[/color][color=#ffd966], enemy lords in [/color][color=#ff0000]Red[/color][color=#ffd966], formation captains in [/color][color=#3366ff]Blue[/color][color=#ffd966], the army general in [/color][color=#00ffff]Cyan[/color][color=#ffd966].[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#93c47d]Works with or without Mod Configuration Menu.[/color]
+[color=#ffd966]Translations for 12 languages.[/color]
+
+[center][color=#6fa8dc][size=4]Additional languages included (using copilot ai translation)[/size][/color]
+Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe
+Want to translate or fix a translation? [color=#93c47d]You have the permission[/color]. Send it to me or open a pull request on [url=https://github.com/tadastalalas/Nemesis]GitHub[/url]. [color=#e06666]Do not release translations as a separate mod.[/color][/center]
+
+[color=#ffff00][size=4]True Noble Opinion[/size][/color]
+Nemesis needs each lord to have his own opinion of you. The vanilla game simplifies relations so that only the clan leader's opinion matters. No more! The legendary mod [url=https://web.archive.org/web/20230404150448/https://www.nexusmods.com/mountandblade2bannerlord/mods/2071#]True Noble Opinion[/url] is re-implemented in this mod, so each lord hates or loves you of his own accord.
+Description from the True Noble Opinion mod:
+[i]Have you ever noticed how everyone in a clan seems to have the same opinion? Ever had a noble that likes you join only for his relation to reset to zero? Apparently TW decided the only opinion that matters is the clan leader (even in a character encyclopedia). This mod fixes this by giving every noble their own "real" relation.
+What this mod does is quite simple, it separates the relation of a clan member from the clan leader.
+The encyclopedia in native lies, when you check how much a character likes you, it will show how much the clan leader likes you (except for neutral, player and no clan), which is why the entire clan seems to have the same opinion, then magically they have no opinion if they join you or if the clan leader changes.
+This mod fixes this by separating the relations (both visually and in practice). No more fake relations across the board, different leaders and heroes will have their own opinions of you, with all that comes with that (interactions, dialogue, probability of defection, ...)[/i]
+[color=#a4c2f4]Credits to the mod creator: [/color][color=#ffff00][url=https://www.nexusmods.com/mountandblade2bannerlord/users/56619472]HumanLikeCreature[/url][/color]
+
+[color=#ffff00][size=4]Settings[/size][/color]
+[color=#6fa8dc]Lord taunts[/color]
+[color=#ffd966]Lord Taunts[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]Hit Reactions[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]Tournament Reactions[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]Speaker Name[/color] - default [color=#6aa84f]on[/color] (the icon and name above the speaking lord's head)
+[color=#ffd966]Speaker Portrait And Text[/color] - default [color=#6aa84f]on[/color] (his face and words on the left side of the screen)
+[color=#6fa8dc]Relations[/color]
+[color=#ffd966]True Noble Opinion[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]Prisoner Release Bonus[/color] - default [color=#6aa84f]on[/color]
+[color=#6fa8dc]Hero highlight[/color]
+[color=#ffd966]Hero Highlight[/color] - default [color=#6aa84f]on[/color] (ignored while All Heroes Are Visible In Battle is enabled)
+[color=#ffd966]Highlight Mode[/color] - Hold / Toggle, default [color=#93c47d]Hold[/color]
+[color=#ffd966]Keyboard Key[/color] - default [color=#93c47d]Left Alt[/color] (Alt, Ctrl, Shift, Tab, Caps Lock, Tilde, Space, letters, mouse buttons, F1 to F12, or None)
+[color=#ffd966]Controller Button[/color] - default [color=#93c47d]None[/color] (bumpers, triggers, stick clicks, View, Menu, D-Pad, face buttons)
+[color=#ffd966]Highlight Distance[/color] - 10 to 200 m, default [color=#93c47d]30[/color] (from the camera)
+[color=#ffd966]Show Names[/color] - default [color=#6aa84f]on[/color]
+[color=#6fa8dc]Technical settings[/color]
+[color=#ffd966]Logging for debugging[/color] - default [color=#e06666]off[/color]
+
+[color=#6fa8dc]With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
+[color=#6fa8dc]Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]Nemesis[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign is started or loaded. If it is deleted or broken, the mod creates a new one with the default values.
+
+[color=#ffff00][size=4]Game versions[/size][/color]
+[color=#93c47d]1.5.7[/color], [color=#93c47d]1.4.8[/color], [color=#93c47d]1.4.7[/color] in the same download. The mod picks the right files for your game by itself.
+
+[color=#ffff00][size=4]Compatibility[/size][/color]
+Can be added/removed [color=#93c47d]anytime[/color].
+Does [color=#93c47d]not add data[/color] to save game files.
+Two small Harmony patches (the True Noble Opinion relation lookup and the "let go" prisoner dialogue); everything else uses mission events.
+Works with [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/9587]All Heroes Are Visible In Battle[/url] - its highlight is used and a speaking lord's name is shown only once (from its version 1.5.7.1).
+Works with [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/4633]Immersive Battlefields[/url] - its formation captains are outlined in [color=#3366ff]Blue[/color].
+
+[color=#ffff00][size=4]Requirements[/size][/color]
+[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] - [color=#e06666]required[/color].
+[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] - [color=#6aa84f]optional[/color], for changing the settings in game.
+
+[color=#ffff00][size=4]Installation[/size][/color]
+Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it. The old folder was [color=#ffd966]Modules[/color]\[color=#f1c232]LT_Nemesis[/color].
+Advisable to use [color=#ffd966]7zip[/color] to extract archive.
+Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
+Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] (if you use it) must be above it.
+
+[color=#ffff00][size=4]Found a problem?[/size][/color]
+Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
+Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]Nemesis[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
+
+[color=#a4c2f4]From the original author, [/color][color=#ffff00][url=https://next.nexusmods.com/profile/LitauenLitauen]Litauen[/url][/color][color=#a4c2f4]:[/color]
+[url=https://discord.gg/JtkSudzAjw][img]https://i.imgur.com/pFFKDyz.png[/img][/url]
+
+[color=#a4c2f4]General Credits:[/color]
+[url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url] who made extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
+[url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
+Mount & Blade Modding community [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
+
+[color=#a4c2f4]Source On GitHub: [/color][url=https://github.com/tadastalalas/Nemesis]https://github.com/tadastalalas/Nemesis[/url]
+[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous: [/color][url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
+[color=#a4c2f4]Comprehensive Bannerlord Modding Guide: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
+[color=#a4c2f4]Other Mods: [/color][url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
+[color=#a4c2f4]Support Me On: [/color][url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url][color=#a4c2f4] or [/color][url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]

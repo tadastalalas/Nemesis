@@ -1,0 +1,43 @@
+<Window>
+  <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+    <Children>
+
+      <!-- Icon + name above the speaking lord's head -->
+      <ListPanel IsVisible="@IsVisible" WidthSizePolicy="Fixed" SuggestedWidth="250" HeightSizePolicy="Fixed" SuggestedHeight="25" LayoutImp.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Left" VerticalAlignment="Top"
+          ScaledPositionXOffset="@ScreenPositionX" ScaledPositionYOffset="@ScreenPositionY" >
+        <Children>
+          <Widget VerticalAlignment="Center" HorizontalAlignment="Right" ScaledPositionYOffset="-2" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@Width" SuggestedHeight="@Height" Sprite="General\Mission\noble" Color="@Color" AlphaFactor="@AlphaFactor"  />
+          <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" VerticalAlignment="Center" Brush="Nemesis.SpeakerName.Text" Brush.TextHorizontalAlignment="Left" Brush.FontSize="@FontSize" Text="@HeroName" Brush.FontColor="@Color" Brush.GlobalAlphaFactor="@AlphaFactor" />
+        </Children>
+      </ListPanel>
+
+      <!-- Lord's portrait + name + shouted words on the left side -->
+      <ListPanel IsVisible="@IsVisibleImage" WidthSizePolicy="Fixed" SuggestedWidth="350" HeightSizePolicy="Fixed" SuggestedHeight="250" LayoutImp.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Left" VerticalAlignment="Top" >
+        <Children>
+
+          <!-- portrait with name -->
+          <Widget MarginLeft="10" MarginTop="200" DoNotPassEventsToChildren="false" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="100" SuggestedHeight="122"
+              HorizontalAlignment="Left" UpdateChildrenStates="true" GamepadNavigationIndex="0" IsEnabled="true" >
+            <Children>
+
+              <!-- portrait -->
+              <ImageIdentifierWidget DataSource="{ImageIdentifier}" WidthSizePolicy="Fixed" HorizontalAlignment="Center" VerticalAlignment="Bottom"
+                  HeightSizePolicy="Fixed" SuggestedWidth="65" SuggestedHeight="50" PositionXOffset="0" PositionYOffset="-14"
+                  AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+
+              <!-- name -->
+              <RichTextWidget HeightSizePolicy="StretchToParent" WidthSizePolicy="StretchToParent" Text="@HeroName" Brush="ChatLog.HideShowText" Brush.FontSize="14" Brush.FontColor="@Color" Brush.TextVerticalAlignment="Top" PositionYOffset="115"/>
+
+            </Children>
+          </Widget>
+
+          <!-- shouted words -->
+          <RichTextWidget HeightSizePolicy="StretchToParent" WidthSizePolicy="StretchToParent" Text="@VoiceLineText" Brush="ChatLog.HideShowText" Brush.FontSize="16" Brush.FontColor="@Color"
+              Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" PositionYOffset="170"/>
+
+        </Children>
+      </ListPanel>
+
+    </Children>
+  </Widget>
+</Window>

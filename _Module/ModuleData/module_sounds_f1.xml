@@ -1,0 +1,1118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="module_sound">
+  <module_sounds>
+
+	<!-- Female 1 -->
+
+	<module_sound name="f1_general_1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/1.ogg" />
+	<module_sound name="f1_general_2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/2.ogg" />	
+	<module_sound name="f1_general_3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/3.ogg" />
+	<module_sound name="f1_general_4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/4.ogg" />	
+	<module_sound name="f1_general_5" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/5.ogg" />
+	<module_sound name="f1_general_6" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/6.ogg" />	
+	<module_sound name="f1_general_7" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/7.ogg" />
+	<module_sound name="f1_general_8" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/8.ogg" />	
+	<module_sound name="f1_general_9" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/9.ogg" />
+	<module_sound name="f1_general_10" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/10.ogg" />	
+
+	<module_sound name="f1_general_11" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/11.ogg" />
+	<module_sound name="f1_general_12" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/12.ogg" />	
+	<module_sound name="f1_general_13" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/13.ogg" />
+	<module_sound name="f1_general_14" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/14.ogg" />	
+	<module_sound name="f1_general_15" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/15.ogg" />
+	<module_sound name="f1_general_16" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/16.ogg" />	
+	<module_sound name="f1_general_17" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/17.ogg" />
+	<module_sound name="f1_general_18" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/18.ogg" />	
+	<module_sound name="f1_general_19" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/19.ogg" />
+	<module_sound name="f1_general_20" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/20.ogg" />	
+
+	<module_sound name="f1_general_21" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/21.ogg" />
+	<module_sound name="f1_general_22" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/22.ogg" />	
+	<module_sound name="f1_general_23" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/23.ogg" />
+	<module_sound name="f1_general_24" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/24.ogg" />	
+	<module_sound name="f1_general_25" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/25.ogg" />
+	<module_sound name="f1_general_26" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/26.ogg" />	
+	<module_sound name="f1_general_27" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/27.ogg" />
+	<module_sound name="f1_general_28" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/28.ogg" />	
+	<module_sound name="f1_general_29" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/29.ogg" />
+	<module_sound name="f1_general_30" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/30.ogg" />	
+
+	<module_sound name="f1_general_31" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/31.ogg" />
+	<module_sound name="f1_general_32" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/32.ogg" />	
+	<module_sound name="f1_general_33" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/33.ogg" />
+	<module_sound name="f1_general_34" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/34.ogg" />	
+	<module_sound name="f1_general_35" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/35.ogg" />
+	<module_sound name="f1_general_36" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/36.ogg" />	
+	<module_sound name="f1_general_37" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/37.ogg" />
+	<module_sound name="f1_general_38" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/38.ogg" />	
+	<module_sound name="f1_general_39" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/39.ogg" />
+	<module_sound name="f1_general_40" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/40.ogg" />	
+
+	<module_sound name="f1_general_41" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/41.ogg" />
+	<module_sound name="f1_general_42" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/42.ogg" />	
+	<module_sound name="f1_general_43" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/43.ogg" />
+	<module_sound name="f1_general_44" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/44.ogg" />	
+	<module_sound name="f1_general_45" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/45.ogg" />
+	<module_sound name="f1_general_46" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/46.ogg" />	
+	<module_sound name="f1_general_47" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/47.ogg" />
+	<module_sound name="f1_general_48" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/48.ogg" />	
+	<module_sound name="f1_general_49" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/49.ogg" />
+	<module_sound name="f1_general_50" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/50.ogg" />
+
+	<module_sound name="f1_general_51" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/51.ogg" />
+	<module_sound name="f1_general_52" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/52.ogg" />	
+	<module_sound name="f1_general_53" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/53.ogg" />
+	<module_sound name="f1_general_54" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/54.ogg" />	
+	<module_sound name="f1_general_55" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/55.ogg" />
+	<module_sound name="f1_general_56" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/56.ogg" />	
+	<module_sound name="f1_general_57" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/57.ogg" />
+	<module_sound name="f1_general_58" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/58.ogg" />	
+	<module_sound name="f1_general_59" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/59.ogg" />
+	<module_sound name="f1_general_60" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/60.ogg" />	
+
+	<module_sound name="f1_general_61" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/61.ogg" />
+	<module_sound name="f1_general_62" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/62.ogg" />	
+	<module_sound name="f1_general_63" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/63.ogg" />
+	<module_sound name="f1_general_64" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/64.ogg" />	
+	<module_sound name="f1_general_65" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/65.ogg" />
+	<module_sound name="f1_general_66" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/66.ogg" />	
+	<module_sound name="f1_general_67" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/67.ogg" />
+	<module_sound name="f1_general_68" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/68.ogg" />	
+	<module_sound name="f1_general_69" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/69.ogg" />
+	<module_sound name="f1_general_70" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/70.ogg" />
+
+	<module_sound name="f1_general_71" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/71.ogg" />
+	<module_sound name="f1_general_72" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/72.ogg" />	
+	<module_sound name="f1_general_73" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/73.ogg" />
+	<module_sound name="f1_general_74" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/74.ogg" />	
+	<module_sound name="f1_general_75" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/75.ogg" />
+	<module_sound name="f1_general_76" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/76.ogg" />	
+	<module_sound name="f1_general_77" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/77.ogg" />
+	<module_sound name="f1_general_78" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/78.ogg" />	
+	<module_sound name="f1_general_79" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/79.ogg" />
+	<module_sound name="f1_general_80" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/80.ogg" />
+
+	<module_sound name="f1_general_81" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/81.ogg" />
+	<module_sound name="f1_general_82" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/82.ogg" />	
+	<module_sound name="f1_general_83" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/83.ogg" />
+	<module_sound name="f1_general_84" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/84.ogg" />	
+	<module_sound name="f1_general_85" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/85.ogg" />
+	<module_sound name="f1_general_86" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/86.ogg" />	
+	<module_sound name="f1_general_87" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/87.ogg" />
+	<module_sound name="f1_general_88" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/88.ogg" />	
+	<module_sound name="f1_general_89" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/89.ogg" />
+	<module_sound name="f1_general_90" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/90.ogg" />
+
+	<module_sound name="f1_general_91" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/91.ogg" />
+	<module_sound name="f1_general_92" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/92.ogg" />	
+	<module_sound name="f1_general_93" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/93.ogg" />
+	<module_sound name="f1_general_94" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/94.ogg" />	
+	<module_sound name="f1_general_95" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/95.ogg" />
+	<module_sound name="f1_general_96" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/96.ogg" />	
+	<module_sound name="f1_general_97" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/97.ogg" />
+	<module_sound name="f1_general_98" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/98.ogg" />	
+	<module_sound name="f1_general_99" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/99.ogg" />
+	<module_sound name="f1_general_100" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/100.ogg" />	
+
+
+
+	<module_sound name="f1_general_1-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/1.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_2-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/2.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_3-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/3.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_4-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/4.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_5-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/5.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_6-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/6.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_7-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/7.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_8-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/8.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_9-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/9.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_10-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/10.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+
+	<module_sound name="f1_general_11-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/11.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_12-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/12.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_13-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/13.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_14-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/14.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_15-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/15.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_16-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/16.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_17-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/17.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_18-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/18.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_19-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/19.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_20-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/20.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+
+	<module_sound name="f1_general_21-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/21.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_22-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/22.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_23-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/23.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_24-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/24.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_25-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/25.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_26-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/26.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_27-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/27.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_28-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/28.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_29-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/29.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_30-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/30.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+
+	<module_sound name="f1_general_31-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/31.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_32-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/32.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_33-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/33.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_34-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/34.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_35-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/35.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_36-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/36.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_37-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/37.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_38-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/38.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_39-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/39.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_40-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/40.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+
+	<module_sound name="f1_general_41-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/41.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_42-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/42.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_43-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/43.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_44-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/44.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_45-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/45.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_46-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/46.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_47-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/47.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_48-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/48.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_49-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/49.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_50-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/50.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+
+	<module_sound name="f1_general_51-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/51.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_52-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/52.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_53-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/53.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_54-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/54.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_55-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/55.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_56-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/56.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_57-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/57.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_58-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/58.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_59-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/59.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_60-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/60.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+
+	<module_sound name="f1_general_61-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/61.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_62-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/62.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_63-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/63.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_64-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/64.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_65-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/65.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_66-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/66.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_67-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/67.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_68-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/68.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_69-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/69.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_70-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/70.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+
+	<module_sound name="f1_general_71-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/71.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_72-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/72.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_73-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/73.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_74-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/74.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_75-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/75.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_76-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/76.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_77-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/77.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_78-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/78.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_79-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/79.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_80-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/80.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+
+	<module_sound name="f1_general_81-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/81.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_82-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/82.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_83-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/83.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_84-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/84.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_85-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/85.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_86-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/86.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_87-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/87.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_88-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/88.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_89-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/89.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_90-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/90.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+
+	<module_sound name="f1_general_91-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/91.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_92-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/92.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_93-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/93.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_94-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/94.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_95-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/95.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_96-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/96.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_97-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/97.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_98-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/98.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+	<module_sound name="f1_general_99-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/99.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>
+	<module_sound name="f1_general_100-p1" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/100.ogg" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9"/>	
+
+
+
+
+
+	<module_sound name="f1_general_1-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/1.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_2-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/2.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_3-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/3.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_4-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/4.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_5-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/5.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_6-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/6.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_7-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/7.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_8-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/8.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_9-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/9.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_10-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/10.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+
+	<module_sound name="f1_general_11-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/11.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_12-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/12.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_13-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/13.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_14-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/14.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_15-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/15.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_16-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/16.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_17-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/17.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_18-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/18.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_19-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/19.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_20-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/20.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+
+	<module_sound name="f1_general_21-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/21.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_22-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/22.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_23-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/23.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_24-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/24.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_25-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/25.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_26-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/26.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_27-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/27.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_28-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/28.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_29-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/29.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_30-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/30.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+
+	<module_sound name="f1_general_31-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/31.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_32-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/32.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_33-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/33.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_34-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/34.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_35-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/35.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_36-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/36.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_37-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/37.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_38-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/38.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_39-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/39.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_40-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/40.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+
+	<module_sound name="f1_general_41-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/41.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_42-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/42.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_43-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/43.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_44-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/44.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_45-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/45.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_46-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/46.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_47-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/47.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_48-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/48.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_49-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/49.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_50-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/50.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+
+	<module_sound name="f1_general_51-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/51.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_52-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/52.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_53-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/53.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_54-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/54.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_55-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/55.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_56-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/56.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_57-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/57.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_58-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/58.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_59-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/59.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_60-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/60.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+
+	<module_sound name="f1_general_61-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/61.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_62-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/62.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_63-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/63.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_64-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/64.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_65-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/65.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_66-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/66.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_67-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/67.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_68-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/68.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_69-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/69.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_70-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/70.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+
+	<module_sound name="f1_general_71-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/71.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_72-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/72.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_73-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/73.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_74-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/74.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_75-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/75.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_76-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/76.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_77-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/77.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_78-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/78.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_79-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/79.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_80-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/80.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+
+	<module_sound name="f1_general_81-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/81.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_82-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/82.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_83-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/83.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_84-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/84.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_85-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/85.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_86-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/86.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_87-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/87.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_88-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/88.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_89-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/89.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_90-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/90.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+
+	<module_sound name="f1_general_91-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/91.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_92-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/92.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_93-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/93.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_94-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/94.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_95-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/95.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_96-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/96.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_97-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/97.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_98-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/98.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+	<module_sound name="f1_general_99-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/99.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>
+	<module_sound name="f1_general_100-p2" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/100.ogg" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05"/>	
+  
+  
+  
+  
+  	<module_sound name="f1_general_1-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/1.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_2-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/2.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_3-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/3.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_4-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/4.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_5-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/5.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_6-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/6.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_7-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/7.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_8-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/8.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_9-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/9.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_10-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/10.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+
+	<module_sound name="f1_general_11-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/11.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_12-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/12.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_13-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/13.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_14-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/14.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_15-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/15.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_16-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/16.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_17-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/17.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_18-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/18.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_19-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/19.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_20-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/20.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+
+	<module_sound name="f1_general_21-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/21.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_22-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/22.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_23-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/23.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_24-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/24.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_25-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/25.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_26-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/26.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_27-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/27.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_28-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/28.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_29-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/29.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_30-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/30.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+
+	<module_sound name="f1_general_31-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/31.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_32-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/32.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_33-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/33.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_34-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/34.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_35-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/35.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_36-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/36.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_37-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/37.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_38-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/38.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_39-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/39.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_40-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/40.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+
+	<module_sound name="f1_general_41-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/41.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_42-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/42.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_43-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/43.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_44-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/44.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_45-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/45.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_46-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/46.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_47-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/47.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_48-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/48.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_49-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/49.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_50-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/50.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+
+	<module_sound name="f1_general_51-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/51.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_52-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/52.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_53-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/53.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_54-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/54.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_55-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/55.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_56-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/56.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_57-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/57.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_58-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/58.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_59-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/59.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_60-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/60.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+
+	<module_sound name="f1_general_61-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/61.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_62-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/62.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_63-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/63.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_64-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/64.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_65-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/65.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_66-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/66.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_67-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/67.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_68-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/68.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_69-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/69.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_70-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/70.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+
+	<module_sound name="f1_general_71-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/71.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_72-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/72.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_73-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/73.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_74-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/74.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_75-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/75.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_76-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/76.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_77-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/77.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_78-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/78.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_79-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/79.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_80-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/80.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+
+	<module_sound name="f1_general_81-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/81.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_82-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/82.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_83-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/83.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_84-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/84.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_85-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/85.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_86-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/86.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_87-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/87.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_88-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/88.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_89-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/89.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_90-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/90.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+
+	<module_sound name="f1_general_91-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/91.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_92-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/92.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_93-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/93.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_94-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/94.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_95-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/95.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_96-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/96.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_97-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/97.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_98-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/98.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+	<module_sound name="f1_general_99-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/99.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>
+	<module_sound name="f1_general_100-p3" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/100.ogg" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1"/>	
+  
+  
+  
+  
+  
+    <module_sound name="f1_general_1-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/1.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_2-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/2.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_3-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/3.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_4-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/4.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_5-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/5.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_6-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/6.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_7-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/7.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_8-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/8.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_9-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/9.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_10-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/10.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+
+	<module_sound name="f1_general_11-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/11.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_12-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/12.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_13-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/13.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_14-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/14.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_15-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/15.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_16-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/16.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_17-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/17.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_18-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/18.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_19-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/19.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_20-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/20.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+
+	<module_sound name="f1_general_21-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/21.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_22-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/22.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_23-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/23.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_24-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/24.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_25-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/25.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_26-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/26.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_27-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/27.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_28-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/28.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_29-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/29.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_30-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/30.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+
+	<module_sound name="f1_general_31-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/31.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_32-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/32.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_33-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/33.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_34-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/34.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_35-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/35.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_36-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/36.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_37-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/37.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_38-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/38.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_39-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/39.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_40-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/40.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+
+	<module_sound name="f1_general_41-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/41.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_42-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/42.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_43-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/43.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_44-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/44.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_45-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/45.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_46-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/46.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_47-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/47.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_48-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/48.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_49-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/49.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_50-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/50.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+
+	<module_sound name="f1_general_51-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/51.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_52-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/52.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_53-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/53.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_54-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/54.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_55-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/55.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_56-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/56.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_57-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/57.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_58-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/58.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_59-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/59.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_60-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/60.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+
+	<module_sound name="f1_general_61-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/61.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_62-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/62.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_63-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/63.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_64-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/64.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_65-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/65.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_66-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/66.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_67-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/67.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_68-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/68.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_69-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/69.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_70-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/70.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+
+	<module_sound name="f1_general_71-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/71.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_72-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/72.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_73-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/73.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_74-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/74.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_75-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/75.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_76-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/76.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_77-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/77.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_78-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/78.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_79-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/79.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_80-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/80.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+
+	<module_sound name="f1_general_81-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/81.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_82-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/82.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_83-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/83.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_84-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/84.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_85-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/85.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_86-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/86.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_87-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/87.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_88-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/88.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_89-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/89.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_90-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/90.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+
+	<module_sound name="f1_general_91-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/91.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_92-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/92.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_93-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/93.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_94-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/94.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_95-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/95.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_96-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/96.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_97-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/97.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_98-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/98.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+	<module_sound name="f1_general_99-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/99.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>
+	<module_sound name="f1_general_100-p4" is_2d="true" sound_category="mission_voice_shout" path="Female1/General/100.ogg" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15"/>	
+  
+  
+  
+  
+	<!-- OnHit -->
+
+	<module_sound name="f1_onhit_11" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1" max_pitch_multiplier="1" >
+      <variation path="Female1/OnHit/11-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />
+    </module_sound>
+
+  	<module_sound name="f1_onhit_12" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1" max_pitch_multiplier="1" >
+      <variation path="Female1/OnHit/12-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-10.ogg" weight ="1.0" />
+    </module_sound>
+
+	<module_sound name="f1_onhit_13" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1" max_pitch_multiplier="1" >
+      <variation path="Female1/OnHit/13-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+	<module_sound name="f1_onhit_21" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1" max_pitch_multiplier="1" >
+      <variation path="Female1/OnHit/21-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-10.ogg" weight ="1.0" />
+    </module_sound>
+
+  	<module_sound name="f1_onhit_22" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1" max_pitch_multiplier="1" >
+      <variation path="Female1/OnHit/22-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+	<module_sound name="f1_onhit_23" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1" max_pitch_multiplier="1" >
+      <variation path="Female1/OnHit/23-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-10.ogg" weight ="1.0" />
+    </module_sound>
+
+
+
+
+	<module_sound name="f1_onhit_11-p1" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9" >
+      <variation path="Female1/OnHit/11-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+  	<module_sound name="f1_onhit_12-p1" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9" >
+      <variation path="Female1/OnHit/12-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-10.ogg" weight ="1.0" />
+    </module_sound>
+
+	<module_sound name="f1_onhit_13-p1" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9" >
+      <variation path="Female1/OnHit/13-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+	<module_sound name="f1_onhit_21-p1" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9" >
+      <variation path="Female1/OnHit/21-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-10.ogg" weight ="1.0" />
+    </module_sound>
+
+  	<module_sound name="f1_onhit_22-p1" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9" >
+      <variation path="Female1/OnHit/22-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+	<module_sound name="f1_onhit_23-p1" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="0.9" max_pitch_multiplier="0.9" >
+      <variation path="Female1/OnHit/23-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-10.ogg" weight ="1.0" />
+    </module_sound>
+
+
+
+
+	<module_sound name="f1_onhit_11-p2" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05">
+      <variation path="Female1/OnHit/11-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+  	<module_sound name="f1_onhit_12-p2" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05" >
+      <variation path="Female1/OnHit/12-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-10.ogg" weight ="1.0" />
+    </module_sound>
+
+	<module_sound name="f1_onhit_13-p2" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05" >
+      <variation path="Female1/OnHit/13-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+	<module_sound name="f1_onhit_21-p2" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05" >
+      <variation path="Female1/OnHit/21-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-10.ogg" weight ="1.0" />
+    </module_sound>
+
+  	<module_sound name="f1_onhit_22-p2" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05" >
+      <variation path="Female1/OnHit/22-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+	<module_sound name="f1_onhit_23-p2" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.05" max_pitch_multiplier="1.05" >
+      <variation path="Female1/OnHit/23-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-10.ogg" weight ="1.0" />
+    </module_sound>
+
+
+
+
+	<module_sound name="f1_onhit_11-p3" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1" >
+      <variation path="Female1/OnHit/11-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+  	<module_sound name="f1_onhit_12-p3" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1" >
+      <variation path="Female1/OnHit/12-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-10.ogg" weight ="1.0" />
+    </module_sound>
+
+	<module_sound name="f1_onhit_13-p3" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1" >
+      <variation path="Female1/OnHit/13-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+	<module_sound name="f1_onhit_21-p3" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1" >
+      <variation path="Female1/OnHit/21-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-10.ogg" weight ="1.0" />
+    </module_sound>
+
+  	<module_sound name="f1_onhit_22-p3" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1" >
+      <variation path="Female1/OnHit/22-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+	<module_sound name="f1_onhit_23-p3" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.1" max_pitch_multiplier="1.1" >
+      <variation path="Female1/OnHit/23-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-10.ogg" weight ="1.0" />
+    </module_sound>
+
+
+
+
+	<module_sound name="f1_onhit_11-p4" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15" >
+      <variation path="Female1/OnHit/11-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/11-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+  	<module_sound name="f1_onhit_12-p4" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15" >
+      <variation path="Female1/OnHit/12-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/12-10.ogg" weight ="1.0" />
+    </module_sound>
+
+	<module_sound name="f1_onhit_13-p4" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15" >
+      <variation path="Female1/OnHit/13-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/13-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+	<module_sound name="f1_onhit_21-p4" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15" >
+      <variation path="Female1/OnHit/21-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/21-10.ogg" weight ="1.0" />
+    </module_sound>
+
+  	<module_sound name="f1_onhit_22-p4" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15" >
+      <variation path="Female1/OnHit/22-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/22-10.ogg" weight ="1.0" />
+	  <!-- haha -->
+      <variation path="Female1/Haha/2-1.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-2.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-3.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-4.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-5.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-6.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-7.ogg" weight ="1.0" />
+	  <variation path="Female1/Haha/2-8.ogg" weight ="1.0" />	  
+    </module_sound>
+
+	<module_sound name="f1_onhit_23-p4" is_2d="true" sound_category="mission_voice_shout" min_pitch_multiplier="1.15" max_pitch_multiplier="1.15" >
+      <variation path="Female1/OnHit/23-1.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-2.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-3.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-4.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-5.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-6.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-7.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-8.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-9.ogg" weight ="1.0" />
+	  <variation path="Female1/OnHit/23-10.ogg" weight ="1.0" />
+    </module_sound>
+  
+
+
+
+
+  </module_sounds>
+
+</base>

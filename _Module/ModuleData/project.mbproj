@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="solution">
+  <file id="soln_module_sound_main" name="ModuleData/module_sounds.xml" type="module_sound" />
+  
+  <file id="soln_module_sound_m1" name="ModuleData/module_sounds_m1.xml" type="module_sound" />
+  <file id="soln_module_sound_m2" name="ModuleData/module_sounds_m2.xml" type="module_sound" />
+  <file id="soln_module_sound_m3" name="ModuleData/module_sounds_m3.xml" type="module_sound" />
+  <file id="soln_module_sound_m4" name="ModuleData/module_sounds_m4.xml" type="module_sound" />
+  <file id="soln_module_sound_m5" name="ModuleData/module_sounds_m5.xml" type="module_sound" />
+  
+  <file id="soln_module_sound_f1" name="ModuleData/module_sounds_f1.xml" type="module_sound" />
+  <file id="soln_module_sound_f2" name="ModuleData/module_sounds_f2.xml" type="module_sound" />
+  <file id="soln_module_sound_f3" name="ModuleData/module_sounds_f3.xml" type="module_sound" />
+  <file id="soln_module_sound_f4" name="ModuleData/module_sounds_f4.xml" type="module_sound" />
+  <file id="soln_module_sound_f5" name="ModuleData/module_sounds_f5.xml" type="module_sound" />
+
+</base>

@@ -1,0 +1,1072 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Türkçe" />
+	</tags>
+	<strings>
+		<string id="NEM_16LehwG" text="Nemesis" />
+		<string id="NEM_J85Y0im" text="Lord sataşmaları" />
+		<string id="NEM_nQyLR1I" text="Lord Sataşmaları" />
+		<string id="NEM_t2kaGhc" text="Savaşta düşman lordlar, yakınlarındaysan ve seni görebiliyorlarsa sana sataşır ve hakaret eder. [Varsayılan: etkin]" />
+		<string id="NEM_tfgPEhm" text="Darbe Tepkileri" />
+		<string id="NEM_MpiQkTq" text="Düşman lordlar onlara vurduğunda, saldırılarını engellediğinde ya da atlarını yaraladığında; ayrıca yakınlarında sen ya da atın vurulduğunda veya bir saldırıyı engellediğinde bağırır. [Varsayılan: etkin]" />
+		<string id="NEM_LcwkvVk" text="Turnuva Tepkileri" />
+		<string id="NEM_cUOL9MI" text="Turnuva maçlarında karşılaştığın lordlar da darbelere ve engellemelere tepki verir; savaştakinin yarısı sıklıkta. [Varsayılan: etkin]" />
+		<string id="NEM_ZafpmuF" text="Konuşanın Adı" />
+		<string id="NEM_BOImtZL" text="Konuşan lordun başının üzerinde bir simge ve adını, seninle olan ilişkisinin renginde gösterir. [Varsayılan: etkin]" />
+		<string id="NEM_WC8Tox1" text="Konuşanın Portresi ve Sözleri" />
+		<string id="NEM_bvkm9DB" text="Sataşan lordun portresini, adını ve sözlerini ekranın sol tarafında gösterir. [Varsayılan: etkin]" />
+		<string id="NEM_KOcPkwp" text="İlişkiler" />
+		<string id="NEM_dZ59537" text="Gerçek Soylu Görüşü" />
+		<string id="NEM_Z1c813M" text="Her lordun seninle kendi ilişkisi olur. Bu seçenek kapalıyken oyun, tüm klan için klan liderinin ilişkisini kullanır. [Varsayılan: etkin]" />
+		<string id="NEM_GJ5Alch" text="Esir Serbest Bırakma Bonusu" />
+		<string id="NEM_jgBAE9J" text="Konuşma sırasında serbest bıraktığın esir lordla ilişkin, oyunun kendi bonusuna ek olarak 5 puan daha artar. [Varsayılan: etkin]" />
+		<string id="NEM_N8CIdCJ" text="Kahraman vurgulama" />
+		<string id="NEM_w8Rj1H9" text="Kahraman Vurgulama" />
+		<string id="NEM_IV7t4gE" text="Vurgulama tuşu basılı tutulurken ya da açıkken, savaştaki kahramanların dış hatlarını rollerinin renginde çizer. All Heroes Are Visible In Battle etkinken yok sayılır: onun vurgulaması kullanılır. [Varsayılan: etkin]" />
+		<string id="NEM_paXGfpT" text="Vurgulama Modu" />
+		<string id="NEM_WcisrDZ" text="Basılı Tut: yalnızca tuş basılı tutulurken vurgular. Aç/Kapat: açmak için bir kez bas, kapatmak için tekrar bas. [Varsayılan: Basılı Tut]" />
+		<string id="NEM_eg2lucb" text="Basılı Tut" />
+		<string id="NEM_CeRLoN1" text="Aç/Kapat" />
+		<string id="NEM_hPrEwaj" text="Klavye Tuşu" />
+		<string id="NEM_eCpmUAn" text="Vurgulamayı tetikleyen klavye / fare tuşu. Kumanda tuşuyla aynı anda çalışır. [Varsayılan: Sol Alt]" />
+		<string id="NEM_vmz5oMa" text="Kumanda Tuşu" />
+		<string id="NEM_5rjyHHx" text="Vurgulamayı tetikleyen kumanda tuşu. Yok seçeneği, oyunun kendi savaş tuş atamalarıyla çakışmayı önler. [Varsayılan: Yok]" />
+		<string id="NEM_apiu6Vn" text="Vurgulama Mesafesi" />
+		<string id="NEM_Enu4Cbi" text="Kameraya bundan daha uzak olan kahramanların dış hatları çizilmez. [Varsayılan: 30]" />
+		<string id="NEM_L5RpCky" text="İsimleri Göster" />
+		<string id="NEM_mewAaNf" text="Vurgulanırken kahramanın adını başının üzerinde, dış hatla aynı renkte gösterir. [Varsayılan: etkin]" />
+		<string id="NEM_YvJuS4A" text="Teknik ayarlar" />
+		<string id="NEM_EPgfBuj" text="Hata ayıklama kaydı" />
+		<string id="NEM_cOm2InX" text="Hata ayıklama için kayıt tutar (yalnızca İngilizce). [Varsayılan: devre dışı]" />
+		<string id="NEM_o4ZF9Qh" text="Yok" />
+		<string id="NEM_zOqyyAb" text="Sol Alt" />
+		<string id="NEM_lequXA4" text="Sağ Alt" />
+		<string id="NEM_QdroNOb" text="Sol Ctrl" />
+		<string id="NEM_IEHHt6j" text="Sağ Ctrl" />
+		<string id="NEM_YBuCfbG" text="Sol Shift" />
+		<string id="NEM_cuYhUIO" text="Sağ Shift" />
+		<string id="NEM_3ujeHBv" text="Caps Lock" />
+		<string id="NEM_ei0zJoG" text="Tilda (~)" />
+		<string id="NEM_LJCidZ3" text="Boşluk" />
+		<string id="NEM_cO2KePR" text="Orta Fare Tuşu" />
+		<string id="NEM_mozXjGC" text="Fare Tuşu 4" />
+		<string id="NEM_GAcZlri" text="Fare Tuşu 5" />
+		<string id="NEM_ENPZWte" text="Sol Omuz Tuşu (LB)" />
+		<string id="NEM_KfIp8Sx" text="Sağ Omuz Tuşu (RB)" />
+		<string id="NEM_aHdaJR8" text="Sol Tetik (LT)" />
+		<string id="NEM_9JHJ1EE" text="Sağ Tetik (RT)" />
+		<string id="NEM_oGPdjkW" text="Sol Çubuğa Basma (L3)" />
+		<string id="NEM_QqkV6o2" text="Sağ Çubuğa Basma (R3)" />
+		<string id="NEM_yDPwAuG" text="Görünüm / Geri" />
+		<string id="NEM_l3btXlP" text="Menü / Başlat" />
+		<string id="NEM_Bx4zCGO" text="Yön Tuşu Yukarı" />
+		<string id="NEM_kbQ04B0" text="Yön Tuşu Aşağı" />
+		<string id="NEM_5MZvzqF" text="Yön Tuşu Sol" />
+		<string id="NEM_viwHpzv" text="Yön Tuşu Sağ" />
+		<string id="NEM_Ss0fYJO" text="Üst Tuş (Y)" />
+		<string id="NEM_b1pzTR2" text="Alt Tuş (A)" />
+		<string id="NEM_n9oHHHQ" text="Sol Tuş (X)" />
+		<string id="NEM_Pd00e5H" text="Sağ Tuş (B)" />
+		<string id="NEM_PJm6SW5" text="Ölmeye hazırlan!" />
+		<string id="NEM_dMFxRad" text="Ezilmeye hazırlan!" />
+		<string id="NEM_mgGZnaU" text="Kurban edilmeye hazırlan!" />
+		<string id="NEM_CnogFSU" text="Geri dön de yüzleş benimle!" />
+		<string id="NEM_m6y6G8g" text="Hemen teslim ol da canını kurtar!" />
+		<string id="NEM_d8y2Alf" text="Sen kendine savaşçı mı diyorsun?" />
+		<string id="NEM_OhZMH10" text="Senden iyi dövüşen kundaktaki bebekler gördüm!" />
+		<string id="NEM_sSGuZ1U" text="Çabaların boşuna!" />
+		<string id="NEM_OG8GO2C" text="Elinden gelenin en iyisi bu mu?" />
+		<string id="NEM_ON3Fm6K" text="Zavallı çelimsiz, yenilginin tadına bakmaya hazırlan!" />
+		<string id="NEM_uAksxT0" text="Sen savaş meydanında bir lekesin, kolayca silinirsin!" />
+		<string id="NEM_CBq1ZGJ" text="Gözü bağlı bir çocuk gibi savuruyorsun!" />
+		<string id="NEM_l3vRUc4" text="Yeteneklerin gülünç, tıpkı azmin gibi!" />
+		<string id="NEM_q0D335a" text="Hem umutlarını hem kemiklerini paramparça edeceğim!" />
+		<string id="NEM_QFdFkip" text="Sen sıradan bir baş belasısın, yakında unutulup gideceksin!" />
+		<string id="NEM_1AyaCvq" text="Yenilgin kaçınılmaz, onu onurunla kabul et!" />
+		<string id="NEM_mcDJIXc" text="Seni topuğumun altında bir böcek gibi ezeceğim!" />
+		<string id="NEM_UXJ06rW" text="Sendeleyen bir sarhoşun zarafetiyle dövüşüyorsun!" />
+		<string id="NEM_UmoDoSu" text="Sen bir hayal kırıklığısın, kendi ataların için bile!" />
+		<string id="NEM_g6VQjou" text="Çabaların boşuna, nefes ve çelik israfı!" />
+		<string id="NEM_IcL8y9p" text="Bana meydan okumaya cüret mi ediyorsun? Hızlı ve rezil bir yenilgiye hazırlan, ahmak!" />
+		<string id="NEM_eTvvmwh" text="Görünüşe bakılırsa ninem bile senden sert vurur!" />
+		<string id="NEM_6Ck4cIt" text="Sizin gibi sefillerden daha becerikli çiftlik hayvanlarıyla karşılaştım ben!" />
+		<string id="NEM_pqNWvLi" text="Seni önemsiz bir haşere gibi savaş meydanından sileceğim!" />
+		<string id="NEM_V5botn2" text="Siz zavallı ayak takımı, ganimet odamı güzelce süsleyeceksiniz!" />
+		<string id="NEM_2SUwhK2" text="Acınası dövüş denemelerin soyunun yüz karası!" />
+		<string id="NEM_I09Tpsy" text="Adının unutulmasını sağlayacağım, tıpkı acınası yeteneklerin gibi!" />
+		<string id="NEM_VChSEMw" text="Gözü bağlı, süpürge sallayan bir köylü gibi dövüşüyorsun!" />
+		<string id="NEM_A3jQQ2D" text="Annen savaş meydanındaki beceriksizliğini görse utancından yerin dibine girerdi!" />
+		<string id="NEM_wfj7DCt" text="Beni yenmeye çalışan cılız çabalarını görünce gülsem mi ağlasam mı bilemiyorum!" />
+		<string id="NEM_jrCR9yU" text="Varlığın hiç akılda kalmayacak, tıpkı boş direnişin gibi!" />
+		<string id="NEM_0K5qwxH" text="Köyün delisi bile senden iyi dövüşürdü! Ne büyük hayal kırıklığı!" />
+		<string id="NEM_XAm4Zdw" text="Çizmelerimdeki çamur kadar bile değerin yok, seni sefil it!" />
+		<string id="NEM_VLtrPQI" text="Yeteneklerin öyle kıt ki savaş meydanının yolunu bulabilmen bile mucize!" />
+		<string id="NEM_Sjpv4x8" text="Kırıntı dilenen mızmız bir köpek gibi dövüşüyorsun!" />
+		<string id="NEM_R7nNm4X" text="Paramparça hayallerinle ziyafet çekip sefaletinin tadını çıkaracağım!" />
+		<string id="NEM_a2Tasim" text="Stratejin aklın kadar cılız. Rezil olmaya hazırlan!" />
+		<string id="NEM_2yLEy6K" text="Son darbeyi indirmeden önce sürünüp merhamet dilenmeni zevkle izleyeceğim!" />
+		<string id="NEM_HAa3pyO" text="Soyun burada son buluyor, çünkü varlığının her izini bu diyardan sileceğim!" />
+		<string id="NEM_JoMAaR5" text="Yenilgin nesiller boyu anlatılacak, sonsuz beceriksizliğinin kanıtı olacak!" />
+		<string id="NEM_G88Sr6w" text="Savaş meydanını kanınla boyayacağım, acınası varlığından iz kalmayacak!" />
+		<string id="NEM_V9blb4S" text="Yeteneklerin tereyağı bıçağı kadar keskin. Silahsız kalmaya hazırlan!" />
+		<string id="NEM_9CyvHXV" text="O kadar zayıfsın ki rüzgâr bile seni devirebilir!" />
+		<string id="NEM_gvMdzQ6" text="Adının sonsuza dek başarısızlık ve yenilgiyle anılmasını sağlayacağım!" />
+		<string id="NEM_WnYyaA1" text="Kılıcımı çekme zahmetine bile değmezsin!" />
+		<string id="NEM_nLppsyU" text="İnleyip merhamet dilenmeni zevkle izleyeceğim ama emin ol, sana acımayacağım!" />
+		<string id="NEM_LUufmEu" text="Ataların beceriksizliğini görüp utançtan ağlıyor olmalı!" />
+		<string id="NEM_WxfRdY7" text="Cılız direnme çabaların beni eğlendiriyor. Boş umutlara daha ne kadar tutunacaksın?" />
+		<string id="NEM_A44xHFc" text="Çekeceğin rezilliği hep hatırlatsın diye yüzüne bir gülümseme oyacağım!" />
+		<string id="NEM_dkn6Hlo" text="Savaş naraların, yenik bir ruhun feryadından başka bir şey değil!" />
+		<string id="NEM_yUwf7PH" text="Fatihinin önünde eğil!" />
+		<string id="NEM_3EDoLeK" text="Gerçek gücün karşısında titre!" />
+		<string id="NEM_vxg5ufz" text="Yenilgin kaçınılmaz!" />
+		<string id="NEM_DrNrakG" text="Sonunla yüzleşmeye hazırlan!" />
+		<string id="NEM_lwYbbhX" text="Sana merhamet dilendireceğim!" />
+		<string id="NEM_5i4hwQy" text="Gerçek bir savaşçının gücüne tanık ol!" />
+		<string id="NEM_qLvYgOK" text="Direnmen boşuna!" />
+		<string id="NEM_BRg1wrK" text="Bu savaş senin son savaşın olacak!" />
+		<string id="NEM_cRncmTd" text="Yeteneklerin benimkilerle boy ölçüşemez!" />
+		<string id="NEM_E2W1mEH" text="Cesaretin varsa karşıma çık, korkak!" />
+		<string id="NEM_voAKuNH" text="Kemiklerini savaş meydanına saçacağım!" />
+		<string id="NEM_T8rR3SU" text="Sen kılıcımdaki bir lekeden ibaretsin!" />
+		<string id="NEM_LlzIqwf" text="Önümde diz çök, belki canını bağışlarım!" />
+		<string id="NEM_LDT3QRs" text="Kanadı kırık bir kelebek kadar korkutucusun!" />
+		<string id="NEM_LSzvpE6" text="Seni yakalayacağım ve öldüreceğim!" />
+		<string id="NEM_p4hIIJD" text="Kendini şanslı mı hissediyorsun? Hissetmemelisin!" />
+		<string id="NEM_XSAyuHI" text="İlk sen öleceksin, anladın mı?" />
+		<string id="NEM_C67KMgY" text="Suratına öyle sert vuracağım ki dişlerini sayarsın!" />
+		<string id="NEM_MkXEMaP" text="Gözlerini oyup çorbama atacağım!" />
+		<string id="NEM_db2WVMH" text="Ayağımı o asil kıçında kıracağım!" />
+		<string id="NEM_4qdDc42" text="Kalbini söküp çıkaracağım!" />
+		<string id="NEM_rQ9GxdV" text="Kıçına öyle bir tekme atacağım ki yakanın düğmelerini açman gerekecek!" />
+		<string id="NEM_FOO7u6V" text="Seni kaçak bir köle gibi döveceğim!" />
+		<string id="NEM_mcGQwFR" text="Sana öyle sert vuracağım ki atalarının bile başı dönecek!" />
+		<string id="NEM_ziCP1pK" text="Sana öyle sert vuracağım ki uyandığında kıyafetlerinin modası geçmiş olacak!" />
+		<string id="NEM_9lagQtx" text="O elleri bir daha kıpırdatırsan, öyle bir tokat atarım ki ağzının tadı kaçar!" />
+		<string id="NEM_jb2ld6Y" text="Sessizce gel, yoksa... başın belaya girer!" />
+		<string id="NEM_jz9oeq7" text="Bir gık daha çıkarırsan kravatına tereyağı sürerim!" />
+		<string id="NEM_6ZOiBQe" text="Ensene makas tekmesi geçireceğim!" />
+		<string id="NEM_tBZuNh5" text="Seni kırmalıyım!" />
+		<string id="NEM_YEe1zlg" text="Komiksin, hoşuma gittin. O yüzden seni en son öldüreceğim!" />
+		<string id="NEM_hdKusZV" text="Bana akıllılık taslama! İşini bitiririm!" />
+		<string id="NEM_Xodxd70" text="Suratını taşa çarpıp ezeceğim!" />
+		<string id="NEM_AmBoCyu" text="Nerede yaşadığını biliyorum, nerede uyuduğunu da gördüm!" />
+		<string id="NEM_hOvIEnN" text="Yemin ederim, sana yaptıklarımı görünce annen ağlayacak!" />
+		<string id="NEM_JCteDJr" text="Taşaklarını koparıp kızgın tereyağında haşlayacağım!" />
+		<string id="NEM_R0YWwRA" text="Seni toprağa gömeceğim, söz veriyorum!" />
+		<string id="NEM_C1XE7b3" text="Şimdi defol, yoksa sana ikinci kez sataşırım!" />
+		<string id="NEM_rCyh11a" text="Boğaya bulaşma! Boynuzu yersin!" />
+		<string id="NEM_d59y09o" text="Arkadaşlarım var ve hepsi senden hızlı koşabiliyor!" />
+		<string id="NEM_epb3W6F" text="Seni yere serip ağzını kızgın tereyağıyla dolduracağım!" />
+		<string id="NEM_vDiFAcw" text="Kafanı greyfurt gibi ezeceğim!" />
+		<string id="NEM_4W5p76D" text="İşini çabucak bitireceğim!" />
+		<string id="NEM_nDMegDQ" text="Söz veriyorum, sol ayağının tadını öğrenmek zorunda kalmayacaksın!" />
+		<string id="NEM_1BKvvgu" text="Gün boyu atımla kafanın üstünden geçip duracağım!" />
+		<string id="NEM_m3yqwlm" text="Tırnaklarını söküp seni onları düşünmeye bırakacağım!" />
+		<string id="NEM_RcVfnTD" text="Suratını bir ütüyle ezeceğim!" />
+		<string id="NEM_AEMpIlv" text="Kalbini sana kaşıkla yedireceğim!" />
+		<string id="NEM_idjgnQ4" text="Canını bir çırpıda alırım, anladın mı?!" />
+		<string id="NEM_vNH85nb" text="Seni yok edeceğim! Bunu hayatımın amacı yapacağım!" />
+		<string id="NEM_Yi635Uf" text="Ölmeye hazırlan!" />
+		<string id="NEM_ACvSAID" text="Ezilmeye hazırlan!" />
+		<string id="NEM_yEOJMUt" text="Kurban edilmeye hazırlan!" />
+		<string id="NEM_FFrzOlp" text="Geri dön de yüzleş benimle!" />
+		<string id="NEM_fPGmDMZ" text="Hemen teslim ol da canını kurtar!" />
+		<string id="NEM_O1vwxyG" text="Sen kendine savaşçı mı diyorsun?" />
+		<string id="NEM_jsHEPuY" text="Senden iyi dövüşen kundaktaki bebekler gördüm!" />
+		<string id="NEM_rk7zGMs" text="Çabaların boşuna!" />
+		<string id="NEM_LOZsreq" text="Elinden gelenin en iyisi bu mu?" />
+		<string id="NEM_BXCyaRU" text="Zavallı çelimsiz, yenilginin tadına bakmaya hazırlan!" />
+		<string id="NEM_RipC8A7" text="Sen savaş meydanında bir lekesin, kolayca silinirsin!" />
+		<string id="NEM_WvrE2gT" text="Gözü bağlı bir çocuk gibi savuruyorsun!" />
+		<string id="NEM_FRGq4RR" text="Yeteneklerin gülünç, tıpkı azmin gibi!" />
+		<string id="NEM_5VzDnfo" text="Hem umutlarını hem kemiklerini paramparça edeceğim!" />
+		<string id="NEM_bFq1uJ2" text="Sen sıradan bir baş belasısın, yakında unutulup gideceksin!" />
+		<string id="NEM_NyU5NaB" text="Yenilgin kaçınılmaz, onu onurunla kabul et!" />
+		<string id="NEM_uwmR1SB" text="Seni topuğumun altında bir böcek gibi ezeceğim!" />
+		<string id="NEM_7j8oeyH" text="Sendeleyen bir sarhoşun zarafetiyle dövüşüyorsun!" />
+		<string id="NEM_6u83ykh" text="Sen bir hayal kırıklığısın, kendi ataların için bile!" />
+		<string id="NEM_vKnRhGi" text="Çabaların boşuna, nefes ve çelik israfı!" />
+		<string id="NEM_sAhFEbg" text="Bana meydan okumaya cüret mi ediyorsun? Hızlı ve rezil bir yenilgiye hazırlan, ahmak!" />
+		<string id="NEM_jj4eEJy" text="Görünüşe bakılırsa ninem bile senden sert vurur!" />
+		<string id="NEM_PTVzjjJ" text="Sizin gibi sefillerden daha becerikli çiftlik hayvanlarıyla karşılaştım ben!" />
+		<string id="NEM_Cob8S4K" text="Seni önemsiz bir haşere gibi savaş meydanından sileceğim!" />
+		<string id="NEM_nnFnDo3" text="Siz zavallı ayak takımı, ganimet odamı güzelce süsleyeceksiniz!" />
+		<string id="NEM_OrOieFI" text="Acınası dövüş denemelerin soyunun yüz karası!" />
+		<string id="NEM_cICVtdF" text="Adının unutulmasını sağlayacağım, tıpkı acınası yeteneklerin gibi!" />
+		<string id="NEM_CxmoHQr" text="Gözü bağlı, süpürge sallayan bir köylü gibi dövüşüyorsun!" />
+		<string id="NEM_tXrTG4o" text="Annen savaş meydanındaki beceriksizliğini görse utancından yerin dibine girerdi!" />
+		<string id="NEM_COTUkFN" text="Beni yenmeye çalışan cılız çabalarını görünce gülsem mi ağlasam mı bilemiyorum!" />
+		<string id="NEM_T8WkNR1" text="Varlığın hiç akılda kalmayacak, tıpkı boş direnişin gibi!" />
+		<string id="NEM_G5UOaRC" text="Köyün delisi bile senden iyi dövüşürdü! Ne büyük hayal kırıklığı!" />
+		<string id="NEM_RDRS8qC" text="Çizmelerimdeki çamur kadar bile değerin yok, seni sefil it!" />
+		<string id="NEM_hBgEz2I" text="Yeteneklerin öyle kıt ki savaş meydanının yolunu bulabilmen bile mucize!" />
+		<string id="NEM_j0OWIEY" text="Kırıntı dilenen mızmız bir köpek gibi dövüşüyorsun!" />
+		<string id="NEM_O5RrJM9" text="Paramparça hayallerinle ziyafet çekip sefaletinin tadını çıkaracağım!" />
+		<string id="NEM_OlerzBD" text="Stratejin aklın kadar cılız. Rezil olmaya hazırlan!" />
+		<string id="NEM_3WmG1DS" text="Son darbeyi indirmeden önce sürünüp merhamet dilenmeni zevkle izleyeceğim!" />
+		<string id="NEM_2EnGQH4" text="Soyun burada son buluyor, çünkü varlığının her izini bu diyardan sileceğim!" />
+		<string id="NEM_9uyscHp" text="Yenilgin nesiller boyu anlatılacak, sonsuz beceriksizliğinin kanıtı olacak!" />
+		<string id="NEM_TNUAHBQ" text="Savaş meydanını kanınla boyayacağım, acınası varlığından iz kalmayacak!" />
+		<string id="NEM_L6HtFCR" text="Yeteneklerin tereyağı bıçağı kadar keskin. Silahsız kalmaya hazırlan!" />
+		<string id="NEM_gSsJIZM" text="O kadar zayıfsın ki rüzgâr bile seni devirebilir!" />
+		<string id="NEM_IUPyeQR" text="Adının sonsuza dek başarısızlık ve yenilgiyle anılmasını sağlayacağım!" />
+		<string id="NEM_SucNKEg" text="Kılıcımı çekme zahmetine bile değmezsin!" />
+		<string id="NEM_qFARA76" text="İnleyip merhamet dilenmeni zevkle izleyeceğim ama emin ol, sana acımayacağım!" />
+		<string id="NEM_hxRLWur" text="Ataların beceriksizliğini görüp utançtan ağlıyor olmalı!" />
+		<string id="NEM_D3mBBoS" text="Cılız direnme çabaların beni eğlendiriyor. Boş umutlara daha ne kadar tutunacaksın?" />
+		<string id="NEM_ZTpmLMf" text="Çekeceğin rezilliği hep hatırlatsın diye yüzüne bir gülümseme oyacağım!" />
+		<string id="NEM_5A8G0lB" text="Savaş naraların, yenik bir ruhun feryadından başka bir şey değil!" />
+		<string id="NEM_H7v7P6y" text="Fatihinin önünde eğil!" />
+		<string id="NEM_dZXqQyG" text="Gerçek gücün karşısında titre!" />
+		<string id="NEM_9WA7A6n" text="Yenilgin kaçınılmaz!" />
+		<string id="NEM_UyOyF1v" text="Sonunla yüzleşmeye hazırlan!" />
+		<string id="NEM_dzQWCte" text="Sana merhamet dilendireceğim!" />
+		<string id="NEM_7nUB0L6" text="Gerçek bir savaşçının gücüne tanık ol!" />
+		<string id="NEM_EMxfwFn" text="Direnmen boşuna!" />
+		<string id="NEM_FGw3WB0" text="Bu savaş senin son savaşın olacak!" />
+		<string id="NEM_73nus3D" text="Yeteneklerin benimkilerle boy ölçüşemez!" />
+		<string id="NEM_HaXL9Tt" text="Cesaretin varsa karşıma çık, korkak!" />
+		<string id="NEM_dOqh2jD" text="Kemiklerini savaş meydanına saçacağım!" />
+		<string id="NEM_tVZH3jb" text="Sen kılıcımdaki bir lekeden ibaretsin!" />
+		<string id="NEM_WHaKP64" text="Önümde diz çök, belki canını bağışlarım!" />
+		<string id="NEM_IcYmOuT" text="Kan dökülecek!" />
+		<string id="NEM_no8Iw2A" text="Boğazını keseceğim!" />
+		<string id="NEM_ljSjDAw" text="Parmak kemiklerinden kürdan oyacağım!" />
+		<string id="NEM_F4kYv6I" text="Sana yalnızca bir kez söylüyorum! Benimle dövüşme! Sakın benimle dövüşmeye kalkma!" />
+		<string id="NEM_G5T906n" text="Sen gerçek savaştan çok yastık kavgasına yakışırsın!" />
+		<string id="NEM_e4Hiqnv" text="Onu bıraksan iyi olur, yoksa sonra olacaklara olurken bile inanamayacaksın!" />
+		<string id="NEM_NitM8w7" text="Benim çok özel yeteneklerim var!" />
+		<string id="NEM_x924OlG" text="Seni tereyağında boğacağım!" />
+		<string id="NEM_QX5iLev" text="Sen dövülmelisin, hem de sık sık ve bu işi bilen biri tarafından!" />
+		<string id="NEM_EE3pNN4" text="Ne yapacaksın bakalım?! Beni durduracak mısın?!" />
+		<string id="NEM_XCr2YVO" text="Kollarımda boğulacaksın!" />
+		<string id="NEM_kaMkUOM" text="Seni domuzlara yem edeceğim!" />
+		<string id="NEM_8vJCBgi" text="Dişsiz yemek yemeye çalışırken epey komik görüneceksin!" />
+		<string id="NEM_bLWRBJ6" text="Ceset gibi görünmemek için özel bir çaba harcamışsın!" />
+		<string id="NEM_nlzxbTU" text="Ayağımı o asil kıçında kıracağım!" />
+		<string id="NEM_znGGg8g" text="Seni döve döve pestile çevireceğim!" />
+		<string id="NEM_JZfjFZ4" text="Havuç tarlasındaki bir tavşan kadar korkutucusun!" />
+		<string id="NEM_1bTU9CZ" text="Annemin üstüne yemin ederim, bana dokunursan ölürsün!" />
+		<string id="NEM_TpdsePZ" text="Hadi, günümü güzelleştir!" />
+		<string id="NEM_qCOTAuE" text="Seni balık gibi deşeceğim!" />
+		<string id="NEM_vuNd36j" text="Savaş stratejin partnersiz bir dansa benziyor!" />
+		<string id="NEM_O1OrqBw" text="Sana bir seçenek sunuyorum: ya itaat edersin ya da cezalandırılırsın!" />
+		<string id="NEM_zHeVDAv" text="Yumruğumu karnına gömüp o lanet omurganı kıracağım!" />
+		<string id="NEM_vb2O4A0" text="Yanlış hanımefendiyle uğraşıyorsun!" />
+		<string id="NEM_I3qGNjA" text="Seni atkımla boğacağım!" />
+		<string id="NEM_IS5MpmW" text="Kalbini kaşıkla oyup çıkaracağım!" />
+		<string id="NEM_u5cAWBR" text="Gel buraya da kızgın tereyağıyla yağlanmaya hazır ol!" />
+		<string id="NEM_f9VLobL" text="Omurganı söküp çıkaracağım, Tanrı&apos;ya yemin ederim!" />
+		<string id="NEM_A4RdiDg" text="Seni derin, karanlık bir yere göndereceğim ve bunu yaparken çok eğleneceğim!" />
+		<string id="NEM_uzeIiyp" text="Tüy oyuncağıyla oynayan bir kedi yavrusu kadar korkutucusun!" />
+		<string id="NEM_B9EdM2f" text="Seni doğruca cehenneme yollayacağım!" />
+		<string id="NEM_4LZaVEq" text="Çığlık çığlığa öleceksin... ben de izleyeceğim!" />
+		<string id="NEM_FfuHf2I" text="Beynini dağıtacağım, o kadar. Darmadağın edeceğim!" />
+		<string id="NEM_vhijn3y" text="Kafatasını kafatası tahtıma koyacağım!" />
+		<string id="NEM_IMA2CbJ" text="O kıçını tereyağında kızartacağım!" />
+		<string id="NEM_oM8ZgHu" text="Yumruğumu tam bebek yapma aletine geçireceğim! Dosdoğru!" />
+		<string id="NEM_Yd8DPnD" text="Sana öyle sert vuracağım ki çocukların morarmış doğacak!" />
+		<string id="NEM_57H18zE" text="Ölmeye hazırlan!" />
+		<string id="NEM_4OlEAUx" text="Ezilmeye hazırlan!" />
+		<string id="NEM_fKNF0L4" text="Kurban edilmeye hazırlan!" />
+		<string id="NEM_Umglu7m" text="Geri dön de yüzleş benimle!" />
+		<string id="NEM_FhAEqUd" text="Hemen teslim ol da canını kurtar!" />
+		<string id="NEM_ww4vWUI" text="Sen kendine savaşçı mı diyorsun?" />
+		<string id="NEM_I8YN1fa" text="Senden iyi dövüşen kundaktaki bebekler gördüm!" />
+		<string id="NEM_hr1pveN" text="Çabaların boşuna!" />
+		<string id="NEM_tMoYVmr" text="Elinden gelenin en iyisi bu mu?" />
+		<string id="NEM_djy7Lf1" text="Zavallı çelimsiz, yenilginin tadına bakmaya hazırlan!" />
+		<string id="NEM_RVXH4cj" text="Sen savaş meydanında bir lekesin, kolayca silinirsin!" />
+		<string id="NEM_mcYkVq0" text="Gözü bağlı bir çocuk gibi savuruyorsun!" />
+		<string id="NEM_XfacyDN" text="Yeteneklerin gülünç, tıpkı azmin gibi!" />
+		<string id="NEM_unnc3IB" text="Hem umutlarını hem kemiklerini paramparça edeceğim!" />
+		<string id="NEM_27irxUf" text="Sen sıradan bir baş belasısın, yakında unutulup gideceksin!" />
+		<string id="NEM_g60Ldib" text="Yenilgin kaçınılmaz, onu onurunla kabul et!" />
+		<string id="NEM_FTmM797" text="Seni topuğumun altında bir böcek gibi ezeceğim!" />
+		<string id="NEM_T7FQbyR" text="Sendeleyen bir sarhoşun zarafetiyle dövüşüyorsun!" />
+		<string id="NEM_Y4fTCOU" text="Sen bir hayal kırıklığısın, kendi ataların için bile!" />
+		<string id="NEM_YiCBTXc" text="Çabaların boşuna, nefes ve çelik israfı!" />
+		<string id="NEM_qsEgayh" text="Bana meydan okumaya cüret mi ediyorsun? Hızlı ve rezil bir yenilgiye hazırlan, ahmak!" />
+		<string id="NEM_OuuUUkZ" text="Görünüşe bakılırsa ninem bile senden sert vurur!" />
+		<string id="NEM_IAYZHXZ" text="Sizin gibi sefillerden daha becerikli çiftlik hayvanlarıyla karşılaştım ben!" />
+		<string id="NEM_91poyRS" text="Seni önemsiz bir haşere gibi savaş meydanından sileceğim!" />
+		<string id="NEM_BT1ZS5P" text="Siz zavallı ayak takımı, ganimet odamı güzelce süsleyeceksiniz!" />
+		<string id="NEM_ggE1dld" text="Acınası dövüş denemelerin soyunun yüz karası!" />
+		<string id="NEM_T8Eefhz" text="Adının unutulmasını sağlayacağım, tıpkı acınası yeteneklerin gibi!" />
+		<string id="NEM_x6A6H72" text="Gözü bağlı, süpürge sallayan bir köylü gibi dövüşüyorsun!" />
+		<string id="NEM_rHNoSsD" text="Annen savaş meydanındaki beceriksizliğini görse utancından yerin dibine girerdi!" />
+		<string id="NEM_71FflgH" text="Beni yenmeye çalışan cılız çabalarını görünce gülsem mi ağlasam mı bilemiyorum!" />
+		<string id="NEM_2knqtuc" text="Varlığın hiç akılda kalmayacak, tıpkı boş direnişin gibi!" />
+		<string id="NEM_Z4BerIX" text="Köyün delisi bile senden iyi dövüşürdü! Ne büyük hayal kırıklığı!" />
+		<string id="NEM_dWaS7EN" text="Çizmelerimdeki çamur kadar bile değerin yok, seni sefil it!" />
+		<string id="NEM_ekOjNi6" text="Yeteneklerin öyle kıt ki savaş meydanının yolunu bulabilmen bile mucize!" />
+		<string id="NEM_FlnT5cl" text="Kırıntı dilenen mızmız bir köpek gibi dövüşüyorsun!" />
+		<string id="NEM_7buGHkA" text="Paramparça hayallerinle ziyafet çekip sefaletinin tadını çıkaracağım!" />
+		<string id="NEM_48782Lq" text="Stratejin aklın kadar cılız. Rezil olmaya hazırlan!" />
+		<string id="NEM_7YdUIbm" text="Son darbeyi indirmeden önce sürünüp merhamet dilenmeni zevkle izleyeceğim!" />
+		<string id="NEM_3hc6Tij" text="Soyun burada son buluyor, çünkü varlığının her izini bu diyardan sileceğim!" />
+		<string id="NEM_sFYc8Nr" text="Yenilgin nesiller boyu anlatılacak, sonsuz beceriksizliğinin kanıtı olacak!" />
+		<string id="NEM_xoU2A9K" text="Savaş meydanını kanınla boyayacağım, acınası varlığından iz kalmayacak!" />
+		<string id="NEM_nlbjstj" text="Yeteneklerin tereyağı bıçağı kadar keskin. Silahsız kalmaya hazırlan!" />
+		<string id="NEM_hqxPhKI" text="O kadar zayıfsın ki rüzgâr bile seni devirebilir!" />
+		<string id="NEM_tv49LRu" text="Adının sonsuza dek başarısızlık ve yenilgiyle anılmasını sağlayacağım!" />
+		<string id="NEM_nHJ6kjf" text="Kılıcımı çekme zahmetine bile değmezsin!" />
+		<string id="NEM_2Co9c9w" text="İnleyip merhamet dilenmeni zevkle izleyeceğim ama emin ol, sana acımayacağım!" />
+		<string id="NEM_z75Wyxa" text="Ataların beceriksizliğini görüp utançtan ağlıyor olmalı!" />
+		<string id="NEM_VRPtMDj" text="Cılız direnme çabaların beni eğlendiriyor. Boş umutlara daha ne kadar tutunacaksın?" />
+		<string id="NEM_t37vf7o" text="Çekeceğin rezilliği hep hatırlatsın diye yüzüne bir gülümseme oyacağım!" />
+		<string id="NEM_aLsmMRl" text="Savaş naraların, yenik bir ruhun feryadından başka bir şey değil!" />
+		<string id="NEM_YBhGCt1" text="Fatihinin önünde eğil!" />
+		<string id="NEM_FxpP4HK" text="Gerçek gücün karşısında titre!" />
+		<string id="NEM_omdCqdY" text="Yenilgin kaçınılmaz!" />
+		<string id="NEM_hWzfUp8" text="Sonunla yüzleşmeye hazırlan!" />
+		<string id="NEM_FpAVLE6" text="Sana merhamet dilendireceğim!" />
+		<string id="NEM_nAUNWfy" text="Gerçek bir savaşçının gücüne tanık ol!" />
+		<string id="NEM_SB41cFZ" text="Direnmen boşuna!" />
+		<string id="NEM_WiExEKI" text="Bu savaş senin son savaşın olacak!" />
+		<string id="NEM_q2v12Ok" text="Yeteneklerin benimkilerle boy ölçüşemez!" />
+		<string id="NEM_db3jT06" text="Cesaretin varsa karşıma çık, korkak!" />
+		<string id="NEM_AE5cFbn" text="Kemiklerini savaş meydanına saçacağım!" />
+		<string id="NEM_vvgOpfQ" text="Sen kılıcımdaki bir lekeden ibaretsin!" />
+		<string id="NEM_EbEKHBH" text="Önümde diz çök, belki canını bağışlarım!" />
+		<string id="NEM_4RStGRg" text="Sana öyle sert vuracağım ki bütün sülaleni öldüreceğim!" />
+		<string id="NEM_b6NlUCb" text="Zırhını yarıp korkak yüreğinle ziyafet çekeceğim!" />
+		<string id="NEM_R7R1Bm0" text="Yaşarım, severim, katlederim ve halimden memnunum!" />
+		<string id="NEM_aonE7Hw" text="Kavgaları ben başlatmam! Ben bitiririm!" />
+		<string id="NEM_zNzbIcF" text="Bu çabuk bitecek! Hiç hoşuna gitmeyecek!" />
+		<string id="NEM_yizW61e" text="Sen bu topraklardaki en aşağılık yaratıksın!" />
+		<string id="NEM_pxZ4uST" text="Bazen canımın istediğini yaparım! Geri kalan zamanlarda da yapmam gerekeni!" />
+		<string id="NEM_BoMQmpm" text="Öyle korkmuşsun ki kemiklerin takırdıyor!" />
+		<string id="NEM_FafSvup" text="Ölmek için can attığını görüyorum!" />
+		<string id="NEM_4bu0nNY" text="Zafer, ona en çok ve en uzun süre inananındır!" />
+		<string id="NEM_1usSG0j" text="Vaktim dolmadan önce cesedine tepeden bakıp gülümseyeceğim!" />
+		<string id="NEM_qDokuTp" text="Senin görevin beni öldürmek. Benimki ise önce seni öldürmek. Ve ben bu işte iyiyim!" />
+		<string id="NEM_fOqSYXA" text="İşaret verdiğimde ölmeye hazır ol!" />
+		<string id="NEM_WVF1fpJ" text="Dişlerini tek tek sökeceğim!" />
+		<string id="NEM_W6jNFkw" text="Silahını kullanmayı öğren!" />
+		<string id="NEM_CjhCae6" text="Öldürmem gerekiyor, ben de öldürüyorum!" />
+		<string id="NEM_LhvlTUb" text="Sen benim canımı yakamayacaksın, ben senin canını yakacağım!" />
+		<string id="NEM_P0FaFhN" text="Duymuşsundur herhalde, biz esir falan almayız!" />
+		<string id="NEM_Mj3xc9y" text="Yakında bitecek. Ama bitmeden önce senin ölmen gerekecek!" />
+		<string id="NEM_lzR8pOc" text="Seni yakalayıp kafese kapatacağım!" />
+		<string id="NEM_jYwzisE" text="Öleceksin! Farkında değil misin? Göremiyor musun?" />
+		<string id="NEM_lNbPGi7" text="Dizlerinin üstünde olmalısın!" />
+		<string id="NEM_bZPznGX" text="Tanrısal bir ateş fırtınası gibi üstüne yağacağım!" />
+		<string id="NEM_mszKcHg" text="Seni katledeceğim! Seni darmadağın edeceğim!" />
+		<string id="NEM_Dxn7WKL" text="Kanını akıtırım, hiç ses çıkarmadan. Seni burada bırakırım. Anladın mı?" />
+		<string id="NEM_vdtSOk3" text="O lord kıçını yere sereceğim!" />
+		<string id="NEM_rwnEVG2" text="Ruhunu paramparça edeceğim!" />
+		<string id="NEM_SgrYzq5" text="Yıldızları kanınla yıkayacağım!" />
+		<string id="NEM_zUQT1iT" text="Hiç kırık parmaklarla dişlerini topladın mı?" />
+		<string id="NEM_7h76l8c" text="Acının ne olduğunu henüz bilmiyorsun! Öğreneceksin!" />
+		<string id="NEM_0EdtTSS" text="Kıçını duvara çivileyeceğim!" />
+		<string id="NEM_DtlIqqm" text="Kalbini sana kaşıkla yedireceğim!" />
+		<string id="NEM_KUjNaqy" text="Canını bir çırpıda alırım, anladın mı?!" />
+		<string id="NEM_FNvY3jp" text="Yumruğumu karnına gömüp o lanet omurganı kıracağım!" />
+		<string id="NEM_YwHndEX" text="Yanlış hanımefendiyle uğraşıyorsun!" />
+		<string id="NEM_eORxLaM" text="Seni derin, karanlık bir yere göndereceğim ve bunu yaparken çok eğleneceğim!" />
+		<string id="NEM_c7qF5B1" text="Çığlık çığlığa öleceksin... ben de izleyeceğim!" />
+		<string id="NEM_ajldBHw" text="Ölmeye hazırlan!" />
+		<string id="NEM_VDNGxM2" text="Ezilmeye hazırlan!" />
+		<string id="NEM_QPzvL4U" text="Kurban edilmeye hazırlan!" />
+		<string id="NEM_I15lFzA" text="Geri dön de yüzleş benimle!" />
+		<string id="NEM_0PyQmFY" text="Hemen teslim ol da canını kurtar!" />
+		<string id="NEM_rSwdYDz" text="Sen kendine savaşçı mı diyorsun?" />
+		<string id="NEM_2qY5Oht" text="Senden iyi dövüşen kundaktaki bebekler gördüm!" />
+		<string id="NEM_Ah1Zl1L" text="Çabaların boşuna!" />
+		<string id="NEM_ekdlQTi" text="Elinden gelenin en iyisi bu mu?" />
+		<string id="NEM_p7n2CEl" text="Zavallı çelimsiz, yenilginin tadına bakmaya hazırlan!" />
+		<string id="NEM_VyrZ3Zx" text="Sen savaş meydanında bir lekesin, kolayca silinirsin!" />
+		<string id="NEM_caORPhJ" text="Gözü bağlı bir çocuk gibi savuruyorsun!" />
+		<string id="NEM_gWMCYzT" text="Yeteneklerin gülünç, tıpkı azmin gibi!" />
+		<string id="NEM_hIgocN3" text="Hem umutlarını hem kemiklerini paramparça edeceğim!" />
+		<string id="NEM_6v9bHc3" text="Sen sıradan bir baş belasısın, yakında unutulup gideceksin!" />
+		<string id="NEM_9Ml2Upm" text="Yenilgin kaçınılmaz, onu onurunla kabul et!" />
+		<string id="NEM_u1C0ljG" text="Rüyalarımda senden güçlü düşmanlarla karşılaştım!" />
+		<string id="NEM_AEmM6QI" text="Seni topuğumun altında bir böcek gibi ezeceğim!" />
+		<string id="NEM_wAFrDoV" text="Ustalığıma yetişmek için şanstan fazlası gerekecek!" />
+		<string id="NEM_Lx7tbWR" text="Zırhın parlak olabilir ama seni dilimin keskinliğinden korumaz!" />
+		<string id="NEM_fJcuNjX" text="Bana meydan okumaya cüret mi ediyorsun? Hızlı ve rezil bir yenilgiye hazırlan, ahmak!" />
+		<string id="NEM_FPGIb2d" text="Görünüşe bakılırsa ninem bile senden sert vurur!" />
+		<string id="NEM_BHKpORr" text="Sizin gibi sefillerden daha becerikli çiftlik hayvanlarıyla karşılaştım ben!" />
+		<string id="NEM_oebNuPI" text="Seni önemsiz bir haşere gibi savaş meydanından sileceğim!" />
+		<string id="NEM_88XYFl6" text="Sen sıradan bir baş belasısın, yakında unutulup gideceksin!" />
+		<string id="NEM_y3gAftQ" text="Yeteneklerin gülünç, tıpkı azmin gibi!" />
+		<string id="NEM_mYMLLd2" text="Adının unutulmasını sağlayacağım, tıpkı acınası yeteneklerin gibi!" />
+		<string id="NEM_xGgp8wU" text="Gözü bağlı bir çocuk gibi savuruyorsun!" />
+		<string id="NEM_QCIjunc" text="Sen savaş meydanında bir lekesin, kolayca silinirsin!" />
+		<string id="NEM_Dyw0d0e" text="Beni yenmeye çalışan cılız çabalarını görünce gülsem mi ağlasam mı bilemiyorum!" />
+		<string id="NEM_PNCX2Ch" text="Dövüşmeye mi çalışıyorsun, yoksa bir güldürü gösterisinin provasını mı yapıyorsun?" />
+		<string id="NEM_XlzgWqt" text="Bu bir savaş değil; soytarısı sen olan bir eğlence gösterisi!" />
+		<string id="NEM_zuSgvh5" text="Sen şövalye değilsin; yürüyen bir talim kuklasısın!" />
+		<string id="NEM_0RxoNlS" text="Saldırın fırtınadaki bir yağmur damlası gibi—önemsiz!" />
+		<string id="NEM_g3ggCD0" text="Yenilgini mezar taşına kazıyacağım!" />
+		<string id="NEM_bJEhJub" text="Savaşçıya benziyorsun ama ürkmüş bir tavşan gibi dövüşüyorsun!" />
+		<string id="NEM_3Sj7TAE" text="Taktiklerin zırhın kadar eski—modası geçmiş ve paslı!" />
+		<string id="NEM_sWkGq8U" text="İyi izle; gerçek bir savaşçı işte böyle görünür!" />
+		<string id="NEM_Lep3t1I" text="Kendini aslan sanıyorsun ama mırlayan bir kedi yavrusundan ibaretsin!" />
+		<string id="NEM_hNc5fSQ" text="Akıl kılıç olsaydı, sen silahsız kalırdın!" />
+		<string id="NEM_sXpDeTE" text="Yeteneklerin öyle gülünç ki meyhane ozanları bile senin türkünü çağırmaz!" />
+		<string id="NEM_XZVcz0z" text="Sen açık bir kitapsın ve sonunu okudum—yenilgin!" />
+		<string id="NEM_PKxUGhr" text="Sen gurur için dövüşüyorsun, bense şan için!" />
+		<string id="NEM_nl6CztG" text="Zaferim kesin; tek mesele ne kadar görkemli olacağı!" />
+		<string id="NEM_CHGFcGR" text="Savaş stratejin tavuk dansı gibi—beceriksiz ve etkisiz!" />
+		<string id="NEM_aQdfZ2H" text="Kılıç ustalığım sayesinde gövden yere düşmeden kafan fır dönecek!" />
+		<string id="NEM_nqztD1R" text="Dövüşmeyi meyhane kavgası izleyerek mi öğrendin?" />
+		<string id="NEM_gK6FVjz" text="Bana karşı şansın olduğunu sanman neredeyse sevimli!" />
+		<string id="NEM_BnwzCb6" text="Ben sıradan bir savaşçı değilim; yükselen bir efsaneyim!" />
+		<string id="NEM_4s0cb1D" text="Sen cilalı bir kılıca karşı duran paslı zırhlı bir şövalyesin!" />
+		<string id="NEM_BqumCD1" text="Seni kuyruğunu kıstırmış halde mağarana geri yollayacağım!" />
+		<string id="NEM_Q0doCkV" text="Gül bahçesindeki bir kelebek kadar tehditkârsın!" />
+		<string id="NEM_mtN8KtT" text="Çevrende çevik bir gölge gibi dans edeceğim ve bana parmağını bile değdiremeyeceksin!" />
+		<string id="NEM_NgbhKrk" text="Kibrin sonun olacak ve bunu kanıtlayan da ben olacağım!" />
+		<string id="NEM_qIyEGP7" text="Zaferim yıldızlarda yazılı ve kaderinden kaçamazsın!" />
+		<string id="NEM_EgwOQi4" text="Taktiklerin eski bir parşömen gibi—solgun ve etkisiz!" />
+		<string id="NEM_Da9iFej" text="Sen bir yel değirmenisin, silahımsa bir kasırga!" />
+		<string id="NEM_A4WzRpR" text="Umarım teslimiyetini imzalamak için kalem getirmişsindir, çünkü mürekkep benim silahım!" />
+		<string id="NEM_tOGyoQ1" text="Stratejim yıldırım gibi—hızlı ve durdurulamaz!" />
+		<string id="NEM_GgBJAKG" text="Sen yolumdaki bir çakıl taşısın; seni ayağımın altında ezeceğim!" />
+		<string id="NEM_oxj8rYV" text="Acınası cümlenin sonundaki ünlem işareti ben olacağım!" />
+		<string id="NEM_jDSSTWl" text="Cesaretin titreyen bir mum gibi, sönmek üzere!" />
+		<string id="NEM_GEXG43G" text="Silahım savunmanı yağdan kıl çeker gibi delip geçecek!" />
+		<string id="NEM_Hm56Gb1" text="Zırhın parlak ama yüreğin bomboş!" />
+		<string id="NEM_FuonThG" text="Dövüş tarzın öyle karmakarışık ki çiftleşen bir sincabı izliyor gibiyim!" />
+		<string id="NEM_mbuSHVv" text="Kayboldun mu, yoksa yenilgide hazine bulacağını mı sandın?" />
+		<string id="NEM_gjH3GQF" text="Sana layık bir rakip derdim ama bu abartı olurdu!" />
+		<string id="NEM_gTOAR6K" text="Ben savaşın söz ustasıyım ve iğnelemelerim kılıcımdan bile keskin!" />
+		<string id="NEM_dn8zx2y" text="Bu senin savaş duruşun mu, yoksa kendi ayağına mı takıldın?" />
+		<string id="NEM_zHhz5Jv" text="Seni öyle bir yeneceğim ki ataların mezarlarında hissedecek!" />
+		<string id="NEM_2Aans4D" text="Sen veba gibisin ama şansıma, yanımda ilacını getirdim!" />
+		<string id="NEM_C4NKS3w" text="Bu hikâyenin kahramanı benim, sen sadece bir dipnotsun!" />
+		<string id="NEM_ZtEUgve" text="Ben ejderhalar yendim, sen ise olsa olsa minik bir kertenkelesin!" />
+		<string id="NEM_lLdGRWr" text="Kasırgada fındık toplamaya çalışan bir sincap gibi dövüşüyorsun!" />
+		<string id="NEM_gYHRfYz" text="Taktiklerin yolun karşısına geçen bir tavuk kadar zekice!" />
+		<string id="NEM_19b1uBg" text="Gezici bir sirk cambazı değil de savaşçı olduğuna emin misin?" />
+		<string id="NEM_cd8BiON" text="Yenilgin öyle hızlı olacak ki hayal ettiğini sanacaksın!" />
+		<string id="NEM_9nNa6Ix" text="Sana yeni bir türkü söyleteceğim—yenilgi türküsü!" />
+		<string id="NEM_ZALGE4m" text="Kelebeklerin arasında dik durmaya çalışan bir tırtıl gibisin!" />
+		<string id="NEM_nACabPu" text="Benimle karşılaşmak istediğine emin misin? Düşman yenmek benim mesleğim!" />
+		<string id="NEM_mcqUCt6" text="Kılıcım hızlıdır ama dilim daha da keskindir!" />
+		<string id="NEM_WoGfDIv" text="Hemen teslim ol, sana sarayımda soytarılık yapma izni vereyim!" />
+		<string id="NEM_XZAGtMv" text="Buz üstündeki üç bacaklı bir keçi kadar zarif dövüşüyorsun!" />
+		<string id="NEM_1diqE9W" text="Yenilgini öyle efsanevi kılacağım ki ozanlar yüzyıllarca onun şarkısını söyleyecek!" />
+		<string id="NEM_fUfA8be" text="Kılıcım senin gibi kendini beğenmiş şövalyeleri biçmeyi pek sever!" />
+		<string id="NEM_1DYWr0b" text="Umarım zırhın sigortalıdır, çünkü onu birazdan göçerteceğim!" />
+		<string id="NEM_RH5PRUP" text="Senden daha iyi dövüş duruşu olan korkuluklar gördüm!" />
+		<string id="NEM_I2X5V2c" text="Fırtınadaki bir kelebek kadar ürkütücüsün!" />
+		<string id="NEM_66NNyiO" text="Silahım zafere doymak bilmiyor—ve menüde sen varsın!" />
+		<string id="NEM_8samFIw" text="Bana karşı durmak için cesaretten fazlası gerekecek; sana bir mucize lazım!" />
+		<string id="NEM_4eG6mbP" text="Hemen teslim olursan fidyende indirim bile yaparım!" />
+		<string id="NEM_H0lCdlo" text="Tüyle oynayan bir kedi yavrusu kadar ürkütücüsün!" />
+		<string id="NEM_BfGYAyM" text="Taktiklerin bozuk plak gibi—hep aynı hataları tekrarlıyor!" />
+		<string id="NEM_ZTmpTqj" text="İp üstündeki bir flamingo kadar şık dövüşüyorsun!" />
+		<string id="NEM_IZ8OLCX" text="Sen şövalye misin, yoksa kılık değiştirmiş bir saray soytarısı mı?" />
+		<string id="NEM_5JATeoN" text="Stratejin dümensiz bir gemi gibi—denizde kaybolmuş!" />
+		<string id="NEM_b8bZiNS" text="Bu hikâyenin kahramanı benim, sen ise güldürmek için varsın!" />
+		<string id="NEM_HaGaols" text="Zırhın parlatılmış ama yeteneklerin paslı!" />
+		<string id="NEM_DYRr6uH" text="Kılıcım zaferin tadını iyi bilir ve seni düşündükçe ağzı sulanıyor!" />
+		<string id="NEM_ApLg5Hg" text="Senden çetin düşmanları uykumda yendim—kelimenin tam anlamıyla!" />
+		<string id="NEM_JJ4AaY8" text="Sen toprakta sürünen bir solucansın! Seni ezeceğim!" />
+		<string id="NEM_5VrvqZ0" text="Savaş meydanının iğrenç faresi! Cesaretin, çürüyen bir leşin kokusu kadar!" />
+		<string id="NEM_H9jKcJe" text="Ahmak! Yakında yenilginin buz gibi dokunuşunu tadacaksın ve adın unutulacak!" />
+		<string id="NEM_fa4tD6N" text="Bak da gör, omurgasız kurbağa! Adımı yüreğine kazıyacağım ki dünya gerçek bir savaşçıyla karşılaştığın günü hatırlasın!" />
+		<string id="NEM_bjYgTf2" text="Bir bilye kadar keskinsin!" />
+		<string id="NEM_N8OrIMe" text="Seni ücra köy kaçkını, çapa kafalı, tavuk tekmeleyen saman yığını!" />
+		<string id="NEM_zstxagO" text="Lahana bile senden daha şık giyinir!" />
+		<string id="NEM_MH9MsBA" text="Zayıf başladın, sonra performansın daha da düştü!" />
+		<string id="NEM_YQ97g6I" text="Sen bayat bir beyaz ekmeğin topuğusun!" />
+		<string id="NEM_mOx6XJn" text="Zırhçının adını alabilir miyim? Nereye gitmemem gerektiğini bilmem lazım!" />
+		<string id="NEM_uILGatc" text="Senin için her gün yepyeni bir gün, değil mi?" />
+		<string id="NEM_vbvvKf5" text="Açık bir otopsi gibi görünüyorsun!" />
+		<string id="NEM_dFaEa72" text="Her aynaya baktığımda korkudan yerimden zıplasam ben de huysuz olurdum!" />
+		<string id="NEM_iaVbWhk" text="Hadi defol git de başımın etini yeme!" />
+		<string id="NEM_TPV3K3F" text="Dilini dışarı çıkarmadan yazı yazamıyorsun!" />
+		<string id="NEM_Sozi3mz" text="Suratın yere düşmüş bir tepsi börek gibi!" />
+		<string id="NEM_JWr85sA" text="Hey! Omuzlarında karga boku var! Pardon, yanıldım! O senin kafanmış!" />
+		<string id="NEM_oAXAWi8" text="Kıçının kılları ağ örsün!" />
+		<string id="NEM_vbcdGgw" text="Neden üzerinde adres olmayan bir zarf gibi görünüyorsun?" />
+		<string id="NEM_pFlzNut" text="Ne dostun var, ne müttefikin, ne de destekçin! Unutulmuş bir kahraman gibi öleceksin!" />
+		<string id="NEM_E3Ss893" text="Hiçbir şey beklemiyordum, yine de hayal kırıklığına uğradım!" />
+		<string id="NEM_UD1aAcS" text="Apaçık olanı kavrayışın gerçekten muhteşem!" />
+		<string id="NEM_cDAcBkF" text="Cehennemdeki ilk günün on bin yıl sürsün ve en kısa günün o olsun!" />
+		<string id="NEM_M8A2nDy" text="Bir sayfa olsaydın, bilerek boş bırakılırdın!" />
+		<string id="NEM_GWgTetW" text="Cam bir çekiç kadar işe yararsın!" />
+		<string id="NEM_ONwc8oD" text="Yirmi bire kadar sayabilmek için çırılçıplak olman gerekiyor!" />
+		<string id="NEM_iy00Hll" text="Hiçbir yüzü unutmam ama senin için bir istisna yapacağım!" />
+		<string id="NEM_9aUsQ2c" text="Kutsal topraklarımızı işgal ettin! Bunu canınla ödeyeceksin!" />
+		<string id="NEM_K4YIRJz" text="Sen tam bir eziksin; kaybetme yarışmasında bile birinci olamazsın, o kadar eziksin!" />
+		<string id="NEM_Th0Jg4a" text="Parka kuşları yumruklamaya giden birine benziyorsun!" />
+		<string id="NEM_Hxqha8z" text="Sol elimle çizeceğim bir şeye benziyorsun!" />
+		<string id="NEM_H3spy3w" text="Bebekken öyle çirkindin ki annen seni mancınıkla beslerdi!" />
+		<string id="NEM_8BATXrV" text="Domuz ahırındaki bir su birikintisi kadar derinsin!" />
+		<string id="NEM_P5YAjy8" text="Sokaklardan bahsetmişken, annen nasıl?" />
+		<string id="NEM_9zZsmCZ" text="Hırsın yeteneğinden ağır basıyor!" />
+		<string id="NEM_OX57B4o" text="Senin gibileri asıl dövüşe giderken yolda döverim!" />
+		<string id="NEM_4Jx9s9n" text="Sen eşeğin kıçındaki bir sivilcesin!" />
+		<string id="NEM_0zHtb4j" text="Kurbağalıkta bu kadar iyi olduğunu bilmiyordum!" />
+		<string id="NEM_kc7zQNW" text="Yüreksiz kucak köpeği! Senin kaderin çizmelerimi yalamak!" />
+		<string id="NEM_VEzPnwq" text="Zırhını içinde sen varken katlayacağım!" />
+		<string id="NEM_C7GkFYi" text="Sen bir solucan, bir böcek, bir piresin! Ne boyun var, ne şeklin, ne biçimin!" />
+		<string id="NEM_HvcDli4" text="Bana güneye giden bir atın kuzey ucunu hatırlatıyorsun!" />
+		<string id="NEM_5WchCTw" text="Senden hoşlanıyorum! Herkes zevksiz olduğumu söyler ama senden hoşlanıyorum!" />
+		<string id="NEM_jI2D9kJ" text="Tanrı orta parmağı senin yüzünden yarattı!" />
+		<string id="NEM_vd8Qmep" text="Tırtıl gibi sürünüyor, sivrisinek gibi ısırıyorsun!" />
+		<string id="NEM_pPBnVv6" text="Sırf merakımdan soruyorum, annenle baban kardeş mi?!" />
+		<string id="NEM_PufLpDd" text="Bütün dişlerin dökülsün, bir tanesi hariç; o da sana diş ağrısı versin!" />
+		<string id="NEM_FBRrdrY" text="Kendinle tanışabilseydin, nefret ederdin!" />
+		<string id="NEM_c4Qvoff" text="Sen zalimsin, düşmansın! Burada sonun gelecek!" />
+		<string id="NEM_kDBvq44" text="Seni hafife almak imkânsız!" />
+		<string id="NEM_R1R3E8T" text="Sevimli bir yüzün var. Yumruklamayı sevdiğim cinsten!" />
+		<string id="NEM_gZhACss" text="Seni sevmiş olan herkes yanılmış!" />
+		<string id="NEM_YJ450Wm" text="Çirkinsin, bir de annen seni tuhaf giydiriyor!" />
+		<string id="NEM_FQl3E7o" text="Yoluma çıkmak hiçbir zaman akıllıca değildir!" />
+		<string id="NEM_saBgrNp" text="Senin hayatın hedeflere ulaşmaktan çok pişmanlıkları idare etmekten ibaret, değil mi?" />
+		<string id="NEM_x0pRS1P" text="Annen öyle fakir ki ördekler ona ekmek atıyor!" />
+		<string id="NEM_pX6ARQp" text="Hayatımda kimsenin son iki beyin hücresinin üçüncülük için bu kadar sıkı yarıştığını görmedim!" />
+		<string id="NEM_5vDcGry" text="Akıl hep peşinden koştu ama sen hep daha hızlıydın!" />
+		<string id="NEM_g51spFg" text="Kayıktan düşsen suyu bile ıskalarsın!" />
+		<string id="NEM_KSkP3QH" text="Sarılacak birine ihtiyacın varsa cehenneme git de anneni bul!" />
+		<string id="NEM_GCXKPpY" text="Seni görmezden gelmek zor ama zahmetine değer!" />
+		<string id="NEM_ximkjhm" text="Bütün köy aptalları köylerini bırakıp yeni bir köy kursa, o köyün aptalı sen olurdun!" />
+		<string id="NEM_OETJHqu" text="Seninle konuşunca kendimi zeki hissediyorum!" />
+		<string id="NEM_bcmfMa9" text="Seninle aynı gökyüzünü paylaşmak zorunda olmak canımı yakıyor!" />
+		<string id="NEM_AVwfSho" text="Baharat olsaydın un olurdun!" />
+		<string id="NEM_eKGYhe7" text="Baban kız kardeşiyle evlenmeseydi hayatta daha mutlu olurdun!" />
+		<string id="NEM_Pm6BZDy" text="Tanrı seni yaratırken artan bütün parçaları kullanmış!" />
+		<string id="NEM_irdbA5F" text="Bir yarışın sonundaki ödül sen olsaydın, geri geri yürürdüm!" />
+		<string id="NEM_4Cn5wue" text="Kedi seni yesin, kediyi de şeytan yesin!" />
+		<string id="NEM_mQTVpw9" text="Bir beynin olsaydı, tehlikeli olurdun!" />
+		<string id="NEM_v7VvqtU" text="Çalıların arasından tersine sürüklenmiş gibi görünüyorsun!" />
+		<string id="NEM_S1bnjsZ" text="Leş gibi kokuyorsun, bir de annen seni tuhaf giydiriyor!" />
+		<string id="NEM_KctHmqS" text="Tanrı&apos;nın artık bizimle konuşmamasının sebebi senin gibiler!" />
+		<string id="NEM_DN4FCx6" text="Bu kadar aptal olmak için çocukken ne kadar boya yedin?" />
+		<string id="NEM_VnfqUxB" text="Gevreğinin içine kaka yapacağım!" />
+		<string id="NEM_FZwLlx6" text="Ailen öyle kendi içinden evlenmiş ki soy ağacın çelenge dönmüş!" />
+		<string id="NEM_e6FISRM" text="Babanın büyük adam olduğunu duydum; sen de ondan artakalan kırıntı olmalısın!" />
+		<string id="NEM_kTwg2Dd" text="Sen yeniden ısıtılmış soğuk bir osuruktan ibaretsin!" />
+		<string id="NEM_BY3Gmth" text="Başarıdan korkmana gerek yok! Endişelenecek hiçbir şeyin yok!" />
+		<string id="NEM_nT4os7t" text="Kafatasını kaldırsalar doğrudan ayakkabılarının içini görürler!" />
+		<string id="NEM_KpxJESX" text="Bahçeni ot basmış, salatalıkların da pörsümüş!" />
+		<string id="NEM_SFgI7Z5" text="Sen soğanı bile ağlatırsın!" />
+		<string id="NEM_ZgClaai" text="Köpek gibi öleceksin, solucan gibi çürüyeceksin!" />
+		<string id="NEM_6hIabAn" text="Evden çıkmadan önce ayakkabılarını kim bağlıyor?" />
+		<string id="NEM_LxW2000" text="Evine gelip dolap kapaklarını çarpa çarpa kapatacağım!" />
+		<string id="NEM_D7qCwqE" text="Zayıfsın, acınasısın, zavallısın! Hiçbir şeyin yok!" />
+		<string id="NEM_dqqkR2P" text="Suratın derin deniz yarış karidesine benziyor!" />
+		<string id="NEM_9oZTmyS" text="Bahse girerim kaygan bir bebektin!" />
+		<string id="NEM_pRdcT7h" text="Bütün hayatım boyunca neredeydin? Bilmiyorum ama keşke hâlâ orada olsaydın!" />
+		<string id="NEM_Qu4qllB" text="Hayatında hiçbir şey başaramayacaksın!" />
+		<string id="NEM_6NN2QAP" text="Annen kemiklerin daha yumuşakken seni yemeliydi!" />
+		<string id="NEM_b5L8tEC" text="Baban aynı zamanda amcan mı?!" />
+		<string id="NEM_LlKbqcI" text="3 günlük ömrü kalmış da 5. gününde olan birine benziyorsun!" />
+		<string id="NEM_LI5D3Ce" text="Biri kafana çuval geçirip suratına maymunla vurmuş gibi görünüyorsun!" />
+		<string id="NEM_TCOaTBq" text="Öyle aptalsın ki bir direğin etrafında dönerken bile kaybolursun!" />
+		<string id="NEM_EIVrJHo" text="Dâhi bir pislik gibisin, dâhiliği hariç!" />
+		<string id="NEM_Xq7SHZW" text="8 dönüm ezilmiş üzümden daha çirkinsin!" />
+		<string id="NEM_BcxS4Gv" text="İlk tanıştığımız anı asla unutmayacağım. Ama denemeye devam edeceğim!" />
+		<string id="NEM_fqcbplA" text="Yastığının iki tarafı da sıcak olsun!" />
+		<string id="NEM_jWwbocY" text="Umarım bir ren geyiği bacandan aşağı sıçar!" />
+		<string id="NEM_v0CrrAp" text="Ölmeye hazırlan!" />
+		<string id="NEM_vOh0rfR" text="Ezilmeye hazırlan!" />
+		<string id="NEM_9KE49jF" text="Kurban edilmeye hazırlan!" />
+		<string id="NEM_3NjbhzT" text="Geri dön de yüzleş benimle!" />
+		<string id="NEM_IWy5Re4" text="Hemen teslim ol da canını kurtar!" />
+		<string id="NEM_sr2mBUs" text="Sen kendine savaşçı mı diyorsun?" />
+		<string id="NEM_5ToqAbM" text="Senden iyi dövüşen kundaktaki bebekler gördüm!" />
+		<string id="NEM_WIK9bFG" text="Çabaların boşuna!" />
+		<string id="NEM_h2eC2GM" text="Elinden gelenin en iyisi bu mu?" />
+		<string id="NEM_N2XwwRz" text="Zavallı çelimsiz, yenilginin tadına bakmaya hazırlan!" />
+		<string id="NEM_hfD9xOT" text="Sen savaş meydanında bir lekesin, kolayca silinirsin!" />
+		<string id="NEM_15pV9Hs" text="Gözü bağlı bir çocuk gibi savuruyorsun!" />
+		<string id="NEM_UE3fZYB" text="Yeteneklerin gülünç, tıpkı azmin gibi!" />
+		<string id="NEM_89N3cdl" text="Hem umutlarını hem kemiklerini paramparça edeceğim!" />
+		<string id="NEM_SF3XoK3" text="Sen sıradan bir baş belasısın, yakında unutulup gideceksin!" />
+		<string id="NEM_aqPUVtA" text="Yenilgin kaçınılmaz, onu onurunla kabul et!" />
+		<string id="NEM_F1tGozg" text="Seni topuğumun altında bir böcek gibi ezeceğim!" />
+		<string id="NEM_JuuGHQH" text="Sendeleyen bir sarhoşun zarafetiyle dövüşüyorsun!" />
+		<string id="NEM_PUe5ACc" text="Sen bir hayal kırıklığısın, kendi ataların için bile!" />
+		<string id="NEM_nrcfOVG" text="Çabaların boşuna, nefes ve çelik israfı!" />
+		<string id="NEM_hishhUF" text="Bana meydan okumaya cüret mi ediyorsun? Hızlı ve rezil bir yenilgiye hazırlan, ahmak!" />
+		<string id="NEM_dwu9TDM" text="Görünüşe bakılırsa ninem bile senden sert vurur!" />
+		<string id="NEM_T4FF3VH" text="Sizin gibi sefillerden daha becerikli çiftlik hayvanlarıyla karşılaştım ben!" />
+		<string id="NEM_OCG3Y2X" text="Seni önemsiz bir haşere gibi savaş meydanından sileceğim!" />
+		<string id="NEM_xFovdht" text="Siz zavallı ayak takımı, ganimet odamı güzelce süsleyeceksiniz!" />
+		<string id="NEM_MYvTqZN" text="Acınası dövüş denemelerin soyunun yüz karası!" />
+		<string id="NEM_FP5AWEs" text="Adının unutulmasını sağlayacağım, tıpkı acınası yeteneklerin gibi!" />
+		<string id="NEM_NliiDth" text="Gözü bağlı, süpürge sallayan bir köylü gibi dövüşüyorsun!" />
+		<string id="NEM_RQvZkkW" text="Annen savaş meydanındaki beceriksizliğini görse utancından yerin dibine girerdi!" />
+		<string id="NEM_tq9i5gT" text="Beni yenmeye çalışan cılız çabalarını görünce gülsem mi ağlasam mı bilemiyorum!" />
+		<string id="NEM_dPSfaHa" text="Varlığın hiç akılda kalmayacak, tıpkı boş direnişin gibi!" />
+		<string id="NEM_oYj94mS" text="Köyün delisi bile senden iyi dövüşürdü! Ne büyük hayal kırıklığı!" />
+		<string id="NEM_VWVA1KH" text="Çizmelerimdeki çamur kadar bile değerin yok, seni sefil it!" />
+		<string id="NEM_9ZHrozb" text="Yeteneklerin öyle kıt ki savaş meydanının yolunu bulabilmen bile mucize!" />
+		<string id="NEM_Bhvby5a" text="Kırıntı dilenen mızmız bir köpek gibi dövüşüyorsun!" />
+		<string id="NEM_6xteaDV" text="Paramparça hayallerinle ziyafet çekip sefaletinin tadını çıkaracağım!" />
+		<string id="NEM_74sEbNC" text="Stratejin aklın kadar cılız. Rezil olmaya hazırlan!" />
+		<string id="NEM_GuuBjDB" text="Son darbeyi indirmeden önce sürünüp merhamet dilenmeni zevkle izleyeceğim!" />
+		<string id="NEM_JGKCjvR" text="Soyun burada son buluyor, çünkü varlığının her izini bu diyardan sileceğim!" />
+		<string id="NEM_lrvoBHU" text="Yenilgin nesiller boyu anlatılacak, sonsuz beceriksizliğinin kanıtı olacak!" />
+		<string id="NEM_O034V0V" text="Savaş meydanını kanınla boyayacağım, acınası varlığından iz kalmayacak!" />
+		<string id="NEM_7fqtX2w" text="Yeteneklerin tereyağı bıçağı kadar keskin. Silahsız kalmaya hazırlan!" />
+		<string id="NEM_JHVzCMx" text="O kadar zayıfsın ki rüzgâr bile seni devirebilir!" />
+		<string id="NEM_STjoGj2" text="Adının sonsuza dek başarısızlık ve yenilgiyle anılmasını sağlayacağım!" />
+		<string id="NEM_fUqhf4g" text="Kılıcımı çekme zahmetine bile değmezsin!" />
+		<string id="NEM_NLdX7Bs" text="İnleyip merhamet dilenmeni zevkle izleyeceğim ama emin ol, sana acımayacağım!" />
+		<string id="NEM_T6BluZ7" text="Ataların beceriksizliğini görüp utançtan ağlıyor olmalı!" />
+		<string id="NEM_K1JrwmU" text="Cılız direnme çabaların beni eğlendiriyor. Boş umutlara daha ne kadar tutunacaksın?" />
+		<string id="NEM_dWvze27" text="Çekeceğin rezilliği hep hatırlatsın diye yüzüne bir gülümseme oyacağım!" />
+		<string id="NEM_VyNwjHZ" text="Savaş naraların, yenik bir ruhun feryadından başka bir şey değil!" />
+		<string id="NEM_UFgxF5I" text="Fatihinin önünde eğil!" />
+		<string id="NEM_mlJhqkB" text="Gerçek gücün karşısında titre!" />
+		<string id="NEM_37kChHV" text="Yenilgin kaçınılmaz!" />
+		<string id="NEM_T4oQ3rU" text="Sonunla yüzleşmeye hazırlan!" />
+		<string id="NEM_rIYObnT" text="Sana merhamet dilendireceğim!" />
+		<string id="NEM_dN8PCme" text="Gerçek bir savaşçının gücüne tanık ol!" />
+		<string id="NEM_RMmwR8W" text="Kafası kesilmiş tavuk gibi dövüşüyorsun—telaşlı ve şaşkın!" />
+		<string id="NEM_hJ265jZ" text="Sana öyle utanç verici bir yenilgi yaşatacağım ki ozan bile türküsünü yakmaz!" />
+		<string id="NEM_1ewtOsp" text="Yenilgin efsanelere konu olacak—çağlar boyu kamp ateşlerinin başında anlatılacak!" />
+		<string id="NEM_81iKplY" text="Kılıcım aşırı özgüveni dilimlemekte ustadır!" />
+		<string id="NEM_ieckzlL" text="Umarım zırhın, zafer hayallerin kadar sağlamdır!" />
+		<string id="NEM_FEmVrDF" text="Yenilgini öyle görkemli kılacağım ki tanrılar bile alkışlayacak!" />
+		<string id="NEM_mxZqCCv" text="Yenilgin, doğmak üzere olan güneş kadar yakın!" />
+		<string id="NEM_EgHvVkk" text="Trajik hikâyeni kılıcım yazıyor!" />
+		<string id="NEM_EFgH7DB" text="Seni tek elimle yeneceğim, öbür elimde de içkim olacak!" />
+		<string id="NEM_sVj0Nvg" text="Fırtınadaki bir korkuluk gibi hareket ediyorsun!" />
+		<string id="NEM_HiKz54n" text="Zırhın ne kadar ağırsa yenilgin de o kadar ağır olacak!" />
+		<string id="NEM_0XdLhDT" text="Savunman örümcek ağı kadar sağlam!" />
+		<string id="NEM_YNIyJs0" text="Korkak! Silahını bırak!" />
+		<string id="NEM_QbvVUSd" text="Cesaretin bir yaz esintisi kadar gelip geçici!" />
+		<string id="NEM_bhy4HVW" text="Yenilgini öyle görkemli kılacağım ki yıldızlar ağlayacak!" />
+		<string id="NEM_A4Fx0xL" text="Dişsiz bir ejderha gibisin—ısıramazsın, sadece böbürlenirsin!" />
+		<string id="NEM_DwNB9h9" text="Savunmanı gökyüzünü yaran bir şahin gibi yarıp geçeceğim!" />
+		<string id="NEM_uhOANCj" text="Havuç tarhındaki bir tavşan kadar korkutucusun!" />
+		<string id="NEM_GdXQNWt" text="Kan nehrinde yüzmeye hazırlan!" />
+		<string id="NEM_CGEXU0n" text="Karşımda durmaya cüret mi ediyorsun? Bin fırtınanın gazabıyla yüzleşmeye hazırlan!" />
+		<string id="NEM_WeLwGiJ" text="Zırhını yarıp korkak yüreğinle ziyafet çekeceğim!" />
+		<string id="NEM_KKjNeNR" text="Seni ne dehşetlerin beklediğini biliyor musun?!" />
+		<string id="NEM_Woudg80" text="Yaşarım, severim, katlederim ve halimden memnunum!" />
+		<string id="NEM_WPcHaBO" text="Akrabalarının ağıtları savaş meydanında yankılanacak!" />
+		<string id="NEM_hVvKgY4" text="Ne fark eder ki, kaybedecek yalnızca bir canım var!" />
+		<string id="NEM_2lUXlFR" text="Güç benimle olsun!" />
+		<string id="NEM_pqMYSZn" text="Karanlık yola bir kez girersen, kaderine sonsuza dek o hükmeder!" />
+		<string id="NEM_1EHsZTg" text="Korku karanlık tarafa giden yoldur! Korku öfkeye yol açar!" />
+		<string id="NEM_AD2a52t" text="Öfke nefrete yol açar! Nefret de acıya!" />
+		<string id="NEM_ThZ2PoV" text="Hiçbir piç ölerek kazanmadı! Karşısındaki zavallı aptal piçi öldürerek kazandı!" />
+		<string id="NEM_SWjYagC" text="Tanrılara saygı göster! Kadınını sev! Yurdunu savun!" />
+		<string id="NEM_ZtshmJu" text="Hiçbir şey için yaşa ya da bir şey için öl!" />
+		<string id="NEM_NnDWITF" text="Kılıçlarımızın çınlamasını duyacak ve neler yapabildiğimizi göreceksin!" />
+		<string id="NEM_4yPXfab" text="Savaş açan her adam, Tanrı&apos;nın kendi tarafında olduğuna inanır!" />
+		<string id="NEM_Ip2tZVY" text="Savaşın sonunu yalnızca ölüler görmüştür!" />
+		<string id="NEM_jyQkYox" text="Bu gece akşam yemeğini cehennemde yiyeceksin!" />
+		<string id="NEM_9xAdrEO" text="Emrimle cehennemi salıverin!" />
+		<string id="NEM_zutemUg" text="Kavgaları ben başlatmam! Ben bitiririm!" />
+		<string id="NEM_AWSNJEK" text="Hayatta yaptıklarımız sonsuzlukta yankılanır!" />
+		<string id="NEM_dOe27HG" text="Fedakârlığında hiçbir şan olmayacak!" />
+		<string id="NEM_EzqNf7m" text="Sana hiçbir şey vermeyeceğiz ama her şeyini alacağız!" />
+		<string id="NEM_Hm9jCLX" text="Bu çabuk bitecek! Hiç hoşuna gitmeyecek!" />
+		<string id="NEM_DW5ZIpH" text="Kalkanınla değil, kalkanının üstünde döneceksin!" />
+		<string id="NEM_3dkIJAM" text="Yanılmıyorsam, bizi çılgın bir dövüş bekliyor!" />
+		<string id="NEM_Cri1T5B" text="Ölmeye hazırlan!" />
+		<string id="NEM_nCnK3wH" text="Ezilmeye hazırlan!" />
+		<string id="NEM_BH4DSEG" text="Kurban edilmeye hazırlan!" />
+		<string id="NEM_YCqWw2g" text="Geri dön de yüzleş benimle!" />
+		<string id="NEM_5HDdlE6" text="Hemen teslim ol da canını kurtar!" />
+		<string id="NEM_7BsU30M" text="Sen kendine savaşçı mı diyorsun?" />
+		<string id="NEM_81Npe5c" text="Senden iyi dövüşen kundaktaki bebekler gördüm!" />
+		<string id="NEM_PmXIR06" text="Çabaların boşuna!" />
+		<string id="NEM_UIlXRS1" text="Elinden gelenin en iyisi bu mu?" />
+		<string id="NEM_vYdSgUV" text="Zavallı çelimsiz, yenilginin tadına bakmaya hazırlan!" />
+		<string id="NEM_tUotmFR" text="Sen savaş meydanında bir lekesin, kolayca silinirsin!" />
+		<string id="NEM_X7uD83D" text="Gözü bağlı bir çocuk gibi savuruyorsun!" />
+		<string id="NEM_r61E4nA" text="Yeteneklerin gülünç, tıpkı azmin gibi!" />
+		<string id="NEM_zgHY6RM" text="Hem umutlarını hem kemiklerini paramparça edeceğim!" />
+		<string id="NEM_Jae9DM3" text="Sen sıradan bir baş belasısın, yakında unutulup gideceksin!" />
+		<string id="NEM_aGEbpoV" text="Yenilgin kaçınılmaz, onu onurunla kabul et!" />
+		<string id="NEM_kmqHqUQ" text="Seni topuğumun altında bir böcek gibi ezeceğim!" />
+		<string id="NEM_vE9E2aP" text="Sendeleyen bir sarhoşun zarafetiyle dövüşüyorsun!" />
+		<string id="NEM_YIahc2D" text="Sen bir hayal kırıklığısın, kendi ataların için bile!" />
+		<string id="NEM_lPGmROx" text="Çabaların boşuna, nefes ve çelik israfı!" />
+		<string id="NEM_czk0bpm" text="Bana meydan okumaya cüret mi ediyorsun? Hızlı ve rezil bir yenilgiye hazırlan, ahmak!" />
+		<string id="NEM_2YiBrSx" text="Toprağı bağırsaklarınla süslemeye hazırım" />
+		<string id="NEM_dyMSAVD" text="Önemli olan tek şey hayatta kalmak!" />
+		<string id="NEM_pDe8Iuj" text="Sen kurt değilsin, terbiyesiz bir köpeksin sadece!" />
+		<string id="NEM_FNytI8Q" text="Kafatasın ganimet odamda harika görünecek!" />
+		<string id="NEM_bb8Nk9j" text="Bana kurnazlık taslama, seni lahana!" />
+		<string id="NEM_G3o2cBQ" text="İşini çabucak bitireceğim!" />
+		<string id="NEM_sW0xVBK" text="Seni lime lime edeceğim!" />
+		<string id="NEM_x7QXrKV" text="Henüz kimse beni durduramadı!" />
+		<string id="NEM_yKs2W2p" text="Senin aletin minicik!" />
+		<string id="NEM_gbUIj9x" text="Veletlerinin kafasını ısırıp koparcam! Kuşçuklarınınkini de! Köpeklerininkini de!" />
+		<string id="NEM_BTUZuAW" text="Seni şımarık taşak!" />
+		<string id="NEM_J7ZA6we" text="Omurganı götünden söküp çıkaracağım!" />
+		<string id="NEM_KmG4GHi" text="Kanını yahnime baharat diye katacağım!" />
+		<string id="NEM_VdzNpJR" text="Kemiklerinin iliğini emeceğim!" />
+		<string id="NEM_89BYMzC" text="Paramparça hayallerinle ziyafet çekip sefaletinin tadını çıkaracağım!" />
+		<string id="NEM_AVDbepT" text="Stratejin aklın kadar cılız. Rezil olmaya hazırlan!" />
+		<string id="NEM_1PctTra" text="Son darbeyi indirmeden önce sürünüp merhamet dilenmeni zevkle izleyeceğim!" />
+		<string id="NEM_W6Mtw2P" text="Soyun burada son buluyor, çünkü varlığının her izini bu diyardan sileceğim!" />
+		<string id="NEM_8MyzjoM" text="Yenilgin nesiller boyu anlatılacak, sonsuz beceriksizliğinin kanıtı olacak!" />
+		<string id="NEM_Ywe9x7N" text="Savaş meydanını kanınla boyayacağım, acınası varlığından iz kalmayacak!" />
+		<string id="NEM_C37mX1W" text="Yeteneklerin tereyağı bıçağı kadar keskin. Silahsız kalmaya hazırlan!" />
+		<string id="NEM_2gU2MFY" text="O kadar zayıfsın ki rüzgâr bile seni devirebilir!" />
+		<string id="NEM_odVZPsh" text="Adının sonsuza dek başarısızlık ve yenilgiyle anılmasını sağlayacağım!" />
+		<string id="NEM_kzAwFFj" text="Kılıcımı çekme zahmetine bile değmezsin!" />
+		<string id="NEM_BzIvPEk" text="İnleyip merhamet dilenmeni zevkle izleyeceğim ama emin ol, sana acımayacağım!" />
+		<string id="NEM_JYZdZKa" text="Ataların beceriksizliğini görüp utançtan ağlıyor olmalı!" />
+		<string id="NEM_VasMq3i" text="Cılız direnme çabaların beni eğlendiriyor. Boş umutlara daha ne kadar tutunacaksın?" />
+		<string id="NEM_A4OQEcL" text="Çekeceğin rezilliği hep hatırlatsın diye yüzüne bir gülümseme oyacağım!" />
+		<string id="NEM_Oak0bms" text="Savaş naraların, yenik bir ruhun feryadından başka bir şey değil!" />
+		<string id="NEM_tTV4xWs" text="Fatihinin önünde eğil!" />
+		<string id="NEM_31jKi6y" text="Gerçek gücün karşısında titre!" />
+		<string id="NEM_LXNyBIx" text="Yenilgin kaçınılmaz!" />
+		<string id="NEM_NzsswLP" text="Sonunla yüzleşmeye hazırlan!" />
+		<string id="NEM_CN0FAZT" text="Sana merhamet dilendireceğim!" />
+		<string id="NEM_EWB9Nfg" text="Gerçek bir savaşçının gücüne tanık ol!" />
+		<string id="NEM_FZp0qj2" text="Sen sıradan bir şövalye değilsin; yürüyen bir komedi gösterisisin!" />
+		<string id="NEM_C9iKu8C" text="Sabahları yanık et kokusuna bayılırım!" />
+		<string id="NEM_53VLb1I" text="Taktiklerin öyle karmakarışık ki şimdiye kadar kendi kendini yenmemene şaşırıyorum!" />
+		<string id="NEM_2NLMMdl" text="Sen sıradan bir şövalye değilsin; şövalyeliğin kâbususun!" />
+		<string id="NEM_bk2kOsm" text="Tavus kuşu gibisin—gösterişi çok, özü yok!" />
+		<string id="NEM_zX15Klg" text="Cesaretin su birikintisi gibi—sığ ve çabucak buharlaşıyor!" />
+		<string id="NEM_4UwOObP" text="Ülkeni işgal edip küle çevireceğim!" />
+		<string id="NEM_wSS8yGy" text="Tanrı bana seni bu beladan kurtaramayacağını söylüyor!" />
+		<string id="NEM_bIzCbWK" text="Bugün öleceksin!" />
+		<string id="NEM_bc4QTU5" text="Kafanı vida gibi söküp boynundan aşağı işimi göreceğim!" />
+		<string id="NEM_EHawv8j" text="Ben savaş için dua eden bir ölüm rahibiyim!" />
+		<string id="NEM_qRBODUE" text="Sen bu topraklardaki en aşağılık yaratıksın!" />
+		<string id="NEM_esCrdSv" text="Sen dağınık bir amfibi boku parçasından başka bir şey değilsin!" />
+		<string id="NEM_BouH7zW" text="Bence sen ömrün boyunca korkup durdun!" />
+		<string id="NEM_DKebVi2" text="Bazen canımın istediğini yaparım! Geri kalan zamanlarda da yapmam gerekeni!" />
+		<string id="NEM_tjlD2RE" text="Güç ve onur!" />
+		<string id="NEM_4FNyB4T" text="Ne zaman yenildiğini bilmelisin!" />
+		<string id="NEM_MMr26tM" text="Öyle korkmuşsun ki kemiklerin takırdıyor!" />
+		<string id="NEM_ktebJ2f" text="Kolay kolay ölmüyorsun, değil mi?!" />
+		<string id="NEM_vWdAkaO" text="Ölmek için can attığını görüyorum!" />
+		<string id="NEM_RTClmGe" text="Orası talim değil, savaş!" />
+		<string id="NEM_3ZDBBcw" text="Zafer, ona en çok ve en uzun süre inananındır!" />
+		<string id="NEM_ctXNijG" text="Tanrılar kurtları tepelerde, kadınları da yataklarımızda tutsun!" />
+		<string id="NEM_dcr1Sez" text="Vaktim dolmadan önce cesedine tepeden bakıp gülümseyeceğim!" />
+		<string id="NEM_CClRRS7" text="Kargaları görüyor musun? Daha önce hiç lord eti tatmadılar!" />
+		<string id="NEM_MqR6E7H" text="Uzun, sıkıcı ve renksiz bir hayat yaşamayacaksın!" />
+		<string id="NEM_TRgH7uS" text="Eh, ben buraya kıçını tekmelemeye geldim!" />
+		<string id="NEM_OOTarqH" text="Çok sessizsin! Haşhaşla mı kafayı buldun?" />
+		<string id="NEM_6IdDjsO" text="Hiçbir şey bitmedi! Hiçbir şey!" />
+		<string id="NEM_KmiMrMD" text="Üstüme gelme, yoksa sana inanamayacağın bir savaş yaşatırım!" />
+		<string id="NEM_t9Vn7kA" text="Senin burada ne işin var be?!" />
+		<string id="NEM_TAMnNXA" text="Senin görevin beni öldürmek. Benimki ise önce seni öldürmek. Ve ben bu işte iyiyim!" />
+		<string id="NEM_UHWhxTF" text="Ben sadece işimi yapmaya çalışıyorum!" />
+		<string id="NEM_GE7IJCD" text="Seni öldürmekte sakınca görmem ama bunun için ter dökersem kahrolayım!" />
+		<string id="NEM_OvciI4V" text="Bana piç dediğini duydum mu, duymadım mı?!" />
+		<string id="NEM_TgCb1En" text="Bir cenaze olacağını tahmin etmiştim... Seninki!" />
+		<string id="NEM_brgpphc" text="Neden hâlâ dua etmeye başlamadın?!" />
+		<string id="NEM_wC1Zlab" text="Buna ne dersin? Gözüne sivri bir sopa sokmayı teklif ediyorum!" />
+		<string id="NEM_FcHfCfs" text="Herkesin bir kere enayi olmaya hakkı vardır!" />
+		<string id="NEM_2A2nw9c" text="İşaret verdiğimde ölmeye hazır ol!" />
+		<string id="NEM_Ic3S1ur" text="Bu dövüş bitmeden seni öldüreceğim!" />
+		<string id="NEM_BwNdlfo" text="Dişlerini tek tek sökeceğim!" />
+		<string id="NEM_woJQHvK" text="Herkes bir gün ölür!" />
+		<string id="NEM_RlYVUDu" text="Kapa çeneni ve acıya katlan!" />
+		<string id="NEM_9feHQXT" text="Ölmeye hazırlan!" />
+		<string id="NEM_hRXSy5z" text="Ezilmeye hazırlan!" />
+		<string id="NEM_2FOkvyi" text="Kurban edilmeye hazırlan!" />
+		<string id="NEM_0g9qAG6" text="Geri dön de yüzleş benimle!" />
+		<string id="NEM_lO8DSdY" text="Hemen teslim ol da canını kurtar!" />
+		<string id="NEM_35JuuV8" text="Sen kendine savaşçı mı diyorsun?" />
+		<string id="NEM_H6MAYuP" text="Senden iyi dövüşen kundaktaki bebekler gördüm!" />
+		<string id="NEM_hlnPcYI" text="Çabaların boşuna!" />
+		<string id="NEM_xLvn2nR" text="Elinden gelenin en iyisi bu mu?" />
+		<string id="NEM_TTp3RdE" text="Zavallı çelimsiz, yenilginin tadına bakmaya hazırlan!" />
+		<string id="NEM_PvIHtjC" text="Ölümlülüğünle yüzleş!" />
+		<string id="NEM_fP6xAdp" text="Yerle bir olmaya hazır ol!" />
+		<string id="NEM_gT0vGAr" text="Kaderin mühürlendi, kurban edilmeye yazgılısın!" />
+		<string id="NEM_i5pRwaO" text="Kaçma, gerçek bir savaşçı gibi karşıma çık!" />
+		<string id="NEM_KYv7yNn" text="Hemen boyun eğ de varlığından geriye kalanı kurtar!" />
+		<string id="NEM_vU1Jsxo" text="Savaşçı mı? Sen bir rezaletsin!" />
+		<string id="NEM_KZzjy5L" text="Senden hızlı giden salyangozlar gördüm!" />
+		<string id="NEM_iOxVDQC" text="İstediğin kadar uğraş, sonuç değişmeyecek!" />
+		<string id="NEM_47BhB3J" text="Yapabileceklerin bu kadar mı?" />
+		<string id="NEM_PmKisOM" text="Zavallı ahmak, yenilgin kaçınılmaz!" />
+		<string id="NEM_YhwjoF6" text="Bana meydan okumaya cüret mi ediyorsun? Hızlı ve rezil bir yenilgiye hazırlan, ahmak!" />
+		<string id="NEM_7Ktiuvz" text="Görünüşe bakılırsa ninem bile senden sert vurur!" />
+		<string id="NEM_kdTPCqF" text="Sizin gibi sefillerden daha becerikli çiftlik hayvanlarıyla karşılaştım ben!" />
+		<string id="NEM_E3FIA4g" text="Seni önemsiz bir haşere gibi savaş meydanından sileceğim!" />
+		<string id="NEM_zrSuAAl" text="Hakaretlerin de dövüşün kadar cılız!" />
+		<string id="NEM_3TxNBTe" text="Yenilginle coşacak ve zaferin tadını çıkaracağım!" />
+		<string id="NEM_Ry21c84" text="Kaderin pençesinden kaçamazsın!" />
+		<string id="NEM_k6DTEum" text="Tamamen yok olmaya hazırlan!" />
+		<string id="NEM_rGVhA12" text="Ölümün seni bekliyor, gecedeki bir gölge gibi!" />
+		<string id="NEM_6LRnjXA" text="Cesaretin varsa meydan oku, ama sonu hüzünle biter!" />
+		<string id="NEM_JFmyidl" text="Yenilgin tarihin sayfalarına kazınacak!" />
+		<string id="NEM_P5DDUw8" text="Sen kaderin oyununda sıradan bir piyonsun!" />
+		<string id="NEM_JbBmL4a" text="Cılız çabalarınla birlikte ruhunu da ezeceğim!" />
+		<string id="NEM_S2bg3YT" text="Hemen teslim ol da daha fazla rezil olma!" />
+		<string id="NEM_wbF0hi6" text="Yeteneklerin en iyi ihtimalle gülünç!" />
+		<string id="NEM_1mw9mta" text="Gerçek bir savaşçı senin gibi çökmezdi!" />
+		<string id="NEM_VWu51uQ" text="Üstün kudretime denk değilsin!" />
+		<string id="NEM_lZPfDTg" text="Yenilgin bir rezillik senfonisi olacak!" />
+		<string id="NEM_zzAG0xd" text="Fırtına öncesi titreyen bir mum gibisin!" />
+		<string id="NEM_PbxO4FC" text="Cam gibi tuzla buz olmaya hazırlan!" />
+		<string id="NEM_jWAm0Ne" text="Direnişin kaçınılmaz olanı yalnızca geciktiriyor!" />
+		<string id="NEM_aGouY1P" text="Toplayabildiğin en iyi şey bu mu? Ne hayal kırıklığı!" />
+		<string id="NEM_2QU8D37" text="Kibrin sonun olacak!" />
+		<string id="NEM_HUR4vBv" text="Yoluma çıktığına pişman edeceğim seni!" />
+		<string id="NEM_6jgY3Jw" text="Zayıf iraden seni yıkacak!" />
+		<string id="NEM_UtM98WF" text="Gerçek gücün karşısında sen bir hiçsin!" />
+		<string id="NEM_V8iU8ot" text="Kabadayılığın beceriksizliğini gizliyor!" />
+		<string id="NEM_If96fpR" text="Acınası hakaretlerin seni yenilgiden kurtarmayacak!" />
+		<string id="NEM_6EOkrt5" text="Sen gelip geçici bir oyalanmadan başka bir şey değilsin!" />
+		<string id="NEM_iwQmA1W" text="Annen bir hamster, baban da mürver kokuyor!" />
+		<string id="NEM_E55qHmS" text="Merhamet dilendiğin anın tadını çıkaracağım!" />
+		<string id="NEM_8mX4qyr" text="Sonun yakın ve artık kimse seni kurtaramaz!" />
+		<string id="NEM_DKetHFP" text="Dövüş tarzın bir şaka, bir savaşçıya hiç yakışmıyor!" />
+		<string id="NEM_jjAEzuM" text="Sana sözlerini yenilginle birlikte yutturacağım!" />
+		<string id="NEM_lTIKkjJ" text="Kaderin mühürlendi, direnmek boşuna!" />
+		<string id="NEM_tpglUTb" text="Amansız takibimden saklanacak yer yok!" />
+		<string id="NEM_E615DZQ" text="Çabaların, kükreyen bir yangına karşı bir mum gibi!" />
+		<string id="NEM_9PATPhN" text="Güneş görmeyen bir çiçek gibi solacaksın!" />
+		<string id="NEM_eH732ki" text="Sahte kabadayılığını yıkmaktan zevk alacağım!" />
+		<string id="NEM_sjygpXl" text="Zayıf azmin kumdan bir kale gibi çöküyor!" />
+		<string id="NEM_PTngBxj" text="Bir titanın kudreti karşısında sıradan bir böceksin!" />
+		<string id="NEM_2DLpN1m" text="Diğerleri gibi yenilmeye hazırlan!" />
+		<string id="NEM_Ugfz9Xz" text="Direnişin geçip giden bir esinti kadar kısa ömürlü!" />
+		<string id="NEM_rQVfgze" text="Büyüklük hayallerini paramparça edeceğim!" />
+		<string id="NEM_cW0nyGD" text="Yenilgin bir rezillik gösterisi olacak!" />
+		<string id="NEM_7kOYbpn" text="Kaderin ayaklarımın dibindeki tozda yatıyor!" />
+		<string id="NEM_cSOSaTu" text="Benim çalgımla oynayan bir kukla gibisin!" />
+		<string id="NEM_g7hmNU5" text="Gerçek bir fatihin gazabıyla yüzleşmeye hazırlan!" />
+		<string id="NEM_dgjxHgU" text="Gece göğünde sönmekte olan bir yıldızdan ibaretsin!" />
+		<string id="NEM_3hYan0M" text="Cılız direnme çabaların gülünç!" />
+		<string id="NEM_AheZYuQ" text="Sefaletinle coşacak, yenilginde yıkanacağım!" />
+		<string id="NEM_0axl1jX" text="Seni ezmek için harcanacak zahmete bile değmezsin!" />
+		<string id="NEM_TjtS7N7" text="Zayıflığın dövüş sanatına sürülmüş bir leke!" />
+		<string id="NEM_u1Jxpam" text="Dünyanın başarısızlığını hatırlamasını sağlayacağım!" />
+		<string id="NEM_4CSIvwq" text="Büyüklük kuruntuların sonun olacak!" />
+		<string id="NEM_80ngWmA" text="Kaderin rüzgârlarında sıradan bir fısıltısın!" />
+		<string id="NEM_WcKds7g" text="Hesap verme anına hazırlan!" />
+		<string id="NEM_BXchOBb" text="Kılıcımın etrafında vızıldayan bir sinek gibisin—sinir bozucu ama kolayca ezilir!" />
+		<string id="NEM_iY78xVC" text="Ateşsiz bir ejderha gibisin—esip gürlemekten başka bir şey yapamazsın!" />
+		<string id="NEM_2H3rZ7G" text="Hokkabazlık yapmaya çalışan sarhoş bir ozan gibi dövüşüyorsun!" />
+		<string id="NEM_3624ieD" text="Her insan ölür, ama her insan gerçekten yaşamaz!" />
+		<string id="NEM_LEH9aX7" text="Kendi usulünce veda et!" />
+		<string id="NEM_yWiDsdK" text="Sence bu krallığı kim yönetecek?" />
+		<string id="NEM_dAFIW6g" text="Silahını kullanmayı öğren!" />
+		<string id="NEM_Bvhinqg" text="Barış içinde yaşayabilseydim, yaşardım!" />
+		<string id="NEM_CYvZ2Wf" text="Öldürmem gerekiyor, ben de öldürüyorum!" />
+		<string id="NEM_n1DCkwi" text="Ölüm hepimize gülümser! İnsanın yapabileceği tek şey ona gülümseyerek karşılık vermektir!" />
+		<string id="NEM_NbA5O7v" text="Hey asker, burada komutanın kim olduğunu biliyor musun?" />
+		<string id="NEM_6beIqyo" text="Dehşet... Dehşet!" />
+		<string id="NEM_ZDJDups" text="Sen benim canımı yakamayacaksın, ben senin canını yakacağım!" />
+		<string id="NEM_btaVpra" text="Bugün kıyamet günü!" />
+		<string id="NEM_EKa1HsD" text="Duymuşsundur herhalde, biz esir falan almayız!" />
+		<string id="NEM_SeUymj9" text="Yakında bitecek. Ama bitmeden önce senin ölmen gerekecek!" />
+		<string id="NEM_8nG5FSU" text="Düşmanın hata yaparken asla sözünü kesme. Bu kabalıktır!" />
+		<string id="NEM_EqtseBq" text="Seni yakalayıp kafese kapatacağım!" />
+		<string id="NEM_2fviLNl" text="Çeliğim etinle tanışacak!" />
+		<string id="NEM_uoHKvAB" text="Ölümle ahit yaptın, cehennemle de anlaştın!" />
+		<string id="NEM_2Z5k6kX" text="Öleceksin! Farkında değil misin? Göremiyor musun?" />
+		<string id="NEM_ABXAvHA" text="Doğum sancısı çeken dişi bir su aygırı gibi hareket ediyorsun!" />
+		<string id="NEM_bdiTucC" text="Dizlerinin üstünde olmalısın!" />
+		<string id="NEM_RIRB5cw" text="Ölmeye hazırlan!" />
+		<string id="NEM_Kfq54Tf" text="Ezilmeye hazırlan!" />
+		<string id="NEM_9bAOeTh" text="Kurban edilmeye hazırlan!" />
+		<string id="NEM_QDB8v0s" text="Geri dön de yüzleş benimle!" />
+		<string id="NEM_xgavq7M" text="Hemen teslim ol da canını kurtar!" />
+		<string id="NEM_7EjnRIc" text="Sen kendine savaşçı mı diyorsun?" />
+		<string id="NEM_eBN9FSD" text="Senden iyi dövüşen kundaktaki bebekler gördüm!" />
+		<string id="NEM_WH37Mxr" text="Çabaların boşuna!" />
+		<string id="NEM_xkAaIgb" text="Elinden gelenin en iyisi bu mu?" />
+		<string id="NEM_QWXIyRl" text="Zavallı çelimsiz, yenilginin tadına bakmaya hazırlan!" />
+		<string id="NEM_hXfmD4I" text="Dikkat et, çünkü ben karşı koyamayacağın durdurulamaz güçüm!" />
+		<string id="NEM_B35cGGU" text="Tek gerçek hükümdarın kudreti karşısında titre!" />
+		<string id="NEM_zVh4uTH" text="Yaklaşan çöküşünden kaçış yok!" />
+		<string id="NEM_1sZ2cbi" text="Ölümünün kesinliğini kabullen!" />
+		<string id="NEM_t7U1Sye" text="Sana merhamet dilendireceğim ama merhamet görmeyeceksin!" />
+		<string id="NEM_NeFyFxG" text="Hükmetmek için doğmuş bir savaşçının ustalığını seyret!" />
+		<string id="NEM_99QdHZe" text="Boş direnişin zaferimin şanını yalnızca artırıyor!" />
+		<string id="NEM_KPafec0" text="Bu savaşta kaderini sonsuza dek mühürleyeceğim!" />
+		<string id="NEM_qLvJgXB" text="Cılız yeteneklerinin eşsiz kudretime karşı hiç şansı yok!" />
+		<string id="NEM_kT5OQFU" text="Benimle yüzleşmeye cüretin varsa cesaretini topla!" />
+		<string id="NEM_hK4VY9I" text="Bana meydan okumaya cüret mi ediyorsun? Hızlı ve rezil bir yenilgiye hazırlan, ahmak!" />
+		<string id="NEM_bqni67H" text="Görünüşe bakılırsa ninem bile senden sert vurur!" />
+		<string id="NEM_Uz9NkBd" text="Sizin gibi sefillerden daha becerikli çiftlik hayvanlarıyla karşılaştım ben!" />
+		<string id="NEM_6YkEzmU" text="Seni önemsiz bir haşere gibi savaş meydanından sileceğim!" />
+		<string id="NEM_e4C2C2S" text="Kalıntılarını yenilgi tarlalarına saçacağım!" />
+		<string id="NEM_2yETvor" text="Varlığın, yüceliğe giden yolumda bir lekeden ibaret!" />
+		<string id="NEM_t4fA6bU" text="Önümde yere kapan, belki canın bağışlanır!" />
+		<string id="NEM_bTWlcbz" text="Karşında duran üstünlüğe boyun eğ!" />
+		<string id="NEM_66VXNwd" text="Gücümün gerçek boyutuna tanık olurken korkudan titre!" />
+		<string id="NEM_05H5TB2" text="Senin için ördüğüm kaderden kaçış yok!" />
+		<string id="NEM_8eQuoCb" text="Kendi yıkımının uçurumuyla yüzleşmeye hazırlan!" />
+		<string id="NEM_5wCGgHG" text="Merhamet yakarışların yenilginin gürültüsünde boğulacak!" />
+		<string id="NEM_NiPGhg4" text="Korku nedir bilmeyen bir savaşçının yılmaz ruhuna tanık ol!" />
+		<string id="NEM_SXJfrCv" text="Direnişin, kaçınılmaz olana karşı boş bir mücadele!" />
+		<string id="NEM_W8STzop" text="Bu karşılaşma acınası varlığının sonu olacak!" />
+		<string id="NEM_pp2q2MD" text="Cılız yeteneklerin durdurulamaz kudretim karşısında un ufak olacak!" />
+		<string id="NEM_xTVUzeZ" text="Cesaretin varsa dur ve sonunla yüzleş!" />
+		<string id="NEM_cvpKT03" text="Seni küle çevireceğim, tarihin sayfalarında silik bir anı olacaksın!" />
+		<string id="NEM_PMIGBrr" text="Önemsizliğin, büyüklüğümün gölgesinde iyice göze batıyor!" />
+		<string id="NEM_39YLGLz" text="Bu diyarın hükümdarının önünde diz çök, yoksa tamamen yok olursun!" />
+		<string id="NEM_3orWnhW" text="Kaderin dalgaları sana karşı dönerken titre!" />
+		<string id="NEM_CZ5vyWh" text="Gururundan geriye kalan her şeyi silip süpürecek fırtına benim!" />
+		<string id="NEM_jCzcY1E" text="Boş yere kafa tutman umutsuzluğunu yalnızca derinleştiriyor!" />
+		<string id="NEM_Ajtq96S" text="Yenilginin hikâyesini ona tanık olan herkesin aklına kazıyacağım!" />
+		<string id="NEM_9kHcmbP" text="Direnişin fırtınaya karşı titreyen bir mum gibi!" />
+		<string id="NEM_4roDHpB" text="Kendi ölümünün uçurumuna bak, çünkü yaklaşıyor!" />
+		<string id="NEM_fqPgYjs" text="Önümde eğil, çünkü ben durdurulamaz fethin ta kendisiyim!" />
+		<string id="NEM_To6JFNf" text="Yokluğun eşiğinde duruyorsun, elimde bir kuklasın sadece!" />
+		<string id="NEM_kWnQUch" text="Attığın her adım seni nihai çöküşüne biraz daha yaklaştırıyor!" />
+		<string id="NEM_uruBN7j" text="Annen bir hamster, baban da mürver kokuyor!" />
+		<string id="NEM_mOqZWL0" text="Evrenin kendisi bile kudretim karşısında titriyor, sen de istisna değilsin!" />
+		<string id="NEM_EFVUqbL" text="Cesaretin sadece bir maske, seni kaderinden koruyamaz!" />
+		<string id="NEM_wMCQKsS" text="Bir can simidi umuduyla saman çöplerine tutunuyorsun ama boşuna!" />
+		<string id="NEM_HjK8ZZE" text="Güç diyarında, tanrılar arasında sıradan bir ölümlüsün!" />
+		<string id="NEM_1Jsf0R6" text="Kaderin kılıcı başının üstünde asılı, inmeye hazır!" />
+		<string id="NEM_xwW67Mq" text="Şimdi dimdik durabilirsin ama yakında teslim olup diz çökeceksin!" />
+		<string id="NEM_AU5jWyG" text="Kabadayılığın, her şeyi yutan bir cehennem ateşi karşısında cılız bir kıvılcım!" />
+		<string id="NEM_qreUPFd" text="Hayatın büyük tiyatrosunda trajik başkahramanı oynuyorsun!" />
+		<string id="NEM_amGjWBQ" text="Yenilgin gelecek nesillere ibretlik bir hikâye olacak!" />
+		<string id="NEM_vUzuLYs" text="Ben kaderin mimarıyım ve senin kaderin yenilmek!" />
+		<string id="NEM_oVIvMtr" text="Göksel varlıklar bile ölümünü düşündükçe ürperiyor!" />
+		<string id="NEM_NvuqAVs" text="Felaketin uçurumunda yürüyorsun ve geri dönüş yok!" />
+		<string id="NEM_LBeFuqI" text="Yenilginin gecesi ruhunu sararken direncin tükeniyor!" />
+		<string id="NEM_kp0zb5v" text="Kavrayamayacağın güçlerin oynattığı kozmik oyunda bir piyonsun!" />
+		<string id="NEM_OkerbjU" text="Yalnızca yiğitliğin seni yenilginin pençesinden korumaya yetmez!" />
+		<string id="NEM_MmUcqpu" text="Zafer hayallerin yükselen dalgalar karşısında kumdan bir kale gibi yıkılıyor!" />
+		<string id="NEM_GF5iC34" text="Güç ve fetih diyarında sen gelip geçici bir gölgesin." />
+		<string id="NEM_8TvJK9k" text="Öleceksin! Öl! Ölüm seni bekliyor!" />
+		<string id="NEM_oTa5RmE" text="Annenin bana ne kadar iyi davrandığını unutur, seni derin derin keserim!" />
+		<string id="NEM_g8WGHK7" text="Benim çok özel yeteneklerim var!" />
+		<string id="NEM_ZKjafC4" text="Anneni güzel bir akşam yemeğine çıkaracağım ve bir daha yüzüne bakmayacağım!" />
+		<string id="NEM_d37pqKp" text="Tanrısal bir ateş fırtınası gibi üstüne yağacağım!" />
+		<string id="NEM_J7mnCAy" text="Seni katledeceğim! Seni darmadağın edeceğim!" />
+		<string id="NEM_sXoWNGy" text="Yanlış adama bulaştın!" />
+		<string id="NEM_jDncjMW" text="Üstüme gelme, yoksa sana inanamayacağın bir savaş yaşatırım. Bırak artık. Bırak!" />
+		<string id="NEM_xgATYvK" text="Kanını akıtırım, hiç ses çıkarmadan. Seni burada bırakırım. Anladın mı?" />
+		<string id="NEM_LEncB6J" text="O lord kıçını yere sereceğim!" />
+		<string id="NEM_UL3q9Go" text="Suratındaki o aptal sırıtmayı silmen için sana üç saniye veriyorum!" />
+		<string id="NEM_UJDzOct" text="Sana kaldırabileceğinden fazlasını vereceğim!" />
+		<string id="NEM_QiLSLz4" text="Ruhunu paramparça edeceğim!" />
+		<string id="NEM_XLTZOQ7" text="Seni kasığından gırtlağına kadar yaracağım!" />
+		<string id="NEM_o0FsqIm" text="Yıldızları kanınla yıkayacağım!" />
+		<string id="NEM_JSk7rmE" text="Kaybetmenin ne demek olduğunu öğreneceksin!" />
+		<string id="NEM_HtGWK9X" text="Yıldırım çarpan bir kurbağaya ne olur, bilmek ister misin?!" />
+		<string id="NEM_LziUE4j" text="Gözüne toprak sokacağım!" />
+		<string id="NEM_wjJb5VL" text="Sallayacağım tek şey, ağlayan annenin önünde sopanın ucundaki kafan olacak!" />
+		<string id="NEM_m3demRN" text="Hiç kırık parmaklarla dişlerini topladın mı?" />
+		<string id="NEM_7wAeV2M" text="Acının ne olduğunu henüz bilmiyorsun! Öğreneceksin!" />
+		<string id="NEM_KCVBbJn" text="Seni almaya geliyorum!" />
+		<string id="NEM_1hPgvl8" text="Ensende de gözlerin olsa iyi olur, seni pislik herif!" />
+		<string id="NEM_XmxxyD1" text="Kıçında kurtlar gezinene kadar uyumayacağım!" />
+		<string id="NEM_OkAENHv" text="Göz kapaklarını ikiye yaracağım ki suratına bıçak saplarken gözünü kırpmayasın!" />
+		<string id="NEM_4e1JBV8" text="Seni kurtaracak tek şey seni bulamamam... ve ben seni çoktan buldum!" />
+		<string id="NEM_lQWrCs1" text="Kıçını duvara çivileyeceğim!" />
+		<string id="NEM_9BNZviu" text="Suratında bir delik açıp sonra içeri girer, bebek gibi uyurum!" />
+		<string id="NEM_gHURXNc" text="Bir şeyler keseceğim! Ve söz veriyorum, yokluğunu çok hissedeceğin şeyler olacak!" />
+		<string id="NEM_xYejyyz" text="Senin gibi pislikleri kahvaltıda yerim!" />
+		<string id="NEM_tclxB4j" text="Bunu düşünmek bana zevk vermiyor ama ağlayarak öleceksin!" />
+		<string id="NEM_qzgIvDt" text="Seni öyle fena yakacağım ki keşke çocukken ölseydim diyeceksin!" />
+		<string id="NEM_RLvhKO1" text="Hadi! Günümü güzelleştir!" />
+		<string id="NEM_xk8A5Uu" text="Sen pis bir piçsin, bir domuzla bir orospunun evladısın!" />
+		<string id="NEM_NwPwc6k" text="Çürük peynirden beter kokuyorsun!" />
+		<string id="NEM_L67dZ0M" text="Sefil sıçan! Soyun kılıcımın tek bir savuruşuyla silinecek!" />
+		<string id="NEM_axLqUce" text="Omurgasız karakurbağası! Kudretim karşısında yerlerde sürün ya da bataklığına geri dön!" />
+		<string id="NEM_6wZCElo" text="Her dakika daha beter dövüşüyorsun, şu anda sanki yarın olmuş gibi dövüşüyorsun!" />
+		<string id="NEM_8kXHXZ0" text="Sen insan kılığına girmiş bir katılım belgesisin!" />
+		<string id="NEM_KGP9yn6" text="Giydiğin elbiselerle kıçımı sileceğim!" />
+		<string id="NEM_8eqPXVS" text="Bira imalathanesinde bile bir içki âlemi düzenleyemezsin!" />
+		<string id="NEM_aOn84TA" text="Sana adap öğreteceğim! Seni aşağılık bok parçası!" />
+		<string id="NEM_u8DVEyG" text="Anneni, kız kardeşlerini ve kızlarını bir deveye takas edeceğim!" />
+		<string id="NEM_mfI9lJR" text="Sen bir hırsız, bir soyguncu ve bir katilsin! Ne yasan var, ne adaletin, ne ahlakın!" />
+		<string id="NEM_kL5PGj6" text="Suratın kör bir ayakkabıcının başparmağına benziyor!" />
+		<string id="NEM_zRhDQic" text="Hiçbir yüzü unutmam ama bu sefer bir istisna yapacağım!" />
+		<string id="NEM_3rV4fBA" text="Baban seni bir çoraba boşaltmalıydı!" />
+		<string id="NEM_p9jdjSi" text="Sen uyuz bir köpeksin, pireli bir itsin! Seni köpek gibi tekmeleyeceğim, neysen o!" />
+		<string id="NEM_7PfBlfO" text="Tanrı ağzına diş koyarken gayet iyi bir göt deliğini harcamış!" />
+		<string id="NEM_C1fCFuh" text="Bahse girerim, arkadaşları seni sorunca annenle baban konuyu değiştiriyordur!" />
+		<string id="NEM_TW7OrXE" text="Sen geçmişsin, köhnesin, modası geçmişsin! Sonsuza dek yıkılacaksın!" />
+		<string id="NEM_rXjeqP7" text="Şeytanın göt deliğinden daha çirkinsin!" />
+		<string id="NEM_nPOsRtc" text="Sana cehenneme git derdim ama seni bir daha asla görmek istemiyorum!" />
+		<string id="NEM_TIHWw94" text="Kafatasını ikiye yaracağım ve beynini havaya uçuracağım!" />
+		<string id="NEM_oTrS2kt" text="Seni yaradanına kavuşturacağım ve cehennem ateşinde yanarken kahkahalarla güleceğim!" />
+		<string id="NEM_K0DWQdn" text="Annen hakkında bir şaka yapardım ama ineklere saygısızlık dinime aykırı!" />
+		<string id="NEM_8fW9goU" text="Sen zehirli bir örümceksin, yalan ağları örüyorsun! Ağlarını yırtıp gerçek yüzünü ortaya çıkaracağım!" />
+		<string id="NEM_4pFsSxV" text="Tavşan gibi kaçacak, bebek gibi ağlayacaksın!" />
+		<string id="NEM_iVaMz5K" text="Sen rakipsin, hasımsın, düşmansın! Beni zafere taşıyacaksın!" />
+		<string id="NEM_EXHUYsu" text="Kendi köpeğin bile seni sevmiyor!" />
+		<string id="NEM_aZD6WmD" text="Trüf mantarı koklarken memelerin yerde sürünüyor mu?" />
+		<string id="NEM_mSfpnEl" text="Cenazene ancak üç beş kişi gelecek!" />
+		<string id="NEM_zwxCclX" text="Yeterli olduğun kuruntusundan muzdarip görünüyorsun!" />
+		<string id="NEM_yHR5iin" text="Sen yavaş değilsin. Sadece herkes kadar hızlı değilsin!" />
+		<string id="NEM_omTeFsn" text="Hâlâ kendini öldürmemiş olmana inanamıyorum!" />
+		<string id="NEM_0CdAWxX" text="Annen öyle tembel ve dümdüz ki ondan daha az çalışan tek şey sutyeni!" />
+		<string id="NEM_3D6MXL6" text="Yeteneklerin kırık bir ok kadar işe yaramaz!" />
+		<string id="NEM_8xCcaYz" text="Sana amcık derdim ama sende ne o derinlik var ne o sıcaklık!" />
+		<string id="NEM_CtTlkx5" text="Mükemmel olmayabilirim ama en azından sen değilim!" />
+		<string id="NEM_RkQvhb5" text="Sen değersiz bir delikler yığınısın!" />
+		<string id="NEM_uBR0dtp" text="Goblin gibi görünüyorsun, sümüklü böcek kadar iğrençsin!" />
+		<string id="NEM_kSxa2T0" text="Zekân bir bok böceğinin aklı kadar kıt!" />
+		<string id="NEM_icSYgpO" text="Mezarının üstünde, derinden yapılmış bir davulu çalarak dans edeceğim!" />
+		<string id="NEM_NL9jLFE" text="Çöldeki bir deniz feneri gibisin: parlak ama pek işe yaramaz!" />
+		<string id="NEM_SByXKZH" text="Ne onurun var, ne cesaretin, ne de yeteneğin!" />
+		<string id="NEM_gBKwLc7" text="Ölümünü ayakkabımın altındaki toz kadar önemsiyorum!" />
+		<string id="NEM_yX3iWQs" text="Aptallık suç değil! Serbestsin, gidebilirsin!" />
+		<string id="NEM_RxV7fwP" text="Balayında el işiyle yetinmek kadar havalısın!" />
+		<string id="NEM_B31DnsB" text="Parlak zırhlı domuz! Ataların boş direnişinin utancından ağlıyor!" />
+		<string id="NEM_mv1DLZt" text="Topuğuna talimat yazılmış olsa bile çizmeden çiş dökmeyi beceremezsin!" />
+		<string id="NEM_B0MUOM3" text="Kişiliğin bir trolün kokusu kadar itici!" />
+		<string id="NEM_Dx3tye3" text="Öyle beceriksizsin ki yere taş atsan ıskalarsın!" />
+		<string id="NEM_Q2WFCwy" text="Annenle baban seni ormanda yalnız bırakmadı, çünkü ayılar bok yemez!" />
+		<string id="NEM_oC69wym" text="Galiba göründüğün kadar aptal değilsin. Nasıl olabilirsin ki?!" />
+		<string id="NEM_L3J4l3B" text="Sen avsın, hedefsin, kurbansın! Kendi sonunu kendin hazırladın!" />
+		<string id="NEM_eKgjWxp" text="Elimde bir kova ılık çişle yanından geçerken alev alev yandığını görsem, yürümeye devam ederdim!" />
+		<string id="NEM_cOwj7vt" text="Sen bir sapkın, bir kâfir ve bir günahkârsın! Ne inancın var, ne umudun, ne sevgin!" />
+		<string id="NEM_pjtkKCT" text="İçindeki bokun miktarını görse lağım çukuru bile kıskanırdı!" />
+		<string id="NEM_S5GpMqD" text="Seni dağ başında yaşayan, kuzenini siken gerizekalı!" />
+		<string id="NEM_azezqUn" text="Suratın, biri orman yangınını çatalla söndürmeye çalışmış gibi görünüyor!" />
+		<string id="NEM_B3iE661" text="Zavallı ahmak! Varlığın bile dövüşün asaletini kirletiyor!" />
+		<string id="NEM_TDn1Fpx" text="Önümde eğil, belki önemsiz adın unutulmaktan kurtulur!" />
+		<string id="NEM_ahbLeEG" text="Senin sesini dinlemektense bir ölüm perisinin feryadını dinlerim!" />
+		<string id="NEM_U49jPya" text="Kıçını silerken inleyen birine benziyorsun!" />
+		<string id="NEM_ISHyofV" text="Taktiklerin bir salyangozun sürünüşü kadar tahmin edilebilir!" />
+		<string id="NEM_XkFqN0a" text="Anneni yan yatırıp becerirken porsuk gibi sesler çıkarıyor!" />
+		<string id="NEM_hOhGApC" text="Sana bir tokat atardım ama bok sıçrıyor!" />
+		<string id="NEM_bH7l3GP" text="Hayallerin kırık bir ayna gibi paramparça!" />
+		<string id="NEM_tGN9dJ0" text="Bir sonraki ziyafette seni ayak taburem yapacağım!" />
+		<string id="NEM_ZBcwUhx" text="Aklına bir düşünce gelse, yalnızlıktan ölürdü!" />
+		<string id="NEM_1dGlmjR" text="Mezarında mantar yetiştirip onları küllerinle gübreleyeceğim!" />
+		<string id="NEM_Q9YMqx8" text="Biriyle yatabilmenin tek yolu bir tavuğun kıçına girip yumurta olarak çıkmak!" />
+		<string id="NEM_opBTKON" text="Annen öyle şişman ki yatağın iki tarafından birden düşüyor!" />
+		<string id="NEM_7tdJFqn" text="Seni tanımayanları kıskanıyorum!" />
+		<string id="NEM_KoxZtem" text="Dişlerin çürük yumurta kadar sarı!" />
+		<string id="NEM_lkipybn" text="Gidip anneni bulacağım ve ona gurur duyabileceği bir çocuk vereceğim!" />
+		<string id="NEM_iLxxADf" text="Boğanın memesi kadar işe yaramazsın!" />
+		<string id="NEM_W6Y8AGJ" text="Mezar kazıcının küreğinden yeni düşmüş gibi görünüyorsun!" />
+		<string id="NEM_rtvU39r" text="Merak etme—çocukluğun ilk 30 yılı hep en zorudur!" />
+		<string id="NEM_1N2X5yU" text="Sarhoş olabilirim ama yarın ayılacağım. Sen ise hep çirkin kalacaksın!" />
+		<string id="NEM_PDTRpzN" text="Baban bir saksıya otuz bir çekmiş olmalı, çünkü yetiştirdiği şey tam bir saksı kafa!" />
+		<string id="NEM_FpsktnV" text="Sen bir pisliksin, bir mundarsın, bir çöpsün!" />
+		<string id="NEM_F81teOC" text="Suratın resmen tokat istiyor!" />
+		<string id="NEM_aC8mDX0" text="Senin kadar çirkin bir köpeğim olsa kıçını tıraş eder, geri geri yürütürdüm!" />
+		<string id="NEM_T51MDjP" text="Nasıl oluyor da daha sık düşmüyorsun?" />
+		<string id="NEM_bN90sxN" text="Öyle çirkinsin ki annenle baban seni kilit altında tuttu!" />
+		<string id="NEM_ZHf79Vu" text="Senin gibi bir suratım olsaydı kıçıma konuşmayı öğretirdim!" />
+		<string id="NEM_0KAQWOH" text="Korkak! Toprağı teslimiyetinin renklerine boyayacağım! Gölgelere geri sürün!" />
+		<string id="NEM_sA2bMUe" text="Ölmeden çürümeye başlamış gibi görünüyorsun!" />
+		<string id="NEM_F880BsO" text="Islak bir çorap kadar karizmatiksin!" />
+		<string id="NEM_DlsghbA" text="Annen öyle yavaş ki bir şaka bulması 9 ay sürdü!" />
+		<string id="NEM_jLcTCl9" text="Çirkinsin demiyorum ama belki geri geri yürümeye başlamalısın!" />
+		<string id="NEM_BYhNRbe" text="Cadı gibi yanacak, iblis gibi acı çekeceksin!" />
+		<string id="NEM_hjoVHtb" text="Herkes bunu kolay gösterebilir! Sen zor gösteriyorsun!" />
+		<string id="NEM_vrU0A93" text="Tanrı&apos;nın gözünde çirkin ve aptal insan yoktur! Ben de tanrı değilim!" />
+		<string id="NEM_0fOmBd5" text="Sen aç gözlü bir pire, bir kan emicisin! Seni bir kaşıntı gibi kaşıyıp atacağım!" />
+		<string id="NEM_3iJbBVV" text="O senin suratın mı, yoksa boynun mu kustu?" />
+		<string id="NEM_H5Vz4ms" text="Suratın taşaklarıma benziyor... yerde sürtünüp yüzülmüş hâline!" />
+		<string id="NEM_d70Qxtf" text="Sen iğrenç bir tahtakurususun, bir gece yaratığı! Seni dumanla yuvandan çıkarıp kömüre çevireceğim!" />
+		<string id="NEM_sQF1kr5" text="Umutların, uçmayı hayal eden bir domuzunki kadar gerçek dışı!" />
+		<string id="NEM_myMmD8F" text="Sana haddini bildirecek ve merhamet dilendireceğim!" />
+		<string id="NEM_YwtdCZy" text="Annen ormanda ayılara sakso çekiyor!" />
+		<string id="NEM_k9XfJKA" text="Ne kadar uygun! İnek gibi dövüşüyorsun!" />
+	</strings>
+</base>
