@@ -208,7 +208,6 @@ internal partial class NemesisMissionLogic
         }
     }
 
-    // TODO-NEM: take over the generals and captains rules of All Heroes Are Visible In Battle 1.5.7.2 (see DevChangelog.md).
     private void GetAllFormationCaptainsAndGeneral()
     {
         MissionFormationCaptainAgents.Clear();
