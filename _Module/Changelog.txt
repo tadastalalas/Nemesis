@@ -1,12 +1,16 @@
+NEM v1.5.7.1 :
+
+- This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+
 NEM v1.5.7.0 :
 
 - The mod is renamed from LT_Nemesis to Nemesis. Delete the old Modules\LT_Nemesis folder before installing this version.
 - Supports game versions 1.5.7, 1.4.8 and 1.4.7 in one download.
 - Added settings. With MCM installed they are in Mod Options. Without MCM, use the Modules\Nemesis\ModConfiguration.xml file.
-	New on/off settings, all on by default: Lord Taunts, Hit Reactions, Tournament Reactions, Speaker Name, Speaker Portrait And Text, True Noble Opinion, Prisoner Release Bonus, Hero Highlight.
+   New on/off settings, all on by default: Lord Taunts, Hit Reactions, Tournament Reactions, Speaker Name, Speaker Portrait And Text, True Noble Opinion, Prisoner Release Bonus, Hero Highlight.
 - New hero highlight in battle, replacing the old Left Alt highlight: hold Left Alt to outline companions and clan members (green), friendly lords (yellow), enemy lords (red), formation captains (blue) and the army general (cyan), with their names above their heads.
-	Settings (Hero highlight group): Highlight Mode (Hold or Toggle), Keyboard Key (default Left Alt), Controller Button (default None), Highlight Distance (default 30 m from the camera), Show Names.
-	With All Heroes Are Visible In Battle installed, its highlight is used instead.
+   Settings (Hero highlight group): Highlight Mode (Hold or Toggle), Keyboard Key (default Left Alt), Controller Button (default None), Highlight Distance (default 30 m from the camera), Show Names.
+   With All Heroes Are Visible In Battle installed, its highlight is used instead.
 - The speaking lord's name now uses the highlight's font with a black outline, and is shown only once while you highlight heroes.
 - Lords who join a battle later, and lords in battles without a deployment phase, now taunt you and react too.
 - Fixed a random nearby lord (or nobody) answering when you hit a lord, he blocked your attack or you hit his horse. Now that lord answers.

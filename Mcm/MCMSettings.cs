@@ -1,12 +1,13 @@
-using Nemesis.Core;
 using MCM.Abstractions.Attributes;
 using MCM.Abstractions.Attributes.v2;
 using MCM.Abstractions.Base.Global;
 using MCM.Common;
+using Nemesis.Core;
+using Nemesis.Data;
 
-namespace Nemesis.Data;
+namespace Nemesis.Mcm;
 
-// Used only when MCM is loaded. The only file that may use MCM types.
+// Compiled into Nemesis.MCM.dll (Mcm.targets), which is loaded only when MCM is active. MCM types belong only in this folder.
 internal class MCMSettings : AttributeGlobalSettings<MCMSettings>
 {
     // Changing the Id resets every player's saved settings.

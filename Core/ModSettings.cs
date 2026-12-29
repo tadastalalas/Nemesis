@@ -1,7 +1,5 @@
 using System;
 using System.IO;
-using System.Reflection;
-using System.Runtime.CompilerServices;
 using System.Text;
 using System.Xml;
 using System.Xml.Linq;
@@ -15,125 +13,65 @@ namespace Nemesis.Core;
 // The only place mod code reads settings from. MCM loaded -> MCM. MCM not loaded -> ModConfiguration.xml.
 internal static class ModSettings
 {
-    private const string McmAssemblyName = "MCMv5";
-
     private static ModConfiguration _xml = new();
     private static XmlSerializer? _serializer;
-    private static bool _useMcm;
+    private static McmBridge? _mcm;
 
     // The xml stores names; they are parsed once per Reload. In MCM mode they hold the defaults (fallback values).
     private static HighlightModeType _xmlHighlightMode;
     private static InputKey _xmlKeyboardKey = InputKey.LeftAlt;
     private static InputKey _xmlControllerKey = InputKey.Invalid;
 
-    internal static bool LordTauntsEnabled => _useMcm ? McmLordTauntsEnabled() : _xml.LordTaunts.LordTauntsEnabled;
+    internal static bool LordTauntsEnabled => _mcm != null ? _mcm.LordTauntsEnabled() : _xml.LordTaunts.LordTauntsEnabled;
 
-    internal static bool HitReactionsEnabled => _useMcm ? McmHitReactionsEnabled() : _xml.LordTaunts.HitReactionsEnabled;
+    internal static bool HitReactionsEnabled => _mcm != null ? _mcm.HitReactionsEnabled() : _xml.LordTaunts.HitReactionsEnabled;
 
-    internal static bool TournamentReactionsEnabled => _useMcm ? McmTournamentReactionsEnabled() : _xml.LordTaunts.TournamentReactionsEnabled;
+    internal static bool TournamentReactionsEnabled => _mcm != null ? _mcm.TournamentReactionsEnabled() : _xml.LordTaunts.TournamentReactionsEnabled;
 
-    internal static bool SpeakerNameEnabled => _useMcm ? McmSpeakerNameEnabled() : _xml.LordTaunts.SpeakerNameEnabled;
+    internal static bool SpeakerNameEnabled => _mcm != null ? _mcm.SpeakerNameEnabled() : _xml.LordTaunts.SpeakerNameEnabled;
 
-    internal static bool SpeakerPortraitEnabled => _useMcm ? McmSpeakerPortraitEnabled() : _xml.LordTaunts.SpeakerPortraitEnabled;
+    internal static bool SpeakerPortraitEnabled => _mcm != null ? _mcm.SpeakerPortraitEnabled() : _xml.LordTaunts.SpeakerPortraitEnabled;
 
-    internal static bool TrueNobleOpinionEnabled => _useMcm ? McmTrueNobleOpinionEnabled() : _xml.Relations.TrueNobleOpinionEnabled;
+    internal static bool TrueNobleOpinionEnabled => _mcm != null ? _mcm.TrueNobleOpinionEnabled() : _xml.Relations.TrueNobleOpinionEnabled;
 
-    internal static bool PrisonerReleaseBonusEnabled => _useMcm ? McmPrisonerReleaseBonusEnabled() : _xml.Relations.PrisonerReleaseBonusEnabled;
+    internal static bool PrisonerReleaseBonusEnabled => _mcm != null ? _mcm.PrisonerReleaseBonusEnabled() : _xml.Relations.PrisonerReleaseBonusEnabled;
 
-    internal static bool HighlightEnabled => _useMcm ? McmHighlightEnabled() : _xml.HeroHighlight.HighlightEnabled;
+    internal static bool HighlightEnabled => _mcm != null ? _mcm.HighlightEnabled() : _xml.HeroHighlight.HighlightEnabled;
 
-    internal static HighlightModeType HighlightMode => _useMcm ? McmHighlightMode() : _xmlHighlightMode;
+    internal static HighlightModeType HighlightMode => _mcm != null ? _mcm.HighlightMode() ?? _xmlHighlightMode : _xmlHighlightMode;
 
-    internal static InputKey KeyboardKey => _useMcm ? McmKeyboardKey() : _xmlKeyboardKey;
+    internal static InputKey KeyboardKey => _mcm != null ? _mcm.KeyboardKey() ?? _xmlKeyboardKey : _xmlKeyboardKey;
 
-    internal static InputKey ControllerKey => _useMcm ? McmControllerKey() : _xmlControllerKey;
+    internal static InputKey ControllerKey => _mcm != null ? _mcm.ControllerKey() ?? _xmlControllerKey : _xmlControllerKey;
 
-    internal static int HighlightDistance => _useMcm ? McmHighlightDistance() : _xml.HeroHighlight.HighlightDistance;
+    internal static int HighlightDistance => _mcm != null ? _mcm.HighlightDistance() : _xml.HeroHighlight.HighlightDistance;
 
-    internal static bool ShowNames => _useMcm ? McmShowNames() : _xml.HeroHighlight.ShowNames;
+    internal static bool ShowNames => _mcm != null ? _mcm.ShowNames() : _xml.HeroHighlight.ShowNames;
 
-    internal static bool LoggingEnabled => _useMcm ? McmLoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
+    internal static bool LoggingEnabled => _mcm != null ? _mcm.LoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
 
     private static XmlSerializer Serializer => _serializer ??= new XmlSerializer(typeof(ModConfiguration));
 
     // Called on every game start.
     internal static void Reload()
     {
-        _useMcm = false;
+        _mcm = null;
         _xml = new ModConfiguration();
 
-        if (IsMcmLoaded())
+        if (McmBridge.Current is { } mcm)
         {
-            if (McmHasSettings())
-                _useMcm = true;
+            if (mcm.HasSettings())
+                _mcm = mcm;
             else
                 NemLog.Warn("MCM is loaded but returned no settings for this mod. Using " + ModInfo.ConfigurationFileName + " instead.");
         }
 
-        if (!_useMcm)
+        if (_mcm == null)
             _xml = LoadFromFile();
 
         ParseXmlNames();
-        NemLog.Debug("Settings read from " + (_useMcm ? "MCM" : ModInfo.ConfigurationFileName) + ".");
+        NemLog.Debug("Settings read from " + (_mcm != null ? "MCM" : ModInfo.ConfigurationFileName) + ".");
     }
-
-    private static bool IsMcmLoaded()
-    {
-        Assembly[] assemblies = AppDomain.CurrentDomain.GetAssemblies();
-        for (int i = 0; i < assemblies.Length; i++)
-        {
-            if (assemblies[i].GetName().Name == McmAssemblyName) return true;
-        }
-
-        return false;
-    }
-
-    // Every method that touches MCMSettings must be NoInlining and may only be called when MCM is loaded.
-    // Otherwise the game tries to load MCM's classes and crashes when MCM is not installed.
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmHasSettings() => MCMSettings.Instance != null;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmLordTauntsEnabled() => MCMSettings.Instance?.LordTauntsEnabled ?? ModConfiguration.LordTauntsEnabledDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmHitReactionsEnabled() => MCMSettings.Instance?.HitReactionsEnabled ?? ModConfiguration.HitReactionsEnabledDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmTournamentReactionsEnabled() => MCMSettings.Instance?.TournamentReactionsEnabled ?? ModConfiguration.TournamentReactionsEnabledDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmSpeakerNameEnabled() => MCMSettings.Instance?.SpeakerNameEnabled ?? ModConfiguration.SpeakerNameEnabledDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmSpeakerPortraitEnabled() => MCMSettings.Instance?.SpeakerPortraitEnabled ?? ModConfiguration.SpeakerPortraitEnabledDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmTrueNobleOpinionEnabled() => MCMSettings.Instance?.TrueNobleOpinionEnabled ?? ModConfiguration.TrueNobleOpinionEnabledDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmPrisonerReleaseBonusEnabled() => MCMSettings.Instance?.PrisonerReleaseBonusEnabled ?? ModConfiguration.PrisonerReleaseBonusEnabledDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmHighlightEnabled() => MCMSettings.Instance?.HighlightEnabled ?? ModConfiguration.HighlightEnabledDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static HighlightModeType McmHighlightMode() => MCMSettings.Instance?.HighlightMode?.SelectedValue?.Mode ?? _xmlHighlightMode;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static InputKey McmKeyboardKey() => MCMSettings.Instance?.KeyboardKey?.SelectedValue?.Key ?? _xmlKeyboardKey;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static InputKey McmControllerKey() => MCMSettings.Instance?.ControllerKey?.SelectedValue?.Key ?? _xmlControllerKey;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmHighlightDistance() => MCMSettings.Instance?.HighlightDistance ?? ModConfiguration.HighlightDistanceDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmShowNames() => MCMSettings.Instance?.ShowNames ?? ModConfiguration.ShowNamesDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmLoggingEnabled() => MCMSettings.Instance?.LoggingEnabled ?? ModConfiguration.LoggingEnabledDefault;
 
     // Unknown names fall back to the default in memory only; the file keeps what the player typed.
     private static void ParseXmlNames()
