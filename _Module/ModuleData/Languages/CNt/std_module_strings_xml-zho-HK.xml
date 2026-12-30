@@ -7,48 +7,48 @@
 		<string id="NEM_16LehwG" text="宿敵" />
 		<string id="NEM_J85Y0im" text="領主嘲諷" />
 		<string id="NEM_nQyLR1I" text="領主嘲諷" />
-		<string id="NEM_t2kaGhc" text="戰鬥中，當你靠近且敵方領主看得見你時，他們會對你高聲嘲諷與辱罵。[預設：啟用]" />
+		<string id="NEM_t2kaGhc" text="戰鬥中，當你靠近且敵方領主看得見你時，他們會對你高聲嘲諷與辱罵。[ 預設：啟用 ]" />
 		<string id="NEM_tfgPEhm" text="受擊反應" />
-		<string id="NEM_MpiQkTq" text="當你擊中、格擋敵方領主或擊傷其坐騎，以及你或你的坐騎被擊中、或你在他們附近格擋攻擊時，敵方領主會出聲叫喊。[預設：啟用]" />
-		<string id="NEM_LcwkvVk" text="比武大會反應" />
-		<string id="NEM_cUOL9MI" text="你在比武大會中對上的領主也會對擊中與格擋做出反應，頻率為戰鬥中的一半。[預設：啟用]" />
+		<string id="NEM_MpiQkTq" text="當你擊中、格擋敵方領主或擊傷其坐騎，以及你或你的坐騎被擊中、或你在他們附近格擋攻擊時，敵方領主會出聲叫喊。[ 預設：啟用 ]" />
+		<string id="NEM_LcwkvVk" text="競技大賽反應" />
+		<string id="NEM_cUOL9MI" text="你在競技大賽中對上的領主也會對擊中與格擋做出反應，頻率為戰鬥中的一半。[ 預設：啟用 ]" />
 		<string id="NEM_ZafpmuF" text="說話者名字" />
-		<string id="NEM_BOImtZL" text="在說話的領主頭上顯示圖示與其名字，顏色依他與你的關係而定。[預設：啟用]" />
+		<string id="NEM_BOImtZL" text="在說話的領主頭上顯示圖示與其名字，顏色依他與你的關係而定。[ 預設：啟用 ]" />
 		<string id="NEM_WC8Tox1" text="說話者肖像與台詞" />
-		<string id="NEM_bvkm9DB" text="在螢幕左側顯示嘲諷領主的肖像、名字與台詞。[預設：啟用]" />
+		<string id="NEM_bvkm9DB" text="在螢幕左側顯示嘲諷領主的肖像、名字與台詞。[ 預設：啟用 ]" />
 		<string id="NEM_KOcPkwp" text="關係" />
 		<string id="NEM_dZ59537" text="真實貴族觀感" />
-		<string id="NEM_Z1c813M" text="每位領主與你都有各自的關係。若停用，遊戲會將家族族長的關係套用至整個家族。[預設：啟用]" />
+		<string id="NEM_Z1c813M" text="每位領主與你都有各自的關係。若停用，遊戲會將家族族長的關係套用至整個家族。[ 預設：啟用 ]" />
 		<string id="NEM_GJ5Alch" text="釋放俘虜加成" />
-		<string id="NEM_jgBAE9J" text="在對話中放走被俘的領主時，除了遊戲本身的加成外，他與你的關係會再額外提升 5 點。[預設：啟用]" />
+		<string id="NEM_jgBAE9J" text="在對話中放走被俘的領主時，除了遊戲本身的加成外，他與你的關係會再額外提升 5 點。[ 預設：啟用 ]" />
 		<string id="NEM_N8CIdCJ" text="英雄高亮" />
 		<string id="NEM_w8Rj1H9" text="英雄高亮" />
-		<string id="NEM_IV7t4gE" text="按住或切換高亮鍵時，以身分顏色描出戰場上英雄的輪廓。啟用 All Heroes Are Visible In Battle 時此選項無效，改用該模組的高亮。[預設：啟用]" />
+		<string id="NEM_IV7t4gE" text="按住或切換高亮鍵時，以身分顏色描出戰場上英雄的輪廓。啟用 All Heroes Are Visible In Battle 時此選項無效，改用該模組的高亮。[ 預設：啟用 ]" />
 		<string id="NEM_paXGfpT" text="高亮模式" />
-		<string id="NEM_WcisrDZ" text="按住：僅在按住按鍵時高亮。切換：按一下開啟，再按一下關閉。[預設：按住]" />
+		<string id="NEM_WcisrDZ" text="按住：僅在按住按鍵時高亮。切換：按一下開啟，再按一下關閉。[ 預設：按住 ]" />
 		<string id="NEM_eg2lucb" text="按住" />
 		<string id="NEM_CeRLoN1" text="切換" />
 		<string id="NEM_hPrEwaj" text="鍵盤按鍵" />
-		<string id="NEM_eCpmUAn" text="觸發高亮的鍵盤／滑鼠按鍵。可與控制器按鈕同時使用。[預設：左 Alt]" />
+		<string id="NEM_eCpmUAn" text="觸發高亮的鍵盤／滑鼠按鍵。可與控制器按鈕同時使用。[ 預設：左 Alt 鍵 ]" />
 		<string id="NEM_vmz5oMa" text="控制器按鈕" />
-		<string id="NEM_5rjyHHx" text="觸發高亮的控制器按鈕。設為「無」可避免與原版戰鬥按鍵衝突。[預設：無]" />
+		<string id="NEM_5rjyHHx" text="觸發高亮的控制器按鈕。設為「無」可避免與原版戰鬥按鍵衝突。[ 預設：無 ]" />
 		<string id="NEM_apiu6Vn" text="高亮距離" />
-		<string id="NEM_Enu4Cbi" text="與鏡頭距離超過此值的英雄不會顯示輪廓。[預設：30]" />
+		<string id="NEM_Enu4Cbi" text="與鏡頭距離超過此值的英雄不會顯示輪廓。[ 預設：30 ]" />
 		<string id="NEM_L5RpCky" text="顯示名字" />
-		<string id="NEM_mewAaNf" text="高亮時在英雄頭上顯示其名字，顏色與輪廓相同。[預設：啟用]" />
+		<string id="NEM_mewAaNf" text="高亮時在英雄頭上顯示其名字，顏色與輪廓相同。[ 預設：啟用 ]" />
 		<string id="NEM_YvJuS4A" text="技術設定" />
-		<string id="NEM_EPgfBuj" text="除錯記錄" />
-		<string id="NEM_cOm2InX" text="記錄除錯資訊（僅限英文）。[預設：停用]" />
+		<string id="NEM_EPgfBuj" text="除錯日誌" />
+		<string id="NEM_cOm2InX" text="記錄除錯日誌（僅限英文）。[ 預設：停用 ]" />
 		<string id="NEM_o4ZF9Qh" text="無" />
-		<string id="NEM_zOqyyAb" text="左 Alt" />
-		<string id="NEM_lequXA4" text="右 Alt" />
-		<string id="NEM_QdroNOb" text="左 Ctrl" />
-		<string id="NEM_IEHHt6j" text="右 Ctrl" />
-		<string id="NEM_YBuCfbG" text="左 Shift" />
-		<string id="NEM_cuYhUIO" text="右 Shift" />
-		<string id="NEM_3ujeHBv" text="Caps Lock" />
+		<string id="NEM_zOqyyAb" text="左 Alt 鍵" />
+		<string id="NEM_lequXA4" text="右 Alt 鍵" />
+		<string id="NEM_QdroNOb" text="左 Ctrl 鍵" />
+		<string id="NEM_IEHHt6j" text="右 Ctrl 鍵" />
+		<string id="NEM_YBuCfbG" text="左 Shift 鍵" />
+		<string id="NEM_cuYhUIO" text="右 Shift 鍵" />
+		<string id="NEM_3ujeHBv" text="Caps Lock 鍵" />
 		<string id="NEM_ei0zJoG" text="波浪鍵 (~)" />
-		<string id="NEM_LJCidZ3" text="空白鍵" />
+		<string id="NEM_LJCidZ3" text="空格鍵" />
 		<string id="NEM_cO2KePR" text="滑鼠中鍵" />
 		<string id="NEM_mozXjGC" text="滑鼠側鍵 4" />
 		<string id="NEM_GAcZlri" text="滑鼠側鍵 5" />
@@ -74,7 +74,7 @@
 		<string id="NEM_CnogFSU" text="給我回來，正面迎戰！" />
 		<string id="NEM_m6y6G8g" text="現在投降，還能保住小命！" />
 		<string id="NEM_d8y2Alf" text="你也配自稱戰士？" />
-		<string id="NEM_OhZMH10" text="我見過的新生兒都比你能打！" />
+		<string id="NEM_OhZMH10" text="剛出娘胎的娃娃都比你能打！" />
 		<string id="NEM_sSGuZ1U" text="你只是白費力氣！" />
 		<string id="NEM_OG8GO2C" text="你就這點本事？" />
 		<string id="NEM_ON3Fm6K" text="可悲的弱者，準備嘗嘗敗北的滋味吧！" />
@@ -92,13 +92,13 @@
 		<string id="NEM_eTvvmwh" text="看來我祖母出手都比你重！" />
 		<string id="NEM_6Ck4cIt" text="我對付過的牲口都比你們這群窩囊廢有本事！" />
 		<string id="NEM_pqNWvLi" text="我要像拍死一隻小蟲一樣，把你從戰場上抹掉！" />
-		<string id="NEM_V5botn2" text="你們這群可悲的烏合之眾，正好拿來充實我的戰利品陳列室！" />
+		<string id="NEM_V5botn2" text="你們這群可悲的烏合之眾，正好給我的戰利品室添幾件收藏！" />
 		<string id="NEM_2SUwhK2" text="你那可悲的三腳貓功夫，真是有辱家門！" />
 		<string id="NEM_I09Tpsy" text="我會讓你的名字被世人遺忘，就像你那可憐的武藝一樣！" />
 		<string id="NEM_VChSEMw" text="你打起仗來就像個蒙著眼揮掃帚的農夫！" />
 		<string id="NEM_A3jQQ2D" text="你娘要是看到你在戰場上這麼窩囊，一定羞愧難當！" />
 		<string id="NEM_wfj7DCt" text="看你軟弱無力地想打倒我，我真不知道該笑還是該哭！" />
-		<string id="NEM_jrCR9yU" text="你毫無存在感，就像你那徒勞的抵抗一樣！" />
+		<string id="NEM_jrCR9yU" text="你這種人轉頭就忘，就像你那徒勞的抵抗一樣！" />
 		<string id="NEM_0K5qwxH" text="連村裡的傻子都比你能打！真是令人失望透頂！" />
 		<string id="NEM_XAm4Zdw" text="你連我靴底的泥都不如，你這卑賤的野狗！" />
 		<string id="NEM_VLtrPQI" text="你本事這麼差，能找到戰場都算是奇蹟！" />
@@ -109,10 +109,10 @@
 		<string id="NEM_HAa3pyO" text="你的血脈就斷在這裡，我要把你存在過的痕跡從這片國度徹底抹去！" />
 		<string id="NEM_JoMAaR5" text="你的敗北將流傳後世，成為你無能透頂的鐵證！" />
 		<string id="NEM_G88Sr6w" text="我要用你的血染紅戰場，讓你可悲的存在不留半點痕跡！" />
-		<string id="NEM_V9blb4S" text="你的武藝跟奶油刀一樣鋒利。準備被繳械吧！" />
+		<string id="NEM_V9blb4S" text="你的武藝跟奶油刀一樣鋒利。等著兵器被打飛吧！" />
 		<string id="NEM_9CyvHXV" text="你弱得連一陣風都能把你吹倒！" />
 		<string id="NEM_gvMdzQ6" text="我要讓你的名字永遠和失敗、敗北畫上等號！" />
-		<string id="NEM_WnYyaA1" text="你連讓我拔劍的力氣都不值！" />
+		<string id="NEM_WnYyaA1" text="你根本不值得我費力拔劍！" />
 		<string id="NEM_nLppsyU" text="我會好好欣賞你嗚咽求饒的樣子，但放心，我絕不會饒你！" />
 		<string id="NEM_LUufmEu" text="你的祖先看到你這麼無能，肯定羞愧得痛哭流涕！" />
 		<string id="NEM_WxfRdY7" text="你那無力的抵抗真讓我發笑。你還要抱著虛妄的希望多久？" />
@@ -126,16 +126,16 @@
 		<string id="NEM_5i4hwQy" text="見識一下真正戰士的威力吧！" />
 		<string id="NEM_qLvYgOK" text="抵抗是徒勞的！" />
 		<string id="NEM_BRg1wrK" text="這將是你的最後一戰！" />
-		<string id="NEM_cRncmTd" text="你的武藝根本不是我的對手！" />
+		<string id="NEM_cRncmTd" text="就你那點武藝，哪能跟我比！" />
 		<string id="NEM_E2W1mEH" text="有種就來跟我打，懦夫！" />
 		<string id="NEM_voAKuNH" text="我要讓你的骨頭散落整個戰場！" />
 		<string id="NEM_T8rR3SU" text="你不過是我刀刃上的一抹污漬！" />
 		<string id="NEM_LlzIqwf" text="跪下，我或許還能饒你一命！" />
 		<string id="NEM_LDT3QRs" text="你可怕的程度跟斷了翅膀的蝴蝶差不多！" />
 		<string id="NEM_LSzvpE6" text="我會抓到你，然後宰了你！" />
-		<string id="NEM_p4hIIJD" text="你覺得自己走運嗎？你可不該這麼想！" />
+		<string id="NEM_p4hIIJD" text="覺得自己走運？那你可就錯了！" />
 		<string id="NEM_XSAyuHI" text="你第一個死，懂了沒？" />
-		<string id="NEM_C67KMgY" text="我一拳打在你臉上，讓你滿地數牙齒！" />
+		<string id="NEM_C67KMgY" text="我一拳狠狠砸在你臉上，打得你滿地找牙！" />
 		<string id="NEM_MkXEMaP" text="我要挖出你的眼珠子，丟進我的湯裡！" />
 		<string id="NEM_db2WVMH" text="我要一腳踹進你那高貴的屁股，踹到腳都斷在裡面！" />
 		<string id="NEM_4qdDc42" text="我要把你的心挖出來！" />
@@ -150,14 +150,14 @@
 		<string id="NEM_tBZuNh5" text="我必須擊垮你！" />
 		<string id="NEM_YEe1zlg" text="你很有趣，我喜歡你。所以我最後才殺你！" />
 		<string id="NEM_hdKusZV" text="別跟我耍嘴皮子！我會了結你！" />
-		<string id="NEM_Xodxd70" text="我要把你的臉砸進石頭裡！" />
+		<string id="NEM_Xodxd70" text="我要抓著你的臉往石頭上砸！" />
 		<string id="NEM_AmBoCyu" text="我知道你住哪，也看過你睡在哪裡！" />
 		<string id="NEM_hOvIEnN" text="我發誓，你娘看到你被我整成什麼樣子，一定會哭出來！" />
 		<string id="NEM_JCteDJr" text="我要扭下你的蛋蛋，丟進滾燙的奶油裡煮！" />
 		<string id="NEM_R0YWwRA" text="我保證，我會把你埋進土裡！" />
 		<string id="NEM_C1XE7b3" text="快滾，不然我要再嘲諷你一次！" />
 		<string id="NEM_rCyh11a" text="別惹公牛！小心被牛角頂！" />
-		<string id="NEM_d59y09o" text="我有朋友，而且他們每個都跑得比你快！" />
+		<string id="NEM_d59y09o" text="我有的是朋友，個個都跑得比你快！" />
 		<string id="NEM_epb3W6F" text="我要把你撂倒，往你嘴裡灌滾燙的奶油！" />
 		<string id="NEM_vDiFAcw" text="我要像捏葡萄柚一樣捏爆你的頭！" />
 		<string id="NEM_4W5p76D" text="我會速戰速決，送你上路！" />
@@ -174,7 +174,7 @@
 		<string id="NEM_FFrzOlp" text="給我回來，正面迎戰！" />
 		<string id="NEM_fPGmDMZ" text="現在投降，還能保住小命！" />
 		<string id="NEM_O1vwxyG" text="你也配自稱戰士？" />
-		<string id="NEM_jsHEPuY" text="我見過的新生兒都比你能打！" />
+		<string id="NEM_jsHEPuY" text="剛出娘胎的娃娃都比你能打！" />
 		<string id="NEM_rk7zGMs" text="你只是白費力氣！" />
 		<string id="NEM_LOZsreq" text="你就這點本事？" />
 		<string id="NEM_BXCyaRU" text="可悲的弱者，準備嘗嘗敗北的滋味吧！" />
@@ -192,13 +192,13 @@
 		<string id="NEM_jj4eEJy" text="看來我祖母出手都比你重！" />
 		<string id="NEM_PTVzjjJ" text="我對付過的牲口都比你們這群窩囊廢有本事！" />
 		<string id="NEM_Cob8S4K" text="我要像拍死一隻小蟲一樣，把你從戰場上抹掉！" />
-		<string id="NEM_nnFnDo3" text="你們這群可悲的烏合之眾，正好拿來充實我的戰利品陳列室！" />
+		<string id="NEM_nnFnDo3" text="你們這群可悲的烏合之眾，正好給我的戰利品室添幾件收藏！" />
 		<string id="NEM_OrOieFI" text="你那可悲的三腳貓功夫，真是有辱家門！" />
 		<string id="NEM_cICVtdF" text="我會讓你的名字被世人遺忘，就像你那可憐的武藝一樣！" />
 		<string id="NEM_CxmoHQr" text="你打起仗來就像個蒙著眼揮掃帚的農夫！" />
 		<string id="NEM_tXrTG4o" text="你娘要是看到你在戰場上這麼窩囊，一定羞愧難當！" />
 		<string id="NEM_COTUkFN" text="看你軟弱無力地想打倒我，我真不知道該笑還是該哭！" />
-		<string id="NEM_T8WkNR1" text="你毫無存在感，就像你那徒勞的抵抗一樣！" />
+		<string id="NEM_T8WkNR1" text="你這種人轉頭就忘，就像你那徒勞的抵抗一樣！" />
 		<string id="NEM_G5UOaRC" text="連村裡的傻子都比你能打！真是令人失望透頂！" />
 		<string id="NEM_RDRS8qC" text="你連我靴底的泥都不如，你這卑賤的野狗！" />
 		<string id="NEM_hBgEz2I" text="你本事這麼差，能找到戰場都算是奇蹟！" />
@@ -209,10 +209,10 @@
 		<string id="NEM_2EnGQH4" text="你的血脈就斷在這裡，我要把你存在過的痕跡從這片國度徹底抹去！" />
 		<string id="NEM_9uyscHp" text="你的敗北將流傳後世，成為你無能透頂的鐵證！" />
 		<string id="NEM_TNUAHBQ" text="我要用你的血染紅戰場，讓你可悲的存在不留半點痕跡！" />
-		<string id="NEM_L6HtFCR" text="你的武藝跟奶油刀一樣鋒利。準備被繳械吧！" />
+		<string id="NEM_L6HtFCR" text="你的武藝跟奶油刀一樣鋒利。等著兵器被打飛吧！" />
 		<string id="NEM_gSsJIZM" text="你弱得連一陣風都能把你吹倒！" />
 		<string id="NEM_IUPyeQR" text="我要讓你的名字永遠和失敗、敗北畫上等號！" />
-		<string id="NEM_SucNKEg" text="你連讓我拔劍的力氣都不值！" />
+		<string id="NEM_SucNKEg" text="你根本不值得我費力拔劍！" />
 		<string id="NEM_qFARA76" text="我會好好欣賞你嗚咽求饒的樣子，但放心，我絕不會饒你！" />
 		<string id="NEM_hxRLWur" text="你的祖先看到你這麼無能，肯定羞愧得痛哭流涕！" />
 		<string id="NEM_D3mBBoS" text="你那無力的抵抗真讓我發笑。你還要抱著虛妄的希望多久？" />
@@ -226,7 +226,7 @@
 		<string id="NEM_7nUB0L6" text="見識一下真正戰士的威力吧！" />
 		<string id="NEM_EMxfwFn" text="抵抗是徒勞的！" />
 		<string id="NEM_FGw3WB0" text="這將是你的最後一戰！" />
-		<string id="NEM_73nus3D" text="你的武藝根本不是我的對手！" />
+		<string id="NEM_73nus3D" text="就你那點武藝，哪能跟我比！" />
 		<string id="NEM_HaXL9Tt" text="有種就來跟我打，懦夫！" />
 		<string id="NEM_dOqh2jD" text="我要讓你的骨頭散落整個戰場！" />
 		<string id="NEM_tVZH3jb" text="你不過是我刀刃上的一抹污漬！" />
@@ -237,9 +237,9 @@
 		<string id="NEM_F4kYv6I" text="我只說一次！別跟我打！永遠別想跟我動手！" />
 		<string id="NEM_G5T906n" text="你比較適合打枕頭仗，而不是真刀真槍地拚殺！" />
 		<string id="NEM_e4Hiqnv" text="你最好放下那東西，不然接下來發生的事，就算正落在你身上，你也不敢相信！" />
-		<string id="NEM_NitM8w7" text="我確實擁有一套非常特殊的本領！" />
+		<string id="NEM_NitM8w7" text="我可是身懷幾門獨門絕活！" />
 		<string id="NEM_x924OlG" text="我要把你淹死在奶油裡！" />
-		<string id="NEM_QX5iLev" text="你就該挨揍，而且要常常挨，還得由懂得怎麼揍的人來動手！" />
+		<string id="NEM_QX5iLev" text="你這種人就該常常挨揍，還得找個會揍人的來揍！" />
 		<string id="NEM_EE3pNN4" text="你能拿我怎樣？！你想阻止我嗎？！" />
 		<string id="NEM_XCr2YVO" text="你會在我懷裡窒息而死！" />
 		<string id="NEM_kaMkUOM" text="我要把你拿去餵豬！" />
@@ -262,19 +262,19 @@
 		<string id="NEM_A4RdiDg" text="我要把你送進一個又深又黑的地方，而且我會樂在其中！" />
 		<string id="NEM_uzeIiyp" text="你可怕的程度跟玩羽毛的小貓差不多！" />
 		<string id="NEM_B9EdM2f" text="我要直接送你下地獄！" />
-		<string id="NEM_4LZaVEq" text="你會在慘叫中死去……而我會在一旁看著！" />
+		<string id="NEM_4LZaVEq" text="你會慘叫著死去……而我就在一旁看著！" />
 		<string id="NEM_FfuHf2I" text="我就是要砸爛你的腦袋。砸個稀巴爛！" />
 		<string id="NEM_vhijn3y" text="我要把你的頭骨放上我的骷髏王座！" />
 		<string id="NEM_IMA2CbJ" text="我要拿奶油把你的屁股烤得滋滋響！" />
 		<string id="NEM_oM8ZgHu" text="我要一拳打在你傳宗接代的傢伙上！一擊直中！" />
-		<string id="NEM_Yd8DPnD" text="我要把你揍得狠到連你將來的孩子生下來都帶著瘀青！" />
+		<string id="NEM_Yd8DPnD" text="我要狠狠揍你，揍到你將來的孩子一生下來就帶著瘀青！" />
 		<string id="NEM_57H18zE" text="受死吧！" />
 		<string id="NEM_4OlEAUx" text="準備被碾碎吧！" />
 		<string id="NEM_fKNF0L4" text="準備成為祭品吧！" />
 		<string id="NEM_Umglu7m" text="給我回來，正面迎戰！" />
 		<string id="NEM_FhAEqUd" text="現在投降，還能保住小命！" />
 		<string id="NEM_ww4vWUI" text="你也配自稱戰士？" />
-		<string id="NEM_I8YN1fa" text="我見過的新生兒都比你能打！" />
+		<string id="NEM_I8YN1fa" text="剛出娘胎的娃娃都比你能打！" />
 		<string id="NEM_hr1pveN" text="你只是白費力氣！" />
 		<string id="NEM_tMoYVmr" text="你就這點本事？" />
 		<string id="NEM_djy7Lf1" text="可悲的弱者，準備嘗嘗敗北的滋味吧！" />
@@ -292,13 +292,13 @@
 		<string id="NEM_OuuUUkZ" text="看來我祖母出手都比你重！" />
 		<string id="NEM_IAYZHXZ" text="我對付過的牲口都比你們這群窩囊廢有本事！" />
 		<string id="NEM_91poyRS" text="我要像拍死一隻小蟲一樣，把你從戰場上抹掉！" />
-		<string id="NEM_BT1ZS5P" text="你們這群可悲的烏合之眾，正好拿來充實我的戰利品陳列室！" />
+		<string id="NEM_BT1ZS5P" text="你們這群可悲的烏合之眾，正好給我的戰利品室添幾件收藏！" />
 		<string id="NEM_ggE1dld" text="你那可悲的三腳貓功夫，真是有辱家門！" />
 		<string id="NEM_T8Eefhz" text="我會讓你的名字被世人遺忘，就像你那可憐的武藝一樣！" />
 		<string id="NEM_x6A6H72" text="你打起仗來就像個蒙著眼揮掃帚的農夫！" />
 		<string id="NEM_rHNoSsD" text="你娘要是看到你在戰場上這麼窩囊，一定羞愧難當！" />
 		<string id="NEM_71FflgH" text="看你軟弱無力地想打倒我，我真不知道該笑還是該哭！" />
-		<string id="NEM_2knqtuc" text="你毫無存在感，就像你那徒勞的抵抗一樣！" />
+		<string id="NEM_2knqtuc" text="你這種人轉頭就忘，就像你那徒勞的抵抗一樣！" />
 		<string id="NEM_Z4BerIX" text="連村裡的傻子都比你能打！真是令人失望透頂！" />
 		<string id="NEM_dWaS7EN" text="你連我靴底的泥都不如，你這卑賤的野狗！" />
 		<string id="NEM_ekOjNi6" text="你本事這麼差，能找到戰場都算是奇蹟！" />
@@ -309,10 +309,10 @@
 		<string id="NEM_3hc6Tij" text="你的血脈就斷在這裡，我要把你存在過的痕跡從這片國度徹底抹去！" />
 		<string id="NEM_sFYc8Nr" text="你的敗北將流傳後世，成為你無能透頂的鐵證！" />
 		<string id="NEM_xoU2A9K" text="我要用你的血染紅戰場，讓你可悲的存在不留半點痕跡！" />
-		<string id="NEM_nlbjstj" text="你的武藝跟奶油刀一樣鋒利。準備被繳械吧！" />
+		<string id="NEM_nlbjstj" text="你的武藝跟奶油刀一樣鋒利。等著兵器被打飛吧！" />
 		<string id="NEM_hqxPhKI" text="你弱得連一陣風都能把你吹倒！" />
 		<string id="NEM_tv49LRu" text="我要讓你的名字永遠和失敗、敗北畫上等號！" />
-		<string id="NEM_nHJ6kjf" text="你連讓我拔劍的力氣都不值！" />
+		<string id="NEM_nHJ6kjf" text="你根本不值得我費力拔劍！" />
 		<string id="NEM_2Co9c9w" text="我會好好欣賞你嗚咽求饒的樣子，但放心，我絕不會饒你！" />
 		<string id="NEM_z75Wyxa" text="你的祖先看到你這麼無能，肯定羞愧得痛哭流涕！" />
 		<string id="NEM_VRPtMDj" text="你那無力的抵抗真讓我發笑。你還要抱著虛妄的希望多久？" />
@@ -326,18 +326,18 @@
 		<string id="NEM_nAUNWfy" text="見識一下真正戰士的威力吧！" />
 		<string id="NEM_SB41cFZ" text="抵抗是徒勞的！" />
 		<string id="NEM_WiExEKI" text="這將是你的最後一戰！" />
-		<string id="NEM_q2v12Ok" text="你的武藝根本不是我的對手！" />
+		<string id="NEM_q2v12Ok" text="就你那點武藝，哪能跟我比！" />
 		<string id="NEM_db3jT06" text="有種就來跟我打，懦夫！" />
 		<string id="NEM_AE5cFbn" text="我要讓你的骨頭散落整個戰場！" />
 		<string id="NEM_vvgOpfQ" text="你不過是我刀刃上的一抹污漬！" />
 		<string id="NEM_EbEKHBH" text="跪下，我或許還能饒你一命！" />
-		<string id="NEM_4RStGRg" text="我要一拳打下去，連你全家都打死！" />
+		<string id="NEM_4RStGRg" text="我這一下重得能把你全家都打死！" />
 		<string id="NEM_b6NlUCb" text="我要劈開你的鎧甲，吞了你那顆懦弱的心！" />
 		<string id="NEM_R7R1Bm0" text="我活著，我愛著，我殺戮，我心滿意足！" />
-		<string id="NEM_aonE7Hw" text="我從不挑起爭鬥！我只負責了結！" />
+		<string id="NEM_aonE7Hw" text="我從不挑事！但收場的一定是我！" />
 		<string id="NEM_zNzbIcF" text="很快就會結束！你可不會好受！" />
 		<string id="NEM_yizW61e" text="你是這片土地上最低賤的生物！" />
-		<string id="NEM_pxZ4uST" text="有時候我做我想做的事！其餘時候，我做我該做的事！" />
+		<string id="NEM_pxZ4uST" text="有時候我做我想做的事！其餘時候，我做我不得不做的事！" />
 		<string id="NEM_BoMQmpm" text="你怕得連骨頭都在喀喀作響！" />
 		<string id="NEM_FafSvup" text="看得出你急著去死！" />
 		<string id="NEM_4bu0nNY" text="勝利屬於最堅信它、也堅信最久的人！" />
@@ -346,7 +346,7 @@
 		<string id="NEM_fOqSYXA" text="我一發號令，你就準備受死吧！" />
 		<string id="NEM_WVF1fpJ" text="我要把你的牙一顆一顆拔掉！" />
 		<string id="NEM_W6jNFkw" text="先學會怎麼用你的武器吧！" />
-		<string id="NEM_CjhCae6" text="我奉命殺戮，所以我殺！" />
+		<string id="NEM_CjhCae6" text="我非殺不可，所以我就殺！" />
 		<string id="NEM_LhvlTUb" text="你傷不了我，該受傷的是你！" />
 		<string id="NEM_P0FaFhN" text="你大概聽說了，我們可不幹抓俘虜這種事！" />
 		<string id="NEM_Mj3xc9y" text="很快就會結束。但在那之前，你得先死！" />
@@ -367,14 +367,14 @@
 		<string id="NEM_FNvY3jp" text="我要一拳轟進你肚子，打斷你那該死的脊椎！" />
 		<string id="NEM_YwHndEX" text="你惹錯女人了！" />
 		<string id="NEM_eORxLaM" text="我要把你送進一個又深又黑的地方，而且我會樂在其中！" />
-		<string id="NEM_c7qF5B1" text="你會在慘叫中死去……而我會在一旁看著！" />
+		<string id="NEM_c7qF5B1" text="你會慘叫著死去……而我就在一旁看著！" />
 		<string id="NEM_ajldBHw" text="受死吧！" />
 		<string id="NEM_VDNGxM2" text="準備被碾碎吧！" />
 		<string id="NEM_QPzvL4U" text="準備成為祭品吧！" />
 		<string id="NEM_I15lFzA" text="給我回來，正面迎戰！" />
 		<string id="NEM_0PyQmFY" text="現在投降，還能保住小命！" />
 		<string id="NEM_rSwdYDz" text="你也配自稱戰士？" />
-		<string id="NEM_2qY5Oht" text="我見過的新生兒都比你能打！" />
+		<string id="NEM_2qY5Oht" text="剛出娘胎的娃娃都比你能打！" />
 		<string id="NEM_Ah1Zl1L" text="你只是白費力氣！" />
 		<string id="NEM_ekdlQTi" text="你就這點本事？" />
 		<string id="NEM_p7n2CEl" text="可悲的弱者，準備嘗嘗敗北的滋味吧！" />
@@ -412,14 +412,14 @@
 		<string id="NEM_XZVcz0z" text="你就像一本攤開的書，我已經讀到結局了——你的敗北！" />
 		<string id="NEM_PKxUGhr" text="你為面子而戰，我為榮耀而戰！" />
 		<string id="NEM_nl6CztG" text="我必勝無疑，問題只是贏得有多精彩！" />
-		<string id="NEM_CHGFcGR" text="你的戰術就像小雞舞——笨拙又沒用！" />
+		<string id="NEM_CHGFcGR" text="你的戰術就像公雞亂舞——笨拙又沒用！" />
 		<string id="NEM_aQdfZ2H" text="我的劍法會讓你的身子還沒倒下，腦袋就已經轉著飛出去！" />
 		<string id="NEM_nqztD1R" text="你的武藝是看酒館鬥毆學來的嗎？" />
 		<string id="NEM_gK6FVjz" text="你竟以為自己有機會贏我，真是天真得有點可愛！" />
 		<string id="NEM_BnwzCb6" text="我不只是戰士，我是正在誕生的傳奇！" />
 		<string id="NEM_4s0cb1D" text="你是個身穿鏽甲的騎士，面對的卻是一柄雪亮的利刃！" />
 		<string id="NEM_BqumCD1" text="我要讓你夾著尾巴滾回你的山洞！" />
-		<string id="NEM_Q0doCkV" text="你的威脅程度跟玫瑰花田裡的蝴蝶差不多！" />
+		<string id="NEM_Q0doCkV" text="你嚇人的本事，跟玫瑰花叢裡的蝴蝶差不多！" />
 		<string id="NEM_mtN8KtT" text="我會像靈巧的影子一樣繞著你起舞，你連一根手指都碰不到我！" />
 		<string id="NEM_NgbhKrk" text="傲慢就是你敗亡的原因，而我會親手證明這一點！" />
 		<string id="NEM_qIyEGP7" text="我的勝利早已寫在星辰之中，你逃不過命運！" />
@@ -435,7 +435,7 @@
 		<string id="NEM_FuonThG" text="你的打法亂七八糟，就像在看交配中的松鼠！" />
 		<string id="NEM_mbuSHVv" text="你是迷路了，還是以為能在敗北裡找到寶藏？" />
 		<string id="NEM_gjH3GQF" text="我本想稱你為可敬的對手，但那未免太誇張了！" />
-		<string id="NEM_gTOAR6K" text="我是戰場上的辭鋒大師，我的嘲諷比我的劍還利！" />
+		<string id="NEM_gTOAR6K" text="我是沙場上的罵陣高手，嘲諷起人來比我的劍還利！" />
 		<string id="NEM_dn8zx2y" text="那是你的戰鬥架勢，還是你被自己的腳絆倒了？" />
 		<string id="NEM_zHhz5Jv" text="我要把你打得慘到連你九泉之下的祖先都感受得到！" />
 		<string id="NEM_2Aans4D" text="你就像一場瘟疫，幸好我帶了解藥！" />
@@ -453,13 +453,13 @@
 		<string id="NEM_XZAGtMv" text="你打起仗來就跟冰上的三腳山羊一樣優雅！" />
 		<string id="NEM_1diqE9W" text="我要讓你敗得名垂千古，吟遊詩人會傳唱好幾百年！" />
 		<string id="NEM_fUfA8be" text="我的劍就偏愛劈開你這種自命不凡的騎士！" />
-		<string id="NEM_1DYWr0b" text="希望你的鎧甲有保過險，因為我要把它打凹了！" />
+		<string id="NEM_1DYWr0b" text="希望你的鎧甲經得起敲，因為我要把它打凹了！" />
 		<string id="NEM_RH5PRUP" text="我見過的稻草人架勢都比你好！" />
-		<string id="NEM_I2X5V2c" text="你的威嚇力跟暴風雨中的蝴蝶差不多！" />
-		<string id="NEM_66NNyiO" text="我的武器對勝利貪得無厭——而你就在菜單上！" />
+		<string id="NEM_I2X5V2c" text="你嚇人的本事，跟暴風雨裡的蝴蝶差不多！" />
+		<string id="NEM_66NNyiO" text="我的兵刃饞著勝利——而你就是盤中的那道菜！" />
 		<string id="NEM_8samFIw" text="想面對我，光有勇氣不夠，你還需要奇蹟！" />
 		<string id="NEM_4eG6mbP" text="現在投降，我甚至可以讓你的贖金打個折！" />
-		<string id="NEM_H0lCdlo" text="你的威嚇力跟玩羽毛的小貓差不多！" />
+		<string id="NEM_H0lCdlo" text="你嚇人的本事，跟玩羽毛的小貓差不多！" />
 		<string id="NEM_BfGYAyM" text="你的戰術就像驢子推磨——原地打轉，一錯再錯！" />
 		<string id="NEM_ZTmpTqj" text="你打起仗來的風采，就跟走鋼索的紅鶴一樣！" />
 		<string id="NEM_IZ8OLCX" text="你是騎士，還是喬裝的宮廷弄臣？" />
@@ -500,7 +500,7 @@
 		<string id="NEM_Th0Jg4a" text="你看起來就像會去公園揍鳥的人！" />
 		<string id="NEM_Hxqha8z" text="你長得就像我用左手畫出來的東西！" />
 		<string id="NEM_H3spy3w" text="你小時候醜到你娘得用投石機餵你吃飯！" />
-		<string id="NEM_8BATXrV" text="你的深度就跟豬圈裡的水窪差不多！" />
+		<string id="NEM_8BATXrV" text="你這人淺得跟豬圈裡的水窪一樣！" />
 		<string id="NEM_P5YAjy8" text="說到街邊，你娘近來可好？" />
 		<string id="NEM_9zZsmCZ" text="你真是志大才疏！" />
 		<string id="NEM_OX57B4o" text="像你這種人，我在去打架的路上就順手收拾了！" />
@@ -508,7 +508,7 @@
 		<string id="NEM_0zHtb4j" text="我從不知道你這麼會當青蛙！" />
 		<string id="NEM_kc7zQNW" text="膽小的哈巴狗！你命中注定要舔我的靴子！" />
 		<string id="NEM_VEzPnwq" text="我要連人帶甲把你折起來！" />
-		<string id="NEM_C7GkFYi" text="你是蟲子、是臭蟲、是跳蚤！你沒有大小，沒有形狀，沒有樣子！" />
+		<string id="NEM_C7GkFYi" text="你是蟲子、是臭蟲、是跳蚤！要個頭沒個頭，要身形沒身形，要模樣沒模樣！" />
 		<string id="NEM_HvcDli4" text="你讓我想到一匹往南跑的馬——朝北的那一頭！" />
 		<string id="NEM_5WchCTw" text="我喜歡你！大家都說我沒品味，但我就是喜歡你！" />
 		<string id="NEM_jI2D9kJ" text="你就是神創造中指的原因！" />
@@ -526,9 +526,9 @@
 		<string id="NEM_x0pRS1P" text="你娘窮到連鴨子都丟麵包給她吃！" />
 		<string id="NEM_pX6ARQp" text="我這輩子從沒見過有人僅剩的兩個腦細胞，為了搶第三名拚得這麼兇！" />
 		<string id="NEM_5vDcGry" text="智慧一直在追你，可惜你總是跑得比它快！" />
-		<string id="NEM_g51spFg" text="你就算從船上摔下去，都碰不到水！" />
+		<string id="NEM_g51spFg" text="你就算從船上掉下去，也打不中水！" />
 		<string id="NEM_KSkP3QH" text="想要人抱抱，就去地獄找你娘吧！" />
-		<string id="NEM_GCXKPpY" text="你很難被忽視，但值得努力去忽視！" />
+		<string id="NEM_GCXKPpY" text="要無視你可真難，不過這力氣花得值！" />
 		<string id="NEM_ximkjhm" text="就算各村的傻子都離開自己的村子、另組一個新村，你也會是那裡的村中傻子！" />
 		<string id="NEM_OETJHqu" text="跟你說話，我都覺得自己聰明起來了！" />
 		<string id="NEM_bcmfMa9" text="一想到得和你頂著同一片天，我就難受！" />
@@ -556,7 +556,7 @@
 		<string id="NEM_D7qCwqE" text="你軟弱、可悲、可憐！你一無所有！" />
 		<string id="NEM_dqqkR2P" text="你長著一張深海競速蝦的臉！" />
 		<string id="NEM_9oZTmyS" text="我敢說你還是嬰兒時一定滑不溜丟的！" />
-		<string id="NEM_pRdcT7h" text="我這輩子你都跑哪去了？不知道，但真希望你還待在那裡！" />
+		<string id="NEM_pRdcT7h" text="這些年你都躲哪去了？不知道，但真希望你還待在那兒！" />
 		<string id="NEM_Qu4qllB" text="你這輩子都將一事無成！" />
 		<string id="NEM_6NN2QAP" text="你娘應該趁你骨頭還軟的時候把你吃掉！" />
 		<string id="NEM_b5L8tEC" text="你爹是你舅舅嗎？！" />
@@ -574,7 +574,7 @@
 		<string id="NEM_3NjbhzT" text="給我回來，正面迎戰！" />
 		<string id="NEM_IWy5Re4" text="現在投降，還能保住小命！" />
 		<string id="NEM_sr2mBUs" text="你也配自稱戰士？" />
-		<string id="NEM_5ToqAbM" text="我見過的新生兒都比你能打！" />
+		<string id="NEM_5ToqAbM" text="剛出娘胎的娃娃都比你能打！" />
 		<string id="NEM_WIK9bFG" text="你只是白費力氣！" />
 		<string id="NEM_h2eC2GM" text="你就這點本事？" />
 		<string id="NEM_N2XwwRz" text="可悲的弱者，準備嘗嘗敗北的滋味吧！" />
@@ -592,13 +592,13 @@
 		<string id="NEM_dwu9TDM" text="看來我祖母出手都比你重！" />
 		<string id="NEM_T4FF3VH" text="我對付過的牲口都比你們這群窩囊廢有本事！" />
 		<string id="NEM_OCG3Y2X" text="我要像拍死一隻小蟲一樣，把你從戰場上抹掉！" />
-		<string id="NEM_xFovdht" text="你們這群可悲的烏合之眾，正好拿來充實我的戰利品陳列室！" />
+		<string id="NEM_xFovdht" text="你們這群可悲的烏合之眾，正好給我的戰利品室添幾件收藏！" />
 		<string id="NEM_MYvTqZN" text="你那可悲的三腳貓功夫，真是有辱家門！" />
 		<string id="NEM_FP5AWEs" text="我會讓你的名字被世人遺忘，就像你那可憐的武藝一樣！" />
 		<string id="NEM_NliiDth" text="你打起仗來就像個蒙著眼揮掃帚的農夫！" />
 		<string id="NEM_RQvZkkW" text="你娘要是看到你在戰場上這麼窩囊，一定羞愧難當！" />
 		<string id="NEM_tq9i5gT" text="看你軟弱無力地想打倒我，我真不知道該笑還是該哭！" />
-		<string id="NEM_dPSfaHa" text="你毫無存在感，就像你那徒勞的抵抗一樣！" />
+		<string id="NEM_dPSfaHa" text="你這種人轉頭就忘，就像你那徒勞的抵抗一樣！" />
 		<string id="NEM_oYj94mS" text="連村裡的傻子都比你能打！真是令人失望透頂！" />
 		<string id="NEM_VWVA1KH" text="你連我靴底的泥都不如，你這卑賤的野狗！" />
 		<string id="NEM_9ZHrozb" text="你本事這麼差，能找到戰場都算是奇蹟！" />
@@ -609,10 +609,10 @@
 		<string id="NEM_JGKCjvR" text="你的血脈就斷在這裡，我要把你存在過的痕跡從這片國度徹底抹去！" />
 		<string id="NEM_lrvoBHU" text="你的敗北將流傳後世，成為你無能透頂的鐵證！" />
 		<string id="NEM_O034V0V" text="我要用你的血染紅戰場，讓你可悲的存在不留半點痕跡！" />
-		<string id="NEM_7fqtX2w" text="你的武藝跟奶油刀一樣鋒利。準備被繳械吧！" />
+		<string id="NEM_7fqtX2w" text="你的武藝跟奶油刀一樣鋒利。等著兵器被打飛吧！" />
 		<string id="NEM_JHVzCMx" text="你弱得連一陣風都能把你吹倒！" />
 		<string id="NEM_STjoGj2" text="我要讓你的名字永遠和失敗、敗北畫上等號！" />
-		<string id="NEM_fUqhf4g" text="你連讓我拔劍的力氣都不值！" />
+		<string id="NEM_fUqhf4g" text="你根本不值得我費力拔劍！" />
 		<string id="NEM_NLdX7Bs" text="我會好好欣賞你嗚咽求饒的樣子，但放心，我絕不會饒你！" />
 		<string id="NEM_T6BluZ7" text="你的祖先看到你這麼無能，肯定羞愧得痛哭流涕！" />
 		<string id="NEM_K1JrwmU" text="你那無力的抵抗真讓我發笑。你還要抱著虛妄的希望多久？" />
@@ -648,7 +648,7 @@
 		<string id="NEM_KKjNeNR" text="你知道有什麼恐怖在等著你嗎？！" />
 		<string id="NEM_Woudg80" text="我活著，我愛著，我殺戮，我心滿意足！" />
 		<string id="NEM_WPcHaBO" text="你族人的哀號將響徹整個戰場！" />
-		<string id="NEM_hVvKgY4" text="對我來說又有何妨，我不過只有一條命可丟！" />
+		<string id="NEM_hVvKgY4" text="那又怎樣？我不過就這一條命好丟！" />
 		<string id="NEM_2lUXlFR" text="願原力與我同在！" />
 		<string id="NEM_pqMYSZn" text="一旦踏上黑暗之路，你的命運將永遠受它主宰！" />
 		<string id="NEM_1EHsZTg" text="恐懼是通往黑暗面的道路！恐懼導致憤怒！" />
@@ -661,7 +661,7 @@
 		<string id="NEM_Ip2tZVY" text="唯有死者才得見戰爭的終結！" />
 		<string id="NEM_jyQkYox" text="今晚，你就在地獄裡吃晚飯吧！" />
 		<string id="NEM_9xAdrEO" text="聽我號令，地獄降臨！" />
-		<string id="NEM_zutemUg" text="我從不挑起爭鬥！我只負責了結！" />
+		<string id="NEM_zutemUg" text="我從不挑事！但收場的一定是我！" />
 		<string id="NEM_AWSNJEK" text="我們生前的所作所為，將在永恆中迴響！" />
 		<string id="NEM_dOe27HG" text="你的犧牲不會帶來任何榮耀！" />
 		<string id="NEM_EzqNf7m" text="我們什麼都不會給你，卻會奪走你的一切！" />
@@ -674,7 +674,7 @@
 		<string id="NEM_YCqWw2g" text="給我回來，正面迎戰！" />
 		<string id="NEM_5HDdlE6" text="現在投降，還能保住小命！" />
 		<string id="NEM_7BsU30M" text="你也配自稱戰士？" />
-		<string id="NEM_81Npe5c" text="我見過的新生兒都比你能打！" />
+		<string id="NEM_81Npe5c" text="剛出娘胎的娃娃都比你能打！" />
 		<string id="NEM_PmXIR06" text="你只是白費力氣！" />
 		<string id="NEM_UIlXRS1" text="你就這點本事？" />
 		<string id="NEM_vYdSgUV" text="可悲的弱者，準備嘗嘗敗北的滋味吧！" />
@@ -709,10 +709,10 @@
 		<string id="NEM_W6Mtw2P" text="你的血脈就斷在這裡，我要把你存在過的痕跡從這片國度徹底抹去！" />
 		<string id="NEM_8MyzjoM" text="你的敗北將流傳後世，成為你無能透頂的鐵證！" />
 		<string id="NEM_Ywe9x7N" text="我要用你的血染紅戰場，讓你可悲的存在不留半點痕跡！" />
-		<string id="NEM_C37mX1W" text="你的武藝跟奶油刀一樣鋒利。準備被繳械吧！" />
+		<string id="NEM_C37mX1W" text="你的武藝跟奶油刀一樣鋒利。等著兵器被打飛吧！" />
 		<string id="NEM_2gU2MFY" text="你弱得連一陣風都能把你吹倒！" />
 		<string id="NEM_odVZPsh" text="我要讓你的名字永遠和失敗、敗北畫上等號！" />
-		<string id="NEM_kzAwFFj" text="你連讓我拔劍的力氣都不值！" />
+		<string id="NEM_kzAwFFj" text="你根本不值得我費力拔劍！" />
 		<string id="NEM_BzIvPEk" text="我會好好欣賞你嗚咽求饒的樣子，但放心，我絕不會饒你！" />
 		<string id="NEM_JYZdZKa" text="你的祖先看到你這麼無能，肯定羞愧得痛哭流涕！" />
 		<string id="NEM_VasMq3i" text="你那無力的抵抗真讓我發笑。你還要抱著虛妄的希望多久？" />
@@ -726,19 +726,19 @@
 		<string id="NEM_EWB9Nfg" text="見識一下真正戰士的威力吧！" />
 		<string id="NEM_FZp0qj2" text="你不只是個騎士，你還是一齣會走路的滑稽戲！" />
 		<string id="NEM_C9iKu8C" text="我就愛在清晨聞到燒焦皮肉的味道！" />
-		<string id="NEM_53VLb1I" text="你的戰術亂成這樣，我很驚訝你還沒把自己打敗！" />
+		<string id="NEM_53VLb1I" text="你的戰術亂成這樣，居然還沒自己打敗自己，真是怪事！" />
 		<string id="NEM_2NLMMdl" text="你不只是個騎士，你根本是「騎」恥大辱！" />
 		<string id="NEM_bk2kOsm" text="你就像隻孔雀——華而不實！" />
-		<string id="NEM_zX15Klg" text="你的勇氣就像一灘水窪——又淺又一曬就乾！" />
-		<string id="NEM_4UwOObP" text="我要侵入你的國家，把它燒成灰燼！" />
+		<string id="NEM_zX15Klg" text="你的勇氣就像一灘積水——淺得很，一曬就乾！" />
+		<string id="NEM_4UwOObP" text="我要殺進你的國家，把它燒成灰燼！" />
 		<string id="NEM_wSS8yGy" text="神明告訴我，這回祂也沒辦法把你從這爛攤子裡救出來！" />
 		<string id="NEM_bIzCbWK" text="你今天必死無疑！" />
 		<string id="NEM_bc4QTU5" text="我要擰下你的腦袋，往你脖子裡卸我的「貨」！" />
 		<string id="NEM_EHawv8j" text="我是死亡的使者，祈求著戰爭！" />
 		<string id="NEM_qRBODUE" text="你是這片土地上最低賤的生物！" />
-		<string id="NEM_esCrdSv" text="你不過是一坨亂七八糟的兩棲動物大便！" />
+		<string id="NEM_esCrdSv" text="你不過是一坨爛糊糊的蛤蟆屎！" />
 		<string id="NEM_BouH7zW" text="我看你這輩子一直都在害怕！" />
-		<string id="NEM_DKebVi2" text="有時候我做我想做的事！其餘時候，我做我該做的事！" />
+		<string id="NEM_DKebVi2" text="有時候我做我想做的事！其餘時候，我做我不得不做的事！" />
 		<string id="NEM_tjlD2RE" text="力量與榮譽！" />
 		<string id="NEM_4FNyB4T" text="你該認清自己已經被征服了！" />
 		<string id="NEM_MMr26tM" text="你怕得連骨頭都在喀喀作響！" />
@@ -749,11 +749,11 @@
 		<string id="NEM_ctXNijG" text="願眾神讓狼群留在山裡，讓女人留在我們床上！" />
 		<string id="NEM_dcr1Sez" text="在我大限到來之前，我會俯視你的屍體微笑！" />
 		<string id="NEM_CClRRS7" text="看到那些烏鴉了嗎？牠們還沒嚐過領主的肉呢！" />
-		<string id="NEM_MqR6E7H" text="你可活不到漫長、平淡又無趣的一生了！" />
-		<string id="NEM_TRgH7uS" text="好啦，我就是來踢你屁股的！" />
-		<string id="NEM_OOTarqH" text="你安靜得很！是吸了罌粟嗎？" />
+		<string id="NEM_MqR6E7H" text="那種又長又平淡、乏味的日子，你是過不上了！" />
+		<string id="NEM_TRgH7uS" text="好了，我就是來揍扁你的！" />
+		<string id="NEM_OOTarqH" text="你安靜得很！是罌粟吃多了嗎？" />
 		<string id="NEM_6IdDjsO" text="一切都還沒結束！還沒！" />
-		<string id="NEM_KmiMrMD" text="別逼我，否則我會讓你見識一場你難以置信的戰爭！" />
+		<string id="NEM_KmiMrMD" text="別逼我，否則我讓你見識一場想都想不到的惡戰！" />
 		<string id="NEM_t9Vn7kA" text="你到底跑來這裡幹什麼？！" />
 		<string id="NEM_TAMnNXA" text="你的任務是殺了我。我的任務是先殺了你。而我很在行！" />
 		<string id="NEM_UHWhxTF" text="我只是在盡我的本分！" />
@@ -774,12 +774,12 @@
 		<string id="NEM_0g9qAG6" text="給我回來，正面迎戰！" />
 		<string id="NEM_lO8DSdY" text="現在投降，還能保住小命！" />
 		<string id="NEM_35JuuV8" text="你也配自稱戰士？" />
-		<string id="NEM_H6MAYuP" text="我見過的新生兒都比你能打！" />
+		<string id="NEM_H6MAYuP" text="剛出娘胎的娃娃都比你能打！" />
 		<string id="NEM_hlnPcYI" text="你只是白費力氣！" />
 		<string id="NEM_xLvn2nR" text="你就這點本事？" />
 		<string id="NEM_TTp3RdE" text="可悲的弱者，準備嘗嘗敗北的滋味吧！" />
 		<string id="NEM_PvIHtjC" text="面對你的死期吧！" />
-		<string id="NEM_fP6xAdp" text="準備被徹底抹滅吧！" />
+		<string id="NEM_fP6xAdp" text="準備灰飛煙滅吧！" />
 		<string id="NEM_gT0vGAr" text="你的命運已定，注定成為祭品！" />
 		<string id="NEM_i5pRwaO" text="別逃，像個真正的戰士一樣面對我！" />
 		<string id="NEM_KYv7yNn" text="現在投降，還能保住你剩下的那點性命！" />
@@ -805,13 +805,13 @@
 		<string id="NEM_wbF0hi6" text="你的武藝說好聽點也只是可笑！" />
 		<string id="NEM_1mw9mta" text="真正的戰士才不會像你這樣一觸即潰！" />
 		<string id="NEM_VWu51uQ" text="你根本敵不過我高超的武藝！" />
-		<string id="NEM_lZPfDTg" text="你的敗北將是一曲屈辱的交響樂！" />
+		<string id="NEM_lZPfDTg" text="你的敗北將譜成一曲羞辱的樂章！" />
 		<string id="NEM_zzAG0xd" text="你就像暴風雨前搖曳的燭火！" />
 		<string id="NEM_PbxO4FC" text="準備像玻璃一樣被砸得粉碎吧！" />
 		<string id="NEM_jWAm0Ne" text="你的抵抗只是在拖延必然的結局！" />
 		<string id="NEM_aGouY1P" text="你就只拿得出這點本事？真讓人失望！" />
 		<string id="NEM_2QU8D37" text="你的傲慢將會毀了你！" />
-		<string id="NEM_HUR4vBv" text="我會讓你後悔擋了我的路！" />
+		<string id="NEM_HUR4vBv" text="我會讓你後悔招惹了我！" />
 		<string id="NEM_6jgY3Jw" text="你薄弱的意志將讓你一敗塗地！" />
 		<string id="NEM_UtM98WF" text="在真正的力量面前，你微不足道！" />
 		<string id="NEM_V8iU8ot" text="你的虛張聲勢只是在掩飾你的無能！" />
@@ -844,16 +844,16 @@
 		<string id="NEM_u1Jxpam" text="我會讓全世界都記住你的失敗！" />
 		<string id="NEM_4CSIvwq" text="你的妄自尊大就是你的敗因！" />
 		<string id="NEM_80ngWmA" text="你不過是命運之風中的一聲低語！" />
-		<string id="NEM_WcKds7g" text="準備迎接你的清算時刻吧！" />
+		<string id="NEM_WcKds7g" text="準備好，跟你算總帳的時候到了！" />
 		<string id="NEM_BXchOBb" text="你就像繞著我的劍嗡嗡叫的蒼蠅——煩人，但一拍就死！" />
-		<string id="NEM_iY78xVC" text="你就像噴不出火的龍——只剩滿嘴熱氣！" />
-		<string id="NEM_2H3rZ7G" text="你打起仗來就像個想耍雜技的醉酒詩人！" />
+		<string id="NEM_iY78xVC" text="你就像噴不出火的龍——只會吹大氣！" />
+		<string id="NEM_2H3rZ7G" text="你打起仗來就像個喝醉了還想耍雜技的吟遊詩人！" />
 		<string id="NEM_3624ieD" text="人人都會死，但不是人人都真正活過！" />
 		<string id="NEM_LEH9aX7" text="用你自己的方式道別吧！" />
 		<string id="NEM_yWiDsdK" text="你以為誰會統治這個王國？" />
 		<string id="NEM_dAFIW6g" text="先學會怎麼用你的武器吧！" />
 		<string id="NEM_Bvhinqg" text="要是能過太平日子，我也願意！" />
-		<string id="NEM_CYvZ2Wf" text="我奉命殺戮，所以我殺！" />
+		<string id="NEM_CYvZ2Wf" text="我非殺不可，所以我就殺！" />
 		<string id="NEM_n1DCkwi" text="死神對我們每個人微笑！人能做的，只有回以微笑！" />
 		<string id="NEM_NbA5O7v" text="喂，小兵，你知道這裡是誰在指揮嗎？" />
 		<string id="NEM_6beIqyo" text="恐怖啊……恐怖啊！" />
@@ -874,7 +874,7 @@
 		<string id="NEM_QDB8v0s" text="給我回來，正面迎戰！" />
 		<string id="NEM_xgavq7M" text="現在投降，還能保住小命！" />
 		<string id="NEM_7EjnRIc" text="你也配自稱戰士？" />
-		<string id="NEM_eBN9FSD" text="我見過的新生兒都比你能打！" />
+		<string id="NEM_eBN9FSD" text="剛出娘胎的娃娃都比你能打！" />
 		<string id="NEM_WH37Mxr" text="你只是白費力氣！" />
 		<string id="NEM_xkAaIgb" text="你就這點本事？" />
 		<string id="NEM_QWXIyRl" text="可悲的弱者，準備嘗嘗敗北的滋味吧！" />
@@ -885,20 +885,20 @@
 		<string id="NEM_t7U1Sye" text="我會讓你苦苦哀求，但絕不饒恕！" />
 		<string id="NEM_NeFyFxG" text="見識一下天生霸者的武藝吧！" />
 		<string id="NEM_99QdHZe" text="你徒勞的抵抗只會為我的勝利增光！" />
-		<string id="NEM_KPafec0" text="這一戰，我將永遠封定你的命運！" />
+		<string id="NEM_KPafec0" text="這一戰，我要讓你永世不得翻身！" />
 		<string id="NEM_qLvJgXB" text="你那點微末本事，在我無可匹敵的力量面前毫無勝算！" />
 		<string id="NEM_kT5OQFU" text="敢面對我的話，就鼓起你的勇氣吧！" />
 		<string id="NEM_hK4VY9I" text="你竟敢挑戰我？蠢貨，準備迎接一場又快又丟臉的慘敗吧！" />
 		<string id="NEM_bqni67H" text="看來我祖母出手都比你重！" />
 		<string id="NEM_Uz9NkBd" text="我對付過的牲口都比你們這群窩囊廢有本事！" />
 		<string id="NEM_6YkEzmU" text="我要像拍死一隻小蟲一樣，把你從戰場上抹掉！" />
-		<string id="NEM_e4C2C2S" text="我要把你的殘骸撒遍敗北的荒野！" />
+		<string id="NEM_e4C2C2S" text="我要把你的殘骸撒在你戰敗的沙場上！" />
 		<string id="NEM_2yETvor" text="你的存在不過是我偉業之路上的一個小瑕疵！" />
 		<string id="NEM_t4fA6bU" text="拜倒在我面前，或許還能饒你一命！" />
 		<string id="NEM_bTWlcbz" text="向你面前的至高力量屈服吧！" />
 		<string id="NEM_66VXNwd" text="見識我真正的力量，嚇得發抖吧！" />
 		<string id="NEM_05H5TB2" text="我為你編織的命運，你逃不掉！" />
-		<string id="NEM_8eQuoCb" text="做好準備，直面你自取滅亡的深淵吧！" />
+		<string id="NEM_8eQuoCb" text="做好準備，直面你毀滅的深淵吧！" />
 		<string id="NEM_5wCGgHG" text="你的求饒聲將被你敗亡的聲響淹沒！" />
 		<string id="NEM_NiPGhg4" text="見識一位無所畏懼的戰士那不屈的意志吧！" />
 		<string id="NEM_SXJfrCv" text="你的抵抗不過是對抗必然的困獸之鬥！" />
@@ -908,7 +908,7 @@
 		<string id="NEM_cvpKT03" text="我要把你化為灰燼，只留在史冊中成為一段回憶！" />
 		<string id="NEM_PMIGBrr" text="在我偉大的陰影下，你的渺小一覽無遺！" />
 		<string id="NEM_39YLGLz" text="向這片國度的統治者下跪，否則就等著被徹底殲滅！" />
-		<string id="NEM_3orWnhW" text="顫抖吧，命運的潮流已轉而與你為敵！" />
+		<string id="NEM_3orWnhW" text="顫抖吧，命運的風向已轉而與你為敵！" />
 		<string id="NEM_CZ5vyWh" text="我就是那場暴風，會把你最後一絲驕傲掃蕩殆盡！" />
 		<string id="NEM_jCzcY1E" text="你徒勞的反抗只會讓你更加絕望！" />
 		<string id="NEM_Ajtq96S" text="我要把你敗北的故事刻進每個目擊者的腦海裡！" />
@@ -919,7 +919,7 @@
 		<string id="NEM_kWnQUch" text="你每走一步，都離你最終的覆滅更近一步！" />
 		<string id="NEM_uruBN7j" text="你娘是隻倉鼠，你爹渾身接骨木莓的味道！" />
 		<string id="NEM_mOqZWL0" text="連天地都在我的威勢下顫抖，你也不例外！" />
-		<string id="NEM_EFVUqbL" text="你的勇敢不過是個假象，護不住你逃過命運！" />
+		<string id="NEM_EFVUqbL" text="你的勇敢不過是裝出來的，擋不住你的劫數！" />
 		<string id="NEM_wMCQKsS" text="你抓著稻草想求一線生機，但那是徒勞的！" />
 		<string id="NEM_HjK8ZZE" text="在力量的國度裡，你只是眾神之間的一介凡人！" />
 		<string id="NEM_1Jsf0R6" text="命運之劍懸在你頭頂，隨時都會落下！" />
@@ -932,12 +932,12 @@
 		<string id="NEM_NvuqAVs" text="你正走在毀滅的懸崖邊，已經沒有回頭路了！" />
 		<string id="NEM_LBeFuqI" text="敗北的黑夜吞沒你的靈魂，你的韌性正在消退！" />
 		<string id="NEM_kp0zb5v" text="你是天地棋局中的一枚棋子，任憑你無法理解的力量擺佈！" />
-		<string id="NEM_OkerbjU" text="光憑勇氣，可救不了你逃出敗北的血盆大口！" />
+		<string id="NEM_OkerbjU" text="光憑勇氣，可沒法讓你逃出敗北的血盆大口！" />
 		<string id="NEM_MmUcqpu" text="你的勝利美夢就像漲潮前的沙堡，一沖就垮！" />
 		<string id="NEM_GF5iC34" text="在權力與征服的國度裡，你只是一道轉瞬即逝的影子。" />
 		<string id="NEM_8TvJK9k" text="你死定了！死！死亡在等著你！" />
 		<string id="NEM_oTa5RmE" text="我會忘了你娘對我有多好，狠狠砍你一刀！" />
-		<string id="NEM_g8WGHK7" text="我確實擁有一套非常特殊的本領！" />
+		<string id="NEM_g8WGHK7" text="我可是身懷幾門獨門絕活！" />
 		<string id="NEM_ZKjafC4" text="我會帶你娘去吃頓好的，然後再也不見她！" />
 		<string id="NEM_d37pqKp" text="我要化作神降的烈焰風暴，傾瀉在你身上！" />
 		<string id="NEM_J7mnCAy" text="我要屠了你！我要把你整得慘不忍睹！" />
@@ -957,23 +957,23 @@
 		<string id="NEM_m3demRN" text="你試過用斷掉的手指撿自己的牙齒嗎？" />
 		<string id="NEM_7wAeV2M" text="你還不懂什麼叫痛！你很快就會懂了！" />
 		<string id="NEM_KCVBbJn" text="我來抓你了！" />
-		<string id="NEM_1hPgvl8" text="你最好在後腦勺長隻眼睛，你這坨爛貨！" />
+		<string id="NEM_1hPgvl8" text="你最好在後腦勺長隻眼睛，你這混帳東西！" />
 		<string id="NEM_XmxxyD1" text="不等到蛆蟲爬進你的屁眼，我絕不睡覺！" />
 		<string id="NEM_OkAENHv" text="我要把你的眼皮割成兩半，讓你在我捅你臉時眨不了眼！" />
 		<string id="NEM_4e1JBV8" text="唯一能救你的，就是我找不到你……可我已經找到你了！" />
 		<string id="NEM_lQWrCs1" text="我要把你的屁股釘在牆上！" />
-		<string id="NEM_9BNZviu" text="我會在你臉上轟出個洞，然後進屋睡得像個嬰兒一樣香！" />
+		<string id="NEM_9BNZviu" text="我會在你臉上打出個窟窿，然後進屋睡得像個嬰兒一樣香！" />
 		<string id="NEM_gHURXNc" text="我要切掉點東西！我保證，那些都是你會想念的玩意兒！" />
-		<string id="NEM_xYejyyz" text="像你這種爛貨，我早餐都要吃好幾個！" />
-		<string id="NEM_tclxB4j" text="我想到這點並不愉快，但你會哭著死去！" />
+		<string id="NEM_xYejyyz" text="像你這種廢物，我早餐都要吃好幾個！" />
+		<string id="NEM_tclxB4j" text="我並不樂意這麼想，但你會哭著死去！" />
 		<string id="NEM_qzgIvDt" text="我要把你燒得慘不忍睹，讓你恨不得小時候就死了！" />
 		<string id="NEM_RLvhKO1" text="儘管來！讓我痛快一下！" />
 		<string id="NEM_xk8A5Uu" text="你這骯髒的雜種，豬跟婊子生的崽子！" />
 		<string id="NEM_NwPwc6k" text="你比發臭的爛乳酪還難聞！" />
-		<string id="NEM_L67dZ0M" text="可憐的老鼠！我只要一揮刀，就能讓你斷子絕孫！" />
+		<string id="NEM_L67dZ0M" text="卑賤的鼠輩！我只要一揮刀，就能讓你斷子絕孫！" />
 		<string id="NEM_axLqUce" text="沒骨氣的癩蛤蟆！在我的威勢前趴下，不然就滾回你的沼澤！" />
 		<string id="NEM_6wZCElo" text="你一分鐘比一分鐘打得更爛，現在已經爛得像明天的你了！" />
-		<string id="NEM_8kXHXZ0" text="你就是一座人形的參加獎！" />
+		<string id="NEM_8kXHXZ0" text="你這人活像比輸了才發的安慰彩頭！" />
 		<string id="NEM_KGP9yn6" text="我要拿你身上的衣服擦屁股！" />
 		<string id="NEM_8eqPXVS" text="你連在酒坊裡辦場喝酒的局都辦不成！" />
 		<string id="NEM_aOn84TA" text="我來教教你什麼叫禮貌！你這下三濫的臭狗屎！" />
@@ -1006,13 +1006,13 @@
 		<string id="NEM_CtTlkx5" text="我或許不完美，但至少我不是你！" />
 		<string id="NEM_RkQvhb5" text="你就是一堆一文不值的洞！" />
 		<string id="NEM_uBR0dtp" text="你長得像哥布林，噁心得像隻鼻涕蟲！" />
-		<string id="NEM_kSxa2T0" text="你的智商就跟糞金龜的腦袋一樣有限！" />
+		<string id="NEM_kSxa2T0" text="你的腦子就跟糞金龜一樣不靈光！" />
 		<string id="NEM_icSYgpO" text="我要在你墳上跳舞，敲著用你的皮做成的鼓！" />
 		<string id="NEM_NL9jLFE" text="你就像沙漠裡的燈塔：亮是亮，卻一點用都沒有！" />
 		<string id="NEM_SByXKZH" text="你沒有榮譽，沒有勇氣，也沒有本事！" />
 		<string id="NEM_gBKwLc7" text="我在乎你的死活，就像在乎我鞋底的灰塵一樣！" />
 		<string id="NEM_yX3iWQs" text="愚蠢不是罪！你可以走了！" />
-		<string id="NEM_RxV7fwP" text="你遜得就像洞房花燭夜只換來一次打手槍！" />
+		<string id="NEM_RxV7fwP" text="你就跟洞房花燭夜只撈到用手解決一樣掃興！" />
 		<string id="NEM_B31DnsB" text="穿著閃亮鎧甲的豬！你的祖先正為你徒勞的抵抗羞愧落淚！" />
 		<string id="NEM_mv1DLZt" text="就算靴跟上寫了說明，你也沒本事把尿從靴子裡倒出來！" />
 		<string id="NEM_B0MUOM3" text="你的人品就跟巨魔的臭味一樣令人作嘔！" />
@@ -1047,9 +1047,9 @@
 		<string id="NEM_1N2X5yU" text="我或許是醉了，但明天我就會清醒。你呢，卻會永遠這麼醜！" />
 		<string id="NEM_PDTRpzN" text="你爹肯定是在花盆裡打手槍，才養出你這朵盛開的白痴！" />
 		<string id="NEM_FpsktnV" text="你是人渣、是污穢、是垃圾！" />
-		<string id="NEM_F81teOC" text="你這張臉根本在討巴掌！" />
+		<string id="NEM_F81teOC" text="你那張臉天生欠搧！" />
 		<string id="NEM_aC8mDX0" text="我要是有條跟你一樣醜的狗，我就把牠屁股剃乾淨，讓牠倒著走！" />
-		<string id="NEM_T51MDjP" text="你這副德性，怎麼沒有更常摔跤？" />
+		<string id="NEM_T51MDjP" text="你怎麼沒三天兩頭摔個狗吃屎？" />
 		<string id="NEM_bN90sxN" text="你醜到你爹娘只好把你鎖起來！" />
 		<string id="NEM_ZHf79Vu" text="我要是長了你這張臉，我寧可教我的屁股說話！" />
 		<string id="NEM_0KAQWOH" text="懦夫！我要用你投降的顏色塗滿大地！爬回你的陰影裡去吧！" />
